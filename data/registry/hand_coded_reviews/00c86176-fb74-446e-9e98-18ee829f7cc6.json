@@ -1,0 +1,40 @@
+{
+  "batch_id": "00c86176-fb74-446e-9e98-18ee829f7cc6",
+  "records": [
+    {
+      "changes": {
+        "delivery_structure": {
+          "site_ids": [
+            "site_candidate-efd4f446a6f551aa8d25eacfaa47657c"
+          ],
+          "value": "strand"
+        }
+      },
+      "coded_at": "2026-12-18T17:36:36.204500Z",
+      "coding_method": "researcher_interpretation",
+      "disposition": "coded",
+      "evidence_url": "https://www.nisd.net/sites/default/files/attachments/bp_nisd_attachments/2025/es_boundary2526.pdf#page=1",
+      "grade_scope": "",
+      "notes": "AI-assisted research classification. ELLISON EL is one of the explicitly listed dual-language campuses in NISD's district brochure (https://www.nisd.net/sites/default/files/attachments/eng-dl-brochure_0.pdf#page=2). The 2025–26 geographic elementary attendance-zone map documents ordinary school assignment; the DLI brochure distinguishes limited-seat admission from the transitional bilingual program for eligible students who are not placed, with lottery for interested non-EL students. The separately administered application is corroborated by the 2024–25 application guide (https://www.nisd.net/sites/default/files/attachments/nisd-2024-25-dli-application-process.pdf) and January 2026 district application guidance (https://www.nisd.net/o/bilingual-esl/page/elementary-bilingual-dual). Inference: a separately enrolled strand within a zoned school; no assertion about exact grade-level enrollment or annual headcount.",
+      "reference_year": "2025-26",
+      "review_id": "e9791b38-8656-4003-8933-fa0e51e27e5e",
+      "reviewer": "ChatGPT (AI-assisted research)",
+      "school_id": "TX-S015915234",
+      "school_name": "ELLISON EL",
+      "selected_site_id": "site_candidate-efd4f446a6f551aa8d25eacfaa47657c",
+      "source_locator": "2025–26 elementary attendance areas (revision July 14, 2025); district dual-language eligibility and application policy",
+      "source_quote": "",
+      "source_school_year": "2025-26",
+      "supersedes_review_id": null
+    }
+  ],
+  "submission": {
+    "github_actor": "bklawrence",
+    "hand_coded": true,
+    "issue_number": 135,
+    "issue_url": "https://github.com/bklawrence/dual-language-outcomes/issues/135",
+    "received_at": "2026-12-18T17:37:23.220689+00:00",
+    "submitted_at": "2026-12-18T17:36:48Z"
+  },
+  "version": 1
+}
