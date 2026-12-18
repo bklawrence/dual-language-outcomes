@@ -1,0 +1,892 @@
+{
+  "version": 1,
+  "drafts": {},
+  "saved": [
+    {
+      "review_id": "9497bbc9-8919-41f9-a7f0-032a8f0b351b",
+      "supersedes_review_id": null,
+      "school_id": "WP-AZ-S-86e5031d08db",
+      "school_name": "Puente de Hózhó Elementary School",
+      "selected_site_id": "site-9497bbc9891951f987f0032a8f0b351b",
+      "reviewer": "ChatGPT (AI-assisted research draft)",
+      "coded_at": "2026-12-18T13:38:05.296Z",
+      "reference_year": "2026-27",
+      "source_school_year": null,
+      "coding_method": "explicit_source_statement",
+      "grade_scope": "",
+      "evidence_url": "https://pdh.fusd1.org/250633_2",
+      "source_locator": "undated/current page",
+      "source_quote": "",
+      "notes": "AI-assisted proposed classification; review before submission. School admissions page explicitly says every classroom is language immersion; the school offers Navajo and Spanish pathways. Both program records are whole_school in accordance with existing multi-language whole-school convention. Navajo kindergarten allocation may warrant separate investigation; do not change allocation here. Source describes current conditions only; do not backdate automatically to 2025-26.",
+      "disposition": "coded",
+      "changes": {
+        "delivery_structure": {
+          "value": "whole_school",
+          "site_ids": [
+            "site-9497bbc9891951f987f0032a8f0b351b",
+            "site-aa22eb6312f95e4a8ee2d509733e7ab8"
+          ]
+        }
+      }
+    },
+    {
+      "review_id": "8ccedd2d-33ac-4108-a991-1de55d7f971b",
+      "supersedes_review_id": null,
+      "school_id": "WP-AZ-S-e5e12dad091a",
+      "school_name": "San Tan Elementary School",
+      "selected_site_id": "site-8ccedd2d33ac510889911de55d7f971b",
+      "reviewer": "ChatGPT (AI-assisted research draft)",
+      "coded_at": "2026-12-18T13:38:05.296Z",
+      "reference_year": "2025-26",
+      "source_school_year": "2025-26",
+      "coding_method": "researcher_interpretation",
+      "grade_scope": "",
+      "evidence_url": "https://santan.husd.org/programsservices/dual-language-immersion-program-spanish",
+      "source_locator": "2025-26 enrollment information",
+      "source_quote": "",
+      "notes": "AI-assisted proposed classification; review before submission. School limits DLI to two sections per grade with separate priority registration. District describes its DLI as opt-in. District: https://www.husd.org/services/teaching-and-learning/dual-language-immersion",
+      "disposition": "coded",
+      "changes": {
+        "delivery_structure": {
+          "value": "strand",
+          "site_ids": [
+            "site-8ccedd2d33ac510889911de55d7f971b"
+          ]
+        }
+      }
+    },
+    {
+      "review_id": "c6802b34-16f5-4fa3-ac2b-356c2a643aa5",
+      "supersedes_review_id": null,
+      "school_id": "WP-AZ-S-badafca814cf",
+      "school_name": "Guerrero Elementary School",
+      "selected_site_id": "site-c6802b3416f55fa39c2b356c2a643aa5",
+      "reviewer": "ChatGPT (AI-assisted research draft)",
+      "coded_at": "2026-12-18T13:38:05.296Z",
+      "reference_year": "2025-26",
+      "source_school_year": "2022-23",
+      "coding_method": "researcher_interpretation",
+      "grade_scope": "",
+      "evidence_url": "https://core-docs.s3.amazonaws.com/documents/asset/uploaded_file/1790712/READ_Kinder_Acceptance_Process.pdf#page=2",
+      "source_locator": "2022-23 enrollment rules; current campus listings",
+      "source_quote": "",
+      "notes": "AI-assisted proposed classification; review before submission. Mesa district DLI registration includes program-specific acceptance priorities and a waitlist for in-boundary students, demonstrating selection within zoned schools. Campus corroboration: https://www.mpsaz.org/page/dual-language and https://guerrero.mpsaz.org/page/dual-language",
+      "disposition": "coded",
+      "changes": {
+        "delivery_structure": {
+          "value": "strand",
+          "site_ids": [
+            "site-c6802b3416f55fa39c2b356c2a643aa5"
+          ]
+        }
+      }
+    },
+    {
+      "review_id": "cdfac1d8-29db-46fe-a248-52f116d43739",
+      "supersedes_review_id": null,
+      "school_id": "WP-AZ-S-3394ce267f80",
+      "school_name": "Hermosa Vista Elementary School",
+      "selected_site_id": "site-cdfac1d829db56fe824852f116d43739",
+      "reviewer": "ChatGPT (AI-assisted research draft)",
+      "coded_at": "2026-12-18T13:38:05.296Z",
+      "reference_year": "2025-26",
+      "source_school_year": "2022-23",
+      "coding_method": "researcher_interpretation",
+      "grade_scope": "",
+      "evidence_url": "https://core-docs.s3.amazonaws.com/documents/asset/uploaded_file/1790712/READ_Kinder_Acceptance_Process.pdf#page=2",
+      "source_locator": "2022-23 enrollment rules; current campus listings",
+      "source_quote": "",
+      "notes": "AI-assisted proposed classification; review before submission. Mesa district DLI registration includes program-specific acceptance priorities and a waitlist for in-boundary students, demonstrating selection within zoned schools. Campus corroboration: https://www.mpsaz.org/page/dual-language and https://guerrero.mpsaz.org/page/dual-language",
+      "disposition": "coded",
+      "changes": {
+        "delivery_structure": {
+          "value": "strand",
+          "site_ids": [
+            "site-cdfac1d829db56fe824852f116d43739"
+          ]
+        }
+      }
+    },
+    {
+      "review_id": "a1c73fbb-b55c-4d28-a30b-2994cefe9526",
+      "supersedes_review_id": null,
+      "school_id": "WP-AZ-S-5adf77ca2b5a",
+      "school_name": "Lowell Elementary School",
+      "selected_site_id": "site-a1c73fbbb55c5d28930b2994cefe9526",
+      "reviewer": "ChatGPT (AI-assisted research draft)",
+      "coded_at": "2026-12-18T13:38:05.296Z",
+      "reference_year": "2025-26",
+      "source_school_year": "2025-26",
+      "coding_method": "researcher_interpretation",
+      "grade_scope": "",
+      "evidence_url": "https://lowell.phxschools.org/at-lowell/dli",
+      "source_locator": "2025-26 launch, 2026-27 expansion",
+      "source_quote": "",
+      "notes": "AI-assisted proposed classification; review before submission. DLI is a choice program hosted at Lowell, with participation and grade expansion laid out separately.",
+      "disposition": "coded",
+      "changes": {
+        "delivery_structure": {
+          "value": "strand",
+          "site_ids": [
+            "site-a1c73fbbb55c5d28930b2994cefe9526"
+          ]
+        }
+      }
+    },
+    {
+      "review_id": "a112290f-a314-4201-a6c7-de6e880821e6",
+      "supersedes_review_id": null,
+      "school_id": "CA-S-0044f2864ba8",
+      "school_name": "Balderas Elementary School",
+      "selected_site_id": "site-a112290fa314520186c7de6e880821e6",
+      "reviewer": "ChatGPT (AI-assisted research draft)",
+      "coded_at": "2026-12-18T13:38:05.296Z",
+      "reference_year": "2025-26",
+      "source_school_year": "2025-26",
+      "coding_method": "researcher_interpretation",
+      "grade_scope": "",
+      "evidence_url": "https://resources.finalsite.net/images/v1759938775/fresnouorg/ac6au7ytklm7b54vdoou/DualLanguageImmersionSchools2025-2026.pdf#page=1",
+      "source_locator": "2025-26 roster with current handbook corroboration",
+      "source_quote": "",
+      "notes": "AI-assisted proposed classification; review before submission. District 2025-26 roster specifies separate DLI request at school or through transfers. Current parent handbook confirms resident participation in DLI is distinct from attendance at neighborhood school. 2025-26 roster specifically lists these schools and explains enrollment is requested separately at schools or through transfer office: https://resources.finalsite.net/images/v1759938775/fresnouorg/ac6au7ytklm7b54vdoou/DualLanguageImmersionSchools2025-2026.pdf#page=1 ; applied existing California attendance-area convention. Hmong program; allocation unknown and unchanged.",
+      "disposition": "coded",
+      "changes": {
+        "delivery_structure": {
+          "value": "strand",
+          "site_ids": [
+            "site-a112290fa314520186c7de6e880821e6"
+          ]
+        }
+      }
+    },
+    {
+      "review_id": "3f2a6729-0090-4fe0-a867-92a7cccd660e",
+      "supersedes_review_id": null,
+      "school_id": "CA-S-dddefdbb1fe3",
+      "school_name": "Birney Elementary School",
+      "selected_site_id": "site-3f2a672900905fe0886792a7cccd660e",
+      "reviewer": "ChatGPT (AI-assisted research draft)",
+      "coded_at": "2026-12-18T13:38:05.296Z",
+      "reference_year": "2025-26",
+      "source_school_year": "2025-26",
+      "coding_method": "researcher_interpretation",
+      "grade_scope": "",
+      "evidence_url": "https://resources.finalsite.net/images/v1759938775/fresnouorg/ac6au7ytklm7b54vdoou/DualLanguageImmersionSchools2025-2026.pdf#page=1",
+      "source_locator": "2025-26 roster with current handbook corroboration",
+      "source_quote": "",
+      "notes": "AI-assisted proposed classification; review before submission. District 2025-26 roster specifies separate DLI request at school or through transfers. Current parent handbook confirms resident participation in DLI is distinct from attendance at neighborhood school. 2025-26 roster specifically lists these schools and explains enrollment is requested separately at schools or through transfer office: https://resources.finalsite.net/images/v1759938775/fresnouorg/ac6au7ytklm7b54vdoou/DualLanguageImmersionSchools2025-2026.pdf#page=1 ; applied existing California attendance-area convention.",
+      "disposition": "coded",
+      "changes": {
+        "delivery_structure": {
+          "value": "strand",
+          "site_ids": [
+            "site-3f2a672900905fe0886792a7cccd660e"
+          ]
+        }
+      }
+    },
+    {
+      "review_id": "2464220c-2308-4e7c-a675-8380e34d4012",
+      "supersedes_review_id": null,
+      "school_id": "CA-S-5424b974539e",
+      "school_name": "Burroughs Elementary School",
+      "selected_site_id": "site-2464220c23085e7c86758380e34d4012",
+      "reviewer": "ChatGPT (AI-assisted research draft)",
+      "coded_at": "2026-12-18T13:38:05.296Z",
+      "reference_year": "2025-26",
+      "source_school_year": "2025-26",
+      "coding_method": "researcher_interpretation",
+      "grade_scope": "",
+      "evidence_url": "https://resources.finalsite.net/images/v1759938775/fresnouorg/ac6au7ytklm7b54vdoou/DualLanguageImmersionSchools2025-2026.pdf#page=1",
+      "source_locator": "2025-26 roster with current handbook corroboration",
+      "source_quote": "",
+      "notes": "AI-assisted proposed classification; review before submission. District 2025-26 roster specifies separate DLI request at school or through transfers. Current parent handbook confirms resident participation in DLI is distinct from attendance at neighborhood school. 2025-26 roster specifically lists these schools and explains enrollment is requested separately at schools or through transfer office: https://resources.finalsite.net/images/v1759938775/fresnouorg/ac6au7ytklm7b54vdoou/DualLanguageImmersionSchools2025-2026.pdf#page=1 ; applied existing California attendance-area convention.",
+      "disposition": "coded",
+      "changes": {
+        "delivery_structure": {
+          "value": "strand",
+          "site_ids": [
+            "site-2464220c23085e7c86758380e34d4012"
+          ]
+        }
+      }
+    },
+    {
+      "review_id": "404ebd9a-e6c6-409d-a9e4-e0655d9b1463",
+      "supersedes_review_id": null,
+      "school_id": "CA-S-1658049ba06e",
+      "school_name": "Calwa Elementary School",
+      "selected_site_id": "site-404ebd9ae6c6509db9e4e0655d9b1463",
+      "reviewer": "ChatGPT (AI-assisted research draft)",
+      "coded_at": "2026-12-18T13:38:05.296Z",
+      "reference_year": "2025-26",
+      "source_school_year": "2025-26",
+      "coding_method": "researcher_interpretation",
+      "grade_scope": "",
+      "evidence_url": "https://resources.finalsite.net/images/v1759938775/fresnouorg/ac6au7ytklm7b54vdoou/DualLanguageImmersionSchools2025-2026.pdf#page=1",
+      "source_locator": "2025-26 roster with current handbook corroboration",
+      "source_quote": "",
+      "notes": "AI-assisted proposed classification; review before submission. District 2025-26 roster specifies separate DLI request at school or through transfers. Current parent handbook confirms resident participation in DLI is distinct from attendance at neighborhood school. 2025-26 roster specifically lists these schools and explains enrollment is requested separately at schools or through transfer office: https://resources.finalsite.net/images/v1759938775/fresnouorg/ac6au7ytklm7b54vdoou/DualLanguageImmersionSchools2025-2026.pdf#page=1 ; applied existing California attendance-area convention.",
+      "disposition": "coded",
+      "changes": {
+        "delivery_structure": {
+          "value": "strand",
+          "site_ids": [
+            "site-404ebd9ae6c6509db9e4e0655d9b1463"
+          ]
+        }
+      }
+    },
+    {
+      "review_id": "9dbe7077-d9b3-4d72-a9ca-162ad3e86890",
+      "supersedes_review_id": null,
+      "school_id": "CA-S-6168aad6a90d",
+      "school_name": "Hidalgo Elementary School",
+      "selected_site_id": "site-9dbe7077d9b35d72a9ca162ad3e86890",
+      "reviewer": "ChatGPT (AI-assisted research draft)",
+      "coded_at": "2026-12-18T13:38:05.296Z",
+      "reference_year": "2025-26",
+      "source_school_year": "2025-26",
+      "coding_method": "researcher_interpretation",
+      "grade_scope": "",
+      "evidence_url": "https://resources.finalsite.net/images/v1759938775/fresnouorg/ac6au7ytklm7b54vdoou/DualLanguageImmersionSchools2025-2026.pdf#page=1",
+      "source_locator": "2025-26 roster with current handbook corroboration",
+      "source_quote": "",
+      "notes": "AI-assisted proposed classification; review before submission. District 2025-26 roster specifies separate DLI request at school or through transfers. Current parent handbook confirms resident participation in DLI is distinct from attendance at neighborhood school. 2025-26 roster specifically lists these schools and explains enrollment is requested separately at schools or through transfer office: https://resources.finalsite.net/images/v1759938775/fresnouorg/ac6au7ytklm7b54vdoou/DualLanguageImmersionSchools2025-2026.pdf#page=1 ; applied existing California attendance-area convention.",
+      "disposition": "coded",
+      "changes": {
+        "delivery_structure": {
+          "value": "strand",
+          "site_ids": [
+            "site-9dbe7077d9b35d72a9ca162ad3e86890"
+          ]
+        }
+      }
+    },
+    {
+      "review_id": "ea4a7e30-8d8c-4e1a-ab17-81746f96ddac",
+      "supersedes_review_id": null,
+      "school_id": "CA-S-b250907c7dcb",
+      "school_name": "Juan Felipe Herrera Elementary School",
+      "selected_site_id": "site-ea4a7e308d8c5e1abb1781746f96ddac",
+      "reviewer": "ChatGPT (AI-assisted research draft)",
+      "coded_at": "2026-12-18T13:38:05.296Z",
+      "reference_year": "2025-26",
+      "source_school_year": "2025-26",
+      "coding_method": "researcher_interpretation",
+      "grade_scope": "",
+      "evidence_url": "https://resources.finalsite.net/images/v1759938775/fresnouorg/ac6au7ytklm7b54vdoou/DualLanguageImmersionSchools2025-2026.pdf#page=1",
+      "source_locator": "2025-26 roster with current handbook corroboration",
+      "source_quote": "",
+      "notes": "AI-assisted proposed classification; review before submission. District 2025-26 roster specifies separate DLI request at school or through transfers. Current parent handbook confirms resident participation in DLI is distinct from attendance at neighborhood school. 2025-26 roster specifically lists these schools and explains enrollment is requested separately at schools or through transfer office: https://resources.finalsite.net/images/v1759938775/fresnouorg/ac6au7ytklm7b54vdoou/DualLanguageImmersionSchools2025-2026.pdf#page=1 ; applied existing California attendance-area convention.",
+      "disposition": "coded",
+      "changes": {
+        "delivery_structure": {
+          "value": "strand",
+          "site_ids": [
+            "site-ea4a7e308d8c5e1abb1781746f96ddac"
+          ]
+        }
+      }
+    },
+    {
+      "review_id": "6582b618-469a-48ff-af30-c70b7afe62b8",
+      "supersedes_review_id": null,
+      "school_id": "CA-S-2e9ad684fece",
+      "school_name": "Lane Elementary School",
+      "selected_site_id": "site-6582b618469a58ff8f30c70b7afe62b8",
+      "reviewer": "ChatGPT (AI-assisted research draft)",
+      "coded_at": "2026-12-18T13:38:05.296Z",
+      "reference_year": "2025-26",
+      "source_school_year": "2025-26",
+      "coding_method": "researcher_interpretation",
+      "grade_scope": "",
+      "evidence_url": "https://resources.finalsite.net/images/v1759938775/fresnouorg/ac6au7ytklm7b54vdoou/DualLanguageImmersionSchools2025-2026.pdf#page=1",
+      "source_locator": "2025-26 roster with current handbook corroboration",
+      "source_quote": "",
+      "notes": "AI-assisted proposed classification; review before submission. District 2025-26 roster specifies separate DLI request at school or through transfers. Current parent handbook confirms resident participation in DLI is distinct from attendance at neighborhood school. 2025-26 roster specifically lists these schools and explains enrollment is requested separately at schools or through transfer office: https://resources.finalsite.net/images/v1759938775/fresnouorg/ac6au7ytklm7b54vdoou/DualLanguageImmersionSchools2025-2026.pdf#page=1 ; applied existing California attendance-area convention.",
+      "disposition": "coded",
+      "changes": {
+        "delivery_structure": {
+          "value": "strand",
+          "site_ids": [
+            "site-6582b618469a58ff8f30c70b7afe62b8"
+          ]
+        }
+      }
+    },
+    {
+      "review_id": "5b819c4d-2f0b-409a-af0d-6321ecf67335",
+      "supersedes_review_id": null,
+      "school_id": "CA-S-9bf6f45b3d3e",
+      "school_name": "Leavenworth Elementary School",
+      "selected_site_id": "site-5b819c4d2f0b509a8f0d6321ecf67335",
+      "reviewer": "ChatGPT (AI-assisted research draft)",
+      "coded_at": "2026-12-18T13:38:05.296Z",
+      "reference_year": "2025-26",
+      "source_school_year": "2025-26",
+      "coding_method": "researcher_interpretation",
+      "grade_scope": "",
+      "evidence_url": "https://resources.finalsite.net/images/v1759938775/fresnouorg/ac6au7ytklm7b54vdoou/DualLanguageImmersionSchools2025-2026.pdf#page=1",
+      "source_locator": "2025-26 roster with current handbook corroboration",
+      "source_quote": "",
+      "notes": "AI-assisted proposed classification; review before submission. District 2025-26 roster specifies separate DLI request at school or through transfers. Current parent handbook confirms resident participation in DLI is distinct from attendance at neighborhood school. 2025-26 roster specifically lists these schools and explains enrollment is requested separately at schools or through transfer office: https://resources.finalsite.net/images/v1759938775/fresnouorg/ac6au7ytklm7b54vdoou/DualLanguageImmersionSchools2025-2026.pdf#page=1 ; applied existing California attendance-area convention.",
+      "disposition": "coded",
+      "changes": {
+        "delivery_structure": {
+          "value": "strand",
+          "site_ids": [
+            "site-5b819c4d2f0b509a8f0d6321ecf67335"
+          ]
+        }
+      }
+    },
+    {
+      "review_id": "17fc7d85-ede8-460f-aaeb-bcc7ce4c6b46",
+      "supersedes_review_id": null,
+      "school_id": "CA-S-af5056882df0",
+      "school_name": "Rowell Elementary School",
+      "selected_site_id": "site-17fc7d85ede8560fbaebbcc7ce4c6b46",
+      "reviewer": "ChatGPT (AI-assisted research draft)",
+      "coded_at": "2026-12-18T13:38:05.296Z",
+      "reference_year": "2025-26",
+      "source_school_year": "2025-26",
+      "coding_method": "researcher_interpretation",
+      "grade_scope": "",
+      "evidence_url": "https://resources.finalsite.net/images/v1759938775/fresnouorg/ac6au7ytklm7b54vdoou/DualLanguageImmersionSchools2025-2026.pdf#page=1",
+      "source_locator": "2025-26 roster with current handbook corroboration",
+      "source_quote": "",
+      "notes": "AI-assisted proposed classification; review before submission. District 2025-26 roster specifies separate DLI request at school or through transfers. Current parent handbook confirms resident participation in DLI is distinct from attendance at neighborhood school. 2025-26 roster specifically lists these schools and explains enrollment is requested separately at schools or through transfer office: https://resources.finalsite.net/images/v1759938775/fresnouorg/ac6au7ytklm7b54vdoou/DualLanguageImmersionSchools2025-2026.pdf#page=1 ; applied existing California attendance-area convention.",
+      "disposition": "coded",
+      "changes": {
+        "delivery_structure": {
+          "value": "strand",
+          "site_ids": [
+            "site-17fc7d85ede8560fbaebbcc7ce4c6b46"
+          ]
+        }
+      }
+    },
+    {
+      "review_id": "1fa1bc65-ef8c-467e-a052-fdd985718cc6",
+      "supersedes_review_id": null,
+      "school_id": "CA-S-4eaaf7d21e5e",
+      "school_name": "Sunset Elementary School",
+      "selected_site_id": "site-1fa1bc65ef8c567ea052fdd985718cc6",
+      "reviewer": "ChatGPT (AI-assisted research draft)",
+      "coded_at": "2026-12-18T13:38:05.296Z",
+      "reference_year": "2025-26",
+      "source_school_year": "2025-26",
+      "coding_method": "researcher_interpretation",
+      "grade_scope": "",
+      "evidence_url": "https://resources.finalsite.net/images/v1759938775/fresnouorg/ac6au7ytklm7b54vdoou/DualLanguageImmersionSchools2025-2026.pdf#page=1",
+      "source_locator": "2025-26 roster with current handbook corroboration",
+      "source_quote": "",
+      "notes": "AI-assisted proposed classification; review before submission. District 2025-26 roster specifies separate DLI request at school or through transfers. Current parent handbook confirms resident participation in DLI is distinct from attendance at neighborhood school. 2025-26 roster specifically lists these schools and explains enrollment is requested separately at schools or through transfer office: https://resources.finalsite.net/images/v1759938775/fresnouorg/ac6au7ytklm7b54vdoou/DualLanguageImmersionSchools2025-2026.pdf#page=1 ; applied existing California attendance-area convention.",
+      "disposition": "coded",
+      "changes": {
+        "delivery_structure": {
+          "value": "strand",
+          "site_ids": [
+            "site-1fa1bc65ef8c567ea052fdd985718cc6"
+          ]
+        }
+      }
+    },
+    {
+      "review_id": "43339ae2-7566-4e1d-a0ce-a74e5e0f1d19",
+      "supersedes_review_id": null,
+      "school_id": "CA-S-3a936d65058b",
+      "school_name": "Vang Pao Elementary School",
+      "selected_site_id": "site-43339ae275665e1d90cea74e5e0f1d19",
+      "reviewer": "ChatGPT (AI-assisted research draft)",
+      "coded_at": "2026-12-18T13:38:05.296Z",
+      "reference_year": "2025-26",
+      "source_school_year": "2025-26",
+      "coding_method": "researcher_interpretation",
+      "grade_scope": "",
+      "evidence_url": "https://resources.finalsite.net/images/v1759938775/fresnouorg/ac6au7ytklm7b54vdoou/DualLanguageImmersionSchools2025-2026.pdf#page=1",
+      "source_locator": "2025-26 roster with current handbook corroboration",
+      "source_quote": "",
+      "notes": "AI-assisted proposed classification; review before submission. District 2025-26 roster specifies separate DLI request at school or through transfers. Current parent handbook confirms resident participation in DLI is distinct from attendance at neighborhood school. 2025-26 roster specifically lists these schools and explains enrollment is requested separately at schools or through transfer office: https://resources.finalsite.net/images/v1759938775/fresnouorg/ac6au7ytklm7b54vdoou/DualLanguageImmersionSchools2025-2026.pdf#page=1 ; applied existing California attendance-area convention. Hmong program; allocation unknown and unchanged.",
+      "disposition": "coded",
+      "changes": {
+        "delivery_structure": {
+          "value": "strand",
+          "site_ids": [
+            "site-43339ae275665e1d90cea74e5e0f1d19"
+          ]
+        }
+      }
+    },
+    {
+      "review_id": "f21d6f87-207d-4ea6-aeb8-5b2cf2302f81",
+      "supersedes_review_id": null,
+      "school_id": "CA-S-008630b6f453",
+      "school_name": "Winchell Elementary School",
+      "selected_site_id": "site-f21d6f87207d5ea69eb85b2cf2302f81",
+      "reviewer": "ChatGPT (AI-assisted research draft)",
+      "coded_at": "2026-12-18T13:38:05.296Z",
+      "reference_year": "2025-26",
+      "source_school_year": "2025-26",
+      "coding_method": "researcher_interpretation",
+      "grade_scope": "",
+      "evidence_url": "https://resources.finalsite.net/images/v1759938775/fresnouorg/ac6au7ytklm7b54vdoou/DualLanguageImmersionSchools2025-2026.pdf#page=1",
+      "source_locator": "2025-26 roster with current handbook corroboration",
+      "source_quote": "",
+      "notes": "AI-assisted proposed classification; review before submission. District 2025-26 roster specifies separate DLI request at school or through transfers. Current parent handbook confirms resident participation in DLI is distinct from attendance at neighborhood school. 2025-26 roster specifically lists these schools and explains enrollment is requested separately at schools or through transfer office: https://resources.finalsite.net/images/v1759938775/fresnouorg/ac6au7ytklm7b54vdoou/DualLanguageImmersionSchools2025-2026.pdf#page=1 ; applied existing California attendance-area convention.",
+      "disposition": "coded",
+      "changes": {
+        "delivery_structure": {
+          "value": "strand",
+          "site_ids": [
+            "site-f21d6f87207d5ea69eb85b2cf2302f81"
+          ]
+        }
+      }
+    },
+    {
+      "review_id": "172e03cb-c97a-44a4-a91a-a62c301c0aec",
+      "supersedes_review_id": null,
+      "school_id": "WP-CO-S-4262db85ed1a",
+      "school_name": "Harris Bilingual Elementary School",
+      "selected_site_id": "site-172e03cbc97a54a4991aa62c301c0aec",
+      "reviewer": "ChatGPT (AI-assisted research draft)",
+      "coded_at": "2026-12-18T13:38:05.296Z",
+      "reference_year": "2026-27",
+      "source_school_year": null,
+      "coding_method": "researcher_interpretation",
+      "grade_scope": "",
+      "evidence_url": "https://www.psdschools.org/choose-psd/frequently-asked-questions-about-registration-in-psd/programs-options-faq",
+      "source_locator": "undated/current page",
+      "source_quote": "",
+      "notes": "AI-assisted proposed classification; review before submission. District describes Harris as a choice-only school offering full Spanish-English immersion.  Source describes current conditions only; do not backdate automatically to 2025-26.",
+      "disposition": "coded",
+      "changes": {
+        "delivery_structure": {
+          "value": "whole_school",
+          "site_ids": [
+            "site-172e03cbc97a54a4991aa62c301c0aec"
+          ]
+        }
+      }
+    },
+    {
+      "review_id": "2ce35107-8d07-4176-aaa2-5eda60c7909a",
+      "supersedes_review_id": null,
+      "school_id": "SE-GA-S-e0fb8b1910b2",
+      "school_name": "Barack Obama Elementary School",
+      "selected_site_id": "site-2ce351078d0751768aa25eda60c7909a",
+      "reviewer": "ChatGPT (AI-assisted research draft)",
+      "coded_at": "2026-12-18T13:38:05.296Z",
+      "reference_year": "2025-26",
+      "source_school_year": "2023-24",
+      "coding_method": "researcher_interpretation",
+      "grade_scope": "",
+      "evidence_url": "https://cdn.dekalbschoolsga.org/documents/budget/2024/fy24-dcsd-final-budget-book-6-29-23.pdf#page=108",
+      "source_locator": "2023-24 and November 2024",
+      "source_quote": "",
+      "notes": "AI-assisted proposed classification; review before submission. District budget describes multiple programs per school and assigns additional DLI staffing at each of the four campuses. District choice inventory also lists separate DLI lottery. Secondary corroboration: https://www.dekalbschoolsga.org/documents/sap/2024/11-06/learning-programs.pdf#page=25",
+      "disposition": "coded",
+      "changes": {
+        "delivery_structure": {
+          "value": "strand",
+          "site_ids": [
+            "site-2ce351078d0751768aa25eda60c7909a"
+          ]
+        }
+      }
+    },
+    {
+      "review_id": "6c864a4a-1079-4703-ae30-003b2dd2e034",
+      "supersedes_review_id": null,
+      "school_id": "SE-GA-S-80ab87061408",
+      "school_name": "Evansdale Elementary School",
+      "selected_site_id": "site-6c864a4a107957038e30003b2dd2e034",
+      "reviewer": "ChatGPT (AI-assisted research draft)",
+      "coded_at": "2026-12-18T13:38:05.296Z",
+      "reference_year": "2025-26",
+      "source_school_year": "2023-24",
+      "coding_method": "researcher_interpretation",
+      "grade_scope": "",
+      "evidence_url": "https://cdn.dekalbschoolsga.org/documents/budget/2024/fy24-dcsd-final-budget-book-6-29-23.pdf#page=108",
+      "source_locator": "2023-24 and November 2024",
+      "source_quote": "",
+      "notes": "AI-assisted proposed classification; review before submission. District budget describes multiple programs per school and assigns additional DLI staffing at each of the four campuses. District choice inventory also lists separate DLI lottery. Secondary corroboration: https://www.dekalbschoolsga.org/documents/sap/2024/11-06/learning-programs.pdf#page=25",
+      "disposition": "coded",
+      "changes": {
+        "delivery_structure": {
+          "value": "strand",
+          "site_ids": [
+            "site-6c864a4a107957038e30003b2dd2e034"
+          ]
+        }
+      }
+    },
+    {
+      "review_id": "bf38f545-1bbe-4a5d-a01e-71e3ca91482f",
+      "supersedes_review_id": null,
+      "school_id": "SE-GA-S-b78f78bff7dc",
+      "school_name": "Pleasantdale Elementary School",
+      "selected_site_id": "site-bf38f5451bbe5a5da01e71e3ca91482f",
+      "reviewer": "ChatGPT (AI-assisted research draft)",
+      "coded_at": "2026-12-18T13:38:05.296Z",
+      "reference_year": "2025-26",
+      "source_school_year": "2023-24",
+      "coding_method": "researcher_interpretation",
+      "grade_scope": "",
+      "evidence_url": "https://cdn.dekalbschoolsga.org/documents/budget/2024/fy24-dcsd-final-budget-book-6-29-23.pdf#page=108",
+      "source_locator": "2023-24 and November 2024",
+      "source_quote": "",
+      "notes": "AI-assisted proposed classification; review before submission. District budget describes multiple programs per school and assigns additional DLI staffing at each of the four campuses. District choice inventory also lists separate DLI lottery. Secondary corroboration: https://www.dekalbschoolsga.org/documents/sap/2024/11-06/learning-programs.pdf#page=25",
+      "disposition": "coded",
+      "changes": {
+        "delivery_structure": {
+          "value": "strand",
+          "site_ids": [
+            "site-bf38f5451bbe5a5da01e71e3ca91482f"
+          ]
+        }
+      }
+    },
+    {
+      "review_id": "45868302-51a1-4109-a36e-2e0c332174e8",
+      "supersedes_review_id": null,
+      "school_id": "SE-GA-S-8604791325fc",
+      "school_name": "Rockbridge Elementary School",
+      "selected_site_id": "site-4586830251a15109b36e2e0c332174e8",
+      "reviewer": "ChatGPT (AI-assisted research draft)",
+      "coded_at": "2026-12-18T13:38:05.296Z",
+      "reference_year": "2025-26",
+      "source_school_year": "2023-24",
+      "coding_method": "researcher_interpretation",
+      "grade_scope": "",
+      "evidence_url": "https://cdn.dekalbschoolsga.org/documents/budget/2024/fy24-dcsd-final-budget-book-6-29-23.pdf#page=108",
+      "source_locator": "2023-24 and November 2024",
+      "source_quote": "",
+      "notes": "AI-assisted proposed classification; review before submission. District budget describes multiple programs per school and assigns additional DLI staffing at each of the four campuses. District choice inventory also lists separate DLI lottery. Secondary corroboration: https://www.dekalbschoolsga.org/documents/sap/2024/11-06/learning-programs.pdf#page=25",
+      "disposition": "coded",
+      "changes": {
+        "delivery_structure": {
+          "value": "strand",
+          "site_ids": [
+            "site-4586830251a15109b36e2e0c332174e8"
+          ]
+        }
+      }
+    },
+    {
+      "review_id": "cc83d287-4f35-4cc9-a69c-2d5931c085d5",
+      "supersedes_review_id": null,
+      "school_id": "SE-GA-S-91daefb7331f",
+      "school_name": "Bethesda Elementary School",
+      "selected_site_id": "site-cc83d2874f355cc9969c2d5931c085d5",
+      "reviewer": "ChatGPT (AI-assisted research draft)",
+      "coded_at": "2026-12-18T13:38:05.296Z",
+      "reference_year": "2025-26",
+      "source_school_year": "2025-26",
+      "coding_method": "researcher_interpretation",
+      "grade_scope": "",
+      "evidence_url": "https://resources.finalsite.net/images/v1737476677/gcpsk12org/dt8rdgapxs19xld0vu67/26_DLIGuidelines_Englisheq.pdf#page=1",
+      "source_locator": "2025-26",
+      "source_quote": "",
+      "notes": "AI-assisted proposed classification; review before submission. District guidelines list the campuses and require a separate DLI registration in addition to kindergarten registration at the zoned school. District guidelines also establish waitlists for in-zone students. Separate program enrollment within attendance-zone schools.",
+      "disposition": "coded",
+      "changes": {
+        "delivery_structure": {
+          "value": "strand",
+          "site_ids": [
+            "site-cc83d2874f355cc9969c2d5931c085d5"
+          ]
+        }
+      }
+    },
+    {
+      "review_id": "c1914865-25f1-4382-a2c7-246a8260d837",
+      "supersedes_review_id": null,
+      "school_id": "SE-GA-S-1c620a1819ad",
+      "school_name": "Camp Creek Elementary School",
+      "selected_site_id": "site-c191486525f15382b2c7246a8260d837",
+      "reviewer": "ChatGPT (AI-assisted research draft)",
+      "coded_at": "2026-12-18T13:38:05.296Z",
+      "reference_year": "2025-26",
+      "source_school_year": "2025-26",
+      "coding_method": "researcher_interpretation",
+      "grade_scope": "",
+      "evidence_url": "https://resources.finalsite.net/images/v1737476677/gcpsk12org/dt8rdgapxs19xld0vu67/26_DLIGuidelines_Englisheq.pdf#page=1",
+      "source_locator": "2025-26",
+      "source_quote": "",
+      "notes": "AI-assisted proposed classification; review before submission. District guidelines list the campuses and require a separate DLI registration in addition to kindergarten registration at the zoned school. District guidelines also establish waitlists for in-zone students. Separate program enrollment within attendance-zone schools.",
+      "disposition": "coded",
+      "changes": {
+        "delivery_structure": {
+          "value": "strand",
+          "site_ids": [
+            "site-c191486525f15382b2c7246a8260d837"
+          ]
+        }
+      }
+    },
+    {
+      "review_id": "05dd79bf-f109-48f7-a916-44e1269c7ce2",
+      "supersedes_review_id": null,
+      "school_id": "SE-GA-S-1d1653a6d646",
+      "school_name": "Hopkins Elementary School",
+      "selected_site_id": "site-05dd79bff10958f7991644e1269c7ce2",
+      "reviewer": "ChatGPT (AI-assisted research draft)",
+      "coded_at": "2026-12-18T13:38:05.296Z",
+      "reference_year": "2025-26",
+      "source_school_year": "2025-26",
+      "coding_method": "researcher_interpretation",
+      "grade_scope": "",
+      "evidence_url": "https://resources.finalsite.net/images/v1737476677/gcpsk12org/dt8rdgapxs19xld0vu67/26_DLIGuidelines_Englisheq.pdf#page=1",
+      "source_locator": "2025-26",
+      "source_quote": "",
+      "notes": "AI-assisted proposed classification; review before submission. District guidelines list the campuses and require a separate DLI registration in addition to kindergarten registration at the zoned school. District guidelines also establish waitlists for in-zone students. Separate program enrollment within attendance-zone schools.",
+      "disposition": "coded",
+      "changes": {
+        "delivery_structure": {
+          "value": "strand",
+          "site_ids": [
+            "site-05dd79bff10958f7991644e1269c7ce2"
+          ]
+        }
+      }
+    },
+    {
+      "review_id": "b2df28eb-8094-4164-abe2-beba2067b753",
+      "supersedes_review_id": null,
+      "school_id": "SE-GA-S-a05fd2aa4748",
+      "school_name": "Meadowcreek Elementary School",
+      "selected_site_id": "site-b2df28eb809451649be2beba2067b753",
+      "reviewer": "ChatGPT (AI-assisted research draft)",
+      "coded_at": "2026-12-18T13:38:05.296Z",
+      "reference_year": "2025-26",
+      "source_school_year": "2025-26",
+      "coding_method": "researcher_interpretation",
+      "grade_scope": "",
+      "evidence_url": "https://resources.finalsite.net/images/v1737476677/gcpsk12org/dt8rdgapxs19xld0vu67/26_DLIGuidelines_Englisheq.pdf#page=1",
+      "source_locator": "2025-26",
+      "source_quote": "",
+      "notes": "AI-assisted proposed classification; review before submission. District guidelines list the campuses and require a separate DLI registration in addition to kindergarten registration at the zoned school. District guidelines also establish waitlists for in-zone students. Separate program enrollment within attendance-zone schools.",
+      "disposition": "coded",
+      "changes": {
+        "delivery_structure": {
+          "value": "strand",
+          "site_ids": [
+            "site-b2df28eb809451649be2beba2067b753"
+          ]
+        }
+      }
+    },
+    {
+      "review_id": "29df3337-241f-48d4-abf5-6a75ed0d1488",
+      "supersedes_review_id": null,
+      "school_id": "NE5-MA-S-6ceba12616de",
+      "school_name": "Carlton M. Viveiros Elementary School",
+      "selected_site_id": "site-29df3337241f58d4abf56a75ed0d1488",
+      "reviewer": "ChatGPT (AI-assisted research draft)",
+      "coded_at": "2026-12-18T13:38:05.296Z",
+      "reference_year": "2025-26",
+      "source_school_year": "2025-26",
+      "coding_method": "explicit_source_statement",
+      "grade_scope": "",
+      "evidence_url": "https://resources.finalsite.net/images/v1775058099/ur6yv4qa0vi9rg0dix8a/Viveiros_Final_Budget.pdf#page=3",
+      "source_locator": "2026 budget for SY27, comparison to SY26",
+      "source_quote": "",
+      "notes": "AI-assisted proposed classification; review before submission. School budget explicitly identifies a dual language strand, separately identifies general education/inclusion classrooms, and compares staffing between years.",
+      "disposition": "coded",
+      "changes": {
+        "delivery_structure": {
+          "value": "strand",
+          "site_ids": [
+            "site-29df3337241f58d4abf56a75ed0d1488"
+          ]
+        }
+      }
+    },
+    {
+      "review_id": "30186b57-b7a4-4434-a04e-740482b1aba2",
+      "supersedes_review_id": null,
+      "school_id": "NE5-MA-S-bd330eb16494",
+      "school_name": "Worcester Dual Language Magnet School",
+      "selected_site_id": "site-30186b57b7a45434b04e740482b1aba2",
+      "reviewer": "ChatGPT (AI-assisted research draft)",
+      "coded_at": "2026-12-18T13:38:05.296Z",
+      "reference_year": "2025-26",
+      "source_school_year": "2025-26",
+      "coding_method": "researcher_interpretation",
+      "grade_scope": "",
+      "evidence_url": "https://www.worcesterschools.org/o/wa/article/2805204",
+      "source_locator": "April 6, 2026",
+      "source_quote": "",
+      "notes": "AI-assisted proposed classification; review before submission. District says the PreK-6 magnet admits students citywide through the school's lottery and they study in both languages; expansion to grades 7-8 in 2026-27.",
+      "disposition": "coded",
+      "changes": {
+        "delivery_structure": {
+          "value": "whole_school",
+          "site_ids": [
+            "site-30186b57b7a45434b04e740482b1aba2"
+          ]
+        }
+      }
+    },
+    {
+      "review_id": "6f1c1ef0-eccf-4db6-a56d-73334bb9f6f2",
+      "supersedes_review_id": null,
+      "school_id": "WP-NE-S-14dbd21c72a4",
+      "school_name": "Bryan Elementary School",
+      "selected_site_id": "site-6f1c1ef0eccf5db6956d73334bb9f6f2",
+      "reviewer": "ChatGPT (AI-assisted research draft)",
+      "coded_at": "2026-12-18T13:38:05.296Z",
+      "reference_year": "2026-27",
+      "source_school_year": null,
+      "coding_method": "researcher_interpretation",
+      "grade_scope": "",
+      "evidence_url": "https://lexschools.org/schools/bryan-elementary/",
+      "source_locator": "undated/current page",
+      "source_quote": "",
+      "notes": "AI-assisted proposed classification; review before submission. District describes Bryan as its K-5 dual language academy, teaching both English and Spanish; municipality's 2024 plan shows other schools organized in regular grade-step campuses and Bryan differentiated as bilingual academy. Corroboration: https://info.cityoflex.com/pubrecdocs/2024_lex_comp_plan_update.pdf#page=49 Source describes current conditions only; do not backdate automatically to 2025-26.",
+      "disposition": "coded",
+      "changes": {
+        "delivery_structure": {
+          "value": "whole_school",
+          "site_ids": [
+            "site-6f1c1ef0eccf5db6956d73334bb9f6f2"
+          ]
+        }
+      }
+    },
+    {
+      "review_id": "f9a9db92-e310-4d54-a0fd-540f73177bb7",
+      "supersedes_review_id": null,
+      "school_id": "M6-NJ-S-5624f9a78dad",
+      "school_name": "Community Park School",
+      "selected_site_id": "site-f9a9db92e3105d54a0fd540f73177bb7",
+      "reviewer": "ChatGPT (AI-assisted research draft)",
+      "coded_at": "2026-12-18T13:38:05.296Z",
+      "reference_year": "2026-27",
+      "source_school_year": "2026-27",
+      "coding_method": "explicit_source_statement",
+      "grade_scope": "",
+      "evidence_url": "https://www.towntopics.com/2026/10/21/pps-dual-language-immersion-program-on-school-board-agenda-for-oct-27/",
+      "source_locator": "October 21, 2026",
+      "source_quote": "",
+      "notes": "AI-assisted proposed classification; review before submission. Local reporting explicitly states the program covers the entire school and all students study the core curriculum in English and Spanish. The April 2026 board discussion considered a future non-DLI track. Board voted to replace DLI with Spanish intensive curriculum from 2027-28: https://resources.finalsite.net/images/v1795445407/princetonk12org/a5mmdsyyr1nmiq6q7yck/BOEMeetingSummary11172026.pdf#page=1. Do not mark currently closed. Source describes current conditions only; do not backdate automatically to 2025-26.",
+      "disposition": "coded",
+      "changes": {
+        "delivery_structure": {
+          "value": "whole_school",
+          "site_ids": [
+            "site-f9a9db92e3105d54a0fd540f73177bb7"
+          ]
+        }
+      }
+    },
+    {
+      "review_id": "dacec40d-46bf-40c2-af01-d9b759deb144",
+      "supersedes_review_id": null,
+      "school_id": "WP-NM-S-37490147a0d0",
+      "school_name": "Albuquerque Bilingual Academy",
+      "selected_site_id": "site-dacec40d46bf50c29f01d9b759deb144",
+      "reviewer": "ChatGPT (AI-assisted research draft)",
+      "coded_at": "2026-12-18T13:38:05.296Z",
+      "reference_year": "2025-26",
+      "source_school_year": "2024-25",
+      "coding_method": "researcher_interpretation",
+      "grade_scope": "",
+      "evidence_url": "https://web.ped.nm.gov/wp-content/uploads/2024/12/ABA-2024-25-Renewal-Preliminary-Part-A-New-BM-Revised-09.05.24.docx.pdf#page=2",
+      "source_locator": "2024-25 renewal",
+      "source_quote": "",
+      "notes": "AI-assisted proposed classification; review before submission. Charter renewal identifies dual language as the foundation of the school's educational design. Current school handbook corroborates 50/50 school model: https://resources.finalsite.net/images/v1740083781/lpelccom/le2bwe48axkjvuleqvuc/ABA_STUDENTHANDBOOK.pdf#page=9",
+      "disposition": "coded",
+      "changes": {
+        "delivery_structure": {
+          "value": "whole_school",
+          "site_ids": [
+            "site-dacec40d46bf50c29f01d9b759deb144"
+          ]
+        }
+      }
+    },
+    {
+      "review_id": "388963f9-fa19-4052-a2cb-ba1d5c2fef56",
+      "supersedes_review_id": null,
+      "school_id": "WP-NM-S-2b3732e5ec33",
+      "school_name": "Corrales International School",
+      "selected_site_id": "site-388963f9fa195052a2cbba1d5c2fef56",
+      "reviewer": "ChatGPT (AI-assisted research draft)",
+      "coded_at": "2026-12-18T13:38:05.296Z",
+      "reference_year": "2026-27",
+      "source_school_year": null,
+      "coding_method": "researcher_interpretation",
+      "grade_scope": "",
+      "evidence_url": "https://corralesis.org/our-programs/primaryyearsprogramme/",
+      "source_locator": "undated/current page",
+      "source_quote": "",
+      "notes": "AI-assisted proposed classification; review before submission. School describes its elementary IB instructional structure as bilingual; grade-level teaching teams share students for English and Spanish content. Family handbook https://corralesis.org/wp-content/uploads/2023/11/23-24-CIS-FAMILY-HANDBOOK-1.pdf#page=8 ; elementary only. Source describes current conditions only; do not backdate automatically to 2025-26.",
+      "disposition": "coded",
+      "changes": {
+        "delivery_structure": {
+          "value": "whole_school",
+          "site_ids": [
+            "site-388963f9fa195052a2cbba1d5c2fef56"
+          ]
+        }
+      }
+    },
+    {
+      "review_id": "8bca99f0-d65b-4309-a0ab-c34561b181a5",
+      "supersedes_review_id": null,
+      "school_id": "TX-S057909133",
+      "school_name": "HICKMAN EL",
+      "selected_site_id": "site_candidate-8bca99f0d65b5309b0abc34561b181a5",
+      "reviewer": "ChatGPT (AI-assisted research draft)",
+      "coded_at": "2026-12-18T13:38:05.296Z",
+      "reference_year": "2025-26",
+      "source_school_year": "2025-26",
+      "coding_method": "researcher_interpretation",
+      "grade_scope": "",
+      "evidence_url": "https://garlandisd.net/newsroom/thriving-two-languages-inside-gisds-dual-language-immersion-program",
+      "source_locator": "September 5, 2025",
+      "source_quote": "",
+      "notes": "AI-assisted proposed classification; review before submission. District reports the Vietnamese program enrolls 272 students spread across Hickman, Lister and Parsons pre-K, including 127 at Hickman. Families specifically select the program. Applies to Vietnamese records, not separate Spanish lead at Lister.",
+      "disposition": "coded",
+      "changes": {
+        "delivery_structure": {
+          "value": "strand",
+          "site_ids": [
+            "site_candidate-8bca99f0d65b5309b0abc34561b181a5"
+          ]
+        }
+      }
+    },
+    {
+      "review_id": "0c9656b1-9b98-4eb4-a1e9-2af2c1b73b51",
+      "supersedes_review_id": null,
+      "school_id": "TX-S057909147",
+      "school_name": "VERNAL LISTER EL",
+      "selected_site_id": "site_candidate-0c9656b19b985eb481e92af2c1b73b51",
+      "reviewer": "ChatGPT (AI-assisted research draft)",
+      "coded_at": "2026-12-18T13:38:05.296Z",
+      "reference_year": "2025-26",
+      "source_school_year": "2025-26",
+      "coding_method": "researcher_interpretation",
+      "grade_scope": "",
+      "evidence_url": "https://garlandisd.net/newsroom/thriving-two-languages-inside-gisds-dual-language-immersion-program",
+      "source_locator": "September 5, 2025",
+      "source_quote": "",
+      "notes": "AI-assisted proposed classification; review before submission. District reports the Vietnamese program enrolls 272 students spread across Hickman, Lister and Parsons pre-K, including 127 at Hickman. Families specifically select the program. Applies to Vietnamese records, not separate Spanish lead at Lister.",
+      "disposition": "coded",
+      "changes": {
+        "delivery_structure": {
+          "value": "strand",
+          "site_ids": [
+            "site_candidate-0c9656b19b985eb481e92af2c1b73b51"
+          ]
+        }
+      }
+    }
+  ],
+  "batches": []
+}
