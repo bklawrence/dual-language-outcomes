@@ -1,0 +1,66 @@
+{
+  "batch_id": "44936de0-d5c0-4a9f-b79c-c0233c6a086d",
+  "records": [
+    {
+      "changes": {
+        "delivery_structure": {
+          "site_ids": [
+            "site_candidate-52cfe4e225d35ada86bdbdabe15a7a1e"
+          ],
+          "value": "strand"
+        }
+      },
+      "coded_at": "2026-11-16T16:44:04.845Z",
+      "coding_method": "researcher_interpretation",
+      "disposition": "coded",
+      "evidence_url": "https://wsryanes.dentonisd.org/academics/first-grade",
+      "grade_scope": "",
+      "notes": "",
+      "reference_year": "2025-26",
+      "review_id": "ca951273-0ca8-4931-acc9-7e6b3a7f6add",
+      "reviewer": "bklawrence",
+      "school_id": "TX-S061901113",
+      "school_name": "Ryan Elementary",
+      "selected_site_id": "site_candidate-52cfe4e225d35ada86bdbdabe15a7a1e",
+      "source_locator": "",
+      "source_quote": "",
+      "source_school_year": null,
+      "supersedes_review_id": null
+    },
+    {
+      "changes": {
+        "delivery_structure": {
+          "site_ids": [
+            "site_candidate-3657771ae0a159368ac1aa3d78228906"
+          ],
+          "value": "strand"
+        }
+      },
+      "coded_at": "2026-11-16T16:44:59.345Z",
+      "coding_method": "researcher_interpretation",
+      "disposition": "coded",
+      "evidence_url": "https://alexanderes.dentonisd.org/our-school/staff-directory",
+      "grade_scope": "",
+      "notes": "",
+      "reference_year": "2025-26",
+      "review_id": "f3a36dcf-bce2-49c2-858c-da9e09c32a9f",
+      "reviewer": "bklawrence",
+      "school_id": "TX-S061901104",
+      "school_name": "Alice Moore Alexander",
+      "selected_site_id": "site_candidate-3657771ae0a159368ac1aa3d78228906",
+      "source_locator": "",
+      "source_quote": "",
+      "source_school_year": null,
+      "supersedes_review_id": null
+    }
+  ],
+  "submission": {
+    "github_actor": "bklawrence",
+    "hand_coded": true,
+    "issue_number": 111,
+    "issue_url": "https://github.com/bklawrence/dual-language-outcomes/issues/111",
+    "received_at": "2026-12-18T13:58:19.221024+00:00",
+    "submitted_at": "2026-11-16T16:45:24Z"
+  },
+  "version": 1
+}

@@ -1,0 +1,275 @@
+{
+  "batch_id": "69a14874-49bd-4054-bf28-669bf52da3ac",
+  "records": [
+    {
+      "changes": {
+        "delivery_structure": {
+          "site_ids": [
+            "site-9497bbc9891951f987f0032a8f0b351b",
+            "site-aa22eb6312f95e4a8ee2d509733e7ab8"
+          ],
+          "value": "whole_school"
+        }
+      },
+      "coded_at": "2026-12-18T13:38:05.296Z",
+      "coding_method": "explicit_source_statement",
+      "disposition": "coded",
+      "evidence_url": "https://pdh.fusd1.org/250633_2",
+      "grade_scope": "",
+      "notes": "AI-assisted research classification. School admissions page explicitly says every classroom is language immersion; the school offers Navajo and Spanish pathways. Both program records are whole_school in accordance with existing multi-language whole-school convention. Navajo kindergarten allocation may warrant separate investigation; do not change allocation here. Source describes current conditions only; do not backdate automatically to 2025-26.",
+      "reference_year": "2026-27",
+      "review_id": "9497bbc9-8919-41f9-a7f0-032a8f0b351b",
+      "reviewer": "ChatGPT (AI-assisted research)",
+      "school_id": "WP-AZ-S-86e5031d08db",
+      "school_name": "Puente de Hózhó Elementary School",
+      "selected_site_id": "site-9497bbc9891951f987f0032a8f0b351b",
+      "source_locator": "undated/current page",
+      "source_quote": "",
+      "source_school_year": null,
+      "supersedes_review_id": null
+    },
+    {
+      "changes": {
+        "delivery_structure": {
+          "site_ids": [
+            "site-8ccedd2d33ac510889911de55d7f971b"
+          ],
+          "value": "strand"
+        }
+      },
+      "coded_at": "2026-12-18T13:38:05.296Z",
+      "coding_method": "researcher_interpretation",
+      "disposition": "coded",
+      "evidence_url": "https://santan.husd.org/programsservices/dual-language-immersion-program-spanish",
+      "grade_scope": "",
+      "notes": "AI-assisted research classification. School limits DLI to two sections per grade with separate priority registration. District describes its DLI as opt-in. District: https://www.husd.org/services/teaching-and-learning/dual-language-immersion",
+      "reference_year": "2025-26",
+      "review_id": "8ccedd2d-33ac-4108-a991-1de55d7f971b",
+      "reviewer": "ChatGPT (AI-assisted research)",
+      "school_id": "WP-AZ-S-e5e12dad091a",
+      "school_name": "San Tan Elementary School",
+      "selected_site_id": "site-8ccedd2d33ac510889911de55d7f971b",
+      "source_locator": "2025-26 enrollment information",
+      "source_quote": "",
+      "source_school_year": "2025-26",
+      "supersedes_review_id": null
+    },
+    {
+      "changes": {
+        "delivery_structure": {
+          "site_ids": [
+            "site-c6802b3416f55fa39c2b356c2a643aa5"
+          ],
+          "value": "strand"
+        }
+      },
+      "coded_at": "2026-12-18T13:38:05.296Z",
+      "coding_method": "researcher_interpretation",
+      "disposition": "coded",
+      "evidence_url": "https://core-docs.s3.amazonaws.com/documents/asset/uploaded_file/1790712/READ_Kinder_Acceptance_Process.pdf#page=2",
+      "grade_scope": "",
+      "notes": "AI-assisted research classification. Mesa district DLI registration includes program-specific acceptance priorities and a waitlist for in-boundary students, demonstrating selection within zoned schools. Campus corroboration: https://www.mpsaz.org/page/dual-language and https://guerrero.mpsaz.org/page/dual-language",
+      "reference_year": "2025-26",
+      "review_id": "c6802b34-16f5-4fa3-ac2b-356c2a643aa5",
+      "reviewer": "ChatGPT (AI-assisted research)",
+      "school_id": "WP-AZ-S-badafca814cf",
+      "school_name": "Guerrero Elementary School",
+      "selected_site_id": "site-c6802b3416f55fa39c2b356c2a643aa5",
+      "source_locator": "2022-23 enrollment rules; current campus listings",
+      "source_quote": "",
+      "source_school_year": "2022-23",
+      "supersedes_review_id": null
+    },
+    {
+      "changes": {
+        "delivery_structure": {
+          "site_ids": [
+            "site-cdfac1d829db56fe824852f116d43739"
+          ],
+          "value": "strand"
+        }
+      },
+      "coded_at": "2026-12-18T13:38:05.296Z",
+      "coding_method": "researcher_interpretation",
+      "disposition": "coded",
+      "evidence_url": "https://core-docs.s3.amazonaws.com/documents/asset/uploaded_file/1790712/READ_Kinder_Acceptance_Process.pdf#page=2",
+      "grade_scope": "",
+      "notes": "AI-assisted research classification. Mesa district DLI registration includes program-specific acceptance priorities and a waitlist for in-boundary students, demonstrating selection within zoned schools. Campus corroboration: https://www.mpsaz.org/page/dual-language and https://guerrero.mpsaz.org/page/dual-language",
+      "reference_year": "2025-26",
+      "review_id": "cdfac1d8-29db-46fe-a248-52f116d43739",
+      "reviewer": "ChatGPT (AI-assisted research)",
+      "school_id": "WP-AZ-S-3394ce267f80",
+      "school_name": "Hermosa Vista Elementary School",
+      "selected_site_id": "site-cdfac1d829db56fe824852f116d43739",
+      "source_locator": "2022-23 enrollment rules; current campus listings",
+      "source_quote": "",
+      "source_school_year": "2022-23",
+      "supersedes_review_id": null
+    },
+    {
+      "changes": {
+        "delivery_structure": {
+          "site_ids": [
+            "site-a1c73fbbb55c5d28930b2994cefe9526"
+          ],
+          "value": "strand"
+        }
+      },
+      "coded_at": "2026-12-18T13:38:05.296Z",
+      "coding_method": "researcher_interpretation",
+      "disposition": "coded",
+      "evidence_url": "https://lowell.phxschools.org/at-lowell/dli",
+      "grade_scope": "",
+      "notes": "AI-assisted research classification. DLI is a choice program hosted at Lowell, with participation and grade expansion laid out separately.",
+      "reference_year": "2025-26",
+      "review_id": "a1c73fbb-b55c-4d28-a30b-2994cefe9526",
+      "reviewer": "ChatGPT (AI-assisted research)",
+      "school_id": "WP-AZ-S-5adf77ca2b5a",
+      "school_name": "Lowell Elementary School",
+      "selected_site_id": "site-a1c73fbbb55c5d28930b2994cefe9526",
+      "source_locator": "2025-26 launch, 2026-27 expansion",
+      "source_quote": "",
+      "source_school_year": "2025-26",
+      "supersedes_review_id": null
+    },
+    {
+      "changes": {
+        "delivery_structure": {
+          "site_ids": [
+            "site-a112290fa314520186c7de6e880821e6"
+          ],
+          "value": "strand"
+        }
+      },
+      "coded_at": "2026-12-18T13:38:05.296Z",
+      "coding_method": "researcher_interpretation",
+      "disposition": "coded",
+      "evidence_url": "https://resources.finalsite.net/images/v1759938775/fresnouorg/ac6au7ytklm7b54vdoou/DualLanguageImmersionSchools2025-2026.pdf#page=1",
+      "grade_scope": "",
+      "notes": "AI-assisted research classification. District 2025-26 roster specifies separate DLI request at school or through transfers. Current parent handbook confirms resident participation in DLI is distinct from attendance at neighborhood school. 2025-26 roster specifically lists these schools and explains enrollment is requested separately at schools or through transfer office: https://resources.finalsite.net/images/v1759938775/fresnouorg/ac6au7ytklm7b54vdoou/DualLanguageImmersionSchools2025-2026.pdf#page=1 ; applied existing California attendance-area convention. Hmong program; allocation unknown and unchanged.",
+      "reference_year": "2025-26",
+      "review_id": "a112290f-a314-4201-a6c7-de6e880821e6",
+      "reviewer": "ChatGPT (AI-assisted research)",
+      "school_id": "CA-S-0044f2864ba8",
+      "school_name": "Balderas Elementary School",
+      "selected_site_id": "site-a112290fa314520186c7de6e880821e6",
+      "source_locator": "2025-26 roster with current handbook corroboration",
+      "source_quote": "",
+      "source_school_year": "2025-26",
+      "supersedes_review_id": null
+    },
+    {
+      "changes": {
+        "delivery_structure": {
+          "site_ids": [
+            "site-3f2a672900905fe0886792a7cccd660e"
+          ],
+          "value": "strand"
+        }
+      },
+      "coded_at": "2026-12-18T13:38:05.296Z",
+      "coding_method": "researcher_interpretation",
+      "disposition": "coded",
+      "evidence_url": "https://resources.finalsite.net/images/v1759938775/fresnouorg/ac6au7ytklm7b54vdoou/DualLanguageImmersionSchools2025-2026.pdf#page=1",
+      "grade_scope": "",
+      "notes": "AI-assisted research classification. District 2025-26 roster specifies separate DLI request at school or through transfers. Current parent handbook confirms resident participation in DLI is distinct from attendance at neighborhood school. 2025-26 roster specifically lists these schools and explains enrollment is requested separately at schools or through transfer office: https://resources.finalsite.net/images/v1759938775/fresnouorg/ac6au7ytklm7b54vdoou/DualLanguageImmersionSchools2025-2026.pdf#page=1 ; applied existing California attendance-area convention.",
+      "reference_year": "2025-26",
+      "review_id": "3f2a6729-0090-4fe0-a867-92a7cccd660e",
+      "reviewer": "ChatGPT (AI-assisted research)",
+      "school_id": "CA-S-dddefdbb1fe3",
+      "school_name": "Birney Elementary School",
+      "selected_site_id": "site-3f2a672900905fe0886792a7cccd660e",
+      "source_locator": "2025-26 roster with current handbook corroboration",
+      "source_quote": "",
+      "source_school_year": "2025-26",
+      "supersedes_review_id": null
+    },
+    {
+      "changes": {
+        "delivery_structure": {
+          "site_ids": [
+            "site-2464220c23085e7c86758380e34d4012"
+          ],
+          "value": "strand"
+        }
+      },
+      "coded_at": "2026-12-18T13:38:05.296Z",
+      "coding_method": "researcher_interpretation",
+      "disposition": "coded",
+      "evidence_url": "https://resources.finalsite.net/images/v1759938775/fresnouorg/ac6au7ytklm7b54vdoou/DualLanguageImmersionSchools2025-2026.pdf#page=1",
+      "grade_scope": "",
+      "notes": "AI-assisted research classification. District 2025-26 roster specifies separate DLI request at school or through transfers. Current parent handbook confirms resident participation in DLI is distinct from attendance at neighborhood school. 2025-26 roster specifically lists these schools and explains enrollment is requested separately at schools or through transfer office: https://resources.finalsite.net/images/v1759938775/fresnouorg/ac6au7ytklm7b54vdoou/DualLanguageImmersionSchools2025-2026.pdf#page=1 ; applied existing California attendance-area convention.",
+      "reference_year": "2025-26",
+      "review_id": "2464220c-2308-4e7c-a675-8380e34d4012",
+      "reviewer": "ChatGPT (AI-assisted research)",
+      "school_id": "CA-S-5424b974539e",
+      "school_name": "Burroughs Elementary School",
+      "selected_site_id": "site-2464220c23085e7c86758380e34d4012",
+      "source_locator": "2025-26 roster with current handbook corroboration",
+      "source_quote": "",
+      "source_school_year": "2025-26",
+      "supersedes_review_id": null
+    },
+    {
+      "changes": {
+        "delivery_structure": {
+          "site_ids": [
+            "site-404ebd9ae6c6509db9e4e0655d9b1463"
+          ],
+          "value": "strand"
+        }
+      },
+      "coded_at": "2026-12-18T13:38:05.296Z",
+      "coding_method": "researcher_interpretation",
+      "disposition": "coded",
+      "evidence_url": "https://resources.finalsite.net/images/v1759938775/fresnouorg/ac6au7ytklm7b54vdoou/DualLanguageImmersionSchools2025-2026.pdf#page=1",
+      "grade_scope": "",
+      "notes": "AI-assisted research classification. District 2025-26 roster specifies separate DLI request at school or through transfers. Current parent handbook confirms resident participation in DLI is distinct from attendance at neighborhood school. 2025-26 roster specifically lists these schools and explains enrollment is requested separately at schools or through transfer office: https://resources.finalsite.net/images/v1759938775/fresnouorg/ac6au7ytklm7b54vdoou/DualLanguageImmersionSchools2025-2026.pdf#page=1 ; applied existing California attendance-area convention.",
+      "reference_year": "2025-26",
+      "review_id": "404ebd9a-e6c6-409d-a9e4-e0655d9b1463",
+      "reviewer": "ChatGPT (AI-assisted research)",
+      "school_id": "CA-S-1658049ba06e",
+      "school_name": "Calwa Elementary School",
+      "selected_site_id": "site-404ebd9ae6c6509db9e4e0655d9b1463",
+      "source_locator": "2025-26 roster with current handbook corroboration",
+      "source_quote": "",
+      "source_school_year": "2025-26",
+      "supersedes_review_id": null
+    },
+    {
+      "changes": {
+        "delivery_structure": {
+          "site_ids": [
+            "site-9dbe7077d9b35d72a9ca162ad3e86890"
+          ],
+          "value": "strand"
+        }
+      },
+      "coded_at": "2026-12-18T13:38:05.296Z",
+      "coding_method": "researcher_interpretation",
+      "disposition": "coded",
+      "evidence_url": "https://resources.finalsite.net/images/v1759938775/fresnouorg/ac6au7ytklm7b54vdoou/DualLanguageImmersionSchools2025-2026.pdf#page=1",
+      "grade_scope": "",
+      "notes": "AI-assisted research classification. District 2025-26 roster specifies separate DLI request at school or through transfers. Current parent handbook confirms resident participation in DLI is distinct from attendance at neighborhood school. 2025-26 roster specifically lists these schools and explains enrollment is requested separately at schools or through transfer office: https://resources.finalsite.net/images/v1759938775/fresnouorg/ac6au7ytklm7b54vdoou/DualLanguageImmersionSchools2025-2026.pdf#page=1 ; applied existing California attendance-area convention.",
+      "reference_year": "2025-26",
+      "review_id": "9dbe7077-d9b3-4d72-a9ca-162ad3e86890",
+      "reviewer": "ChatGPT (AI-assisted research)",
+      "school_id": "CA-S-6168aad6a90d",
+      "school_name": "Hidalgo Elementary School",
+      "selected_site_id": "site-9dbe7077d9b35d72a9ca162ad3e86890",
+      "source_locator": "2025-26 roster with current handbook corroboration",
+      "source_quote": "",
+      "source_school_year": "2025-26",
+      "supersedes_review_id": null
+    }
+  ],
+  "submission": {
+    "github_actor": "bklawrence",
+    "hand_coded": true,
+    "issue_number": 115,
+    "issue_url": "https://github.com/bklawrence/dual-language-outcomes/issues/115",
+    "received_at": "2026-12-18T13:58:15.152591+00:00",
+    "submitted_at": "2026-12-18T13:42:08Z"
+  },
+  "version": 1
+}

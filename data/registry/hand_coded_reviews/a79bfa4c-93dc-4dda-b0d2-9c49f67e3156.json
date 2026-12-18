@@ -1,0 +1,99 @@
+{
+  "batch_id": "a79bfa4c-93dc-4dda-b0d2-9c49f67e3156",
+  "records": [
+    {
+      "changes": {
+        "delivery_structure": {
+          "site_ids": [
+            "site_candidate-120779a63d965c008e54a749a0bea1b3"
+          ],
+          "value": "strand"
+        }
+      },
+      "coded_at": "2026-12-18T13:25:33.456Z",
+      "coding_method": "explicit_source_statement",
+      "disposition": "coded",
+      "evidence_url": "https://www.wapatosd.org/89379_3",
+      "grade_scope": "",
+      "notes": "",
+      "reference_year": "2025-26",
+      "review_id": "07e2ef36-61bb-4892-aa5a-9fe5de52b943",
+      "reviewer": "bklawrence",
+      "school_id": "WA-S106174",
+      "school_name": "Simcoe Elementary School",
+      "selected_site_id": "site_candidate-120779a63d965c008e54a749a0bea1b3",
+      "source_locator": "",
+      "source_quote": "",
+      "source_school_year": null,
+      "supersedes_review_id": null
+    },
+    {
+      "changes": {
+        "delivery_structure": {
+          "site_ids": [
+            "site_candidate-348adf6bd86d5d4fb62b6a4ed291b815"
+          ],
+          "value": "strand"
+        }
+      },
+      "coded_at": "2026-12-18T13:26:28.505Z",
+      "coding_method": "explicit_source_statement",
+      "disposition": "coded",
+      "evidence_url": "https://sunnycrest.fwps.org/about-us",
+      "grade_scope": "",
+      "notes": "",
+      "reference_year": "2025-26",
+      "review_id": "3d093202-fbba-47e7-96bd-3bfef810f426",
+      "reviewer": "bklawrence",
+      "school_id": "WA-S101197",
+      "school_name": "Sunnycrest Elementary School",
+      "selected_site_id": "site_candidate-348adf6bd86d5d4fb62b6a4ed291b815",
+      "source_locator": "",
+      "source_quote": "",
+      "source_school_year": null,
+      "supersedes_review_id": null
+    },
+    {
+      "changes": {
+        "delivery_structure": {
+          "site_ids": [
+            "site_candidate-969eebe162605ba6841e50160727fccb"
+          ],
+          "value": "strand"
+        },
+        "elementary_allocation_model": {
+          "kindergarten_partner_language_pct": 80,
+          "site_ids": [
+            "site_candidate-969eebe162605ba6841e50160727fccb"
+          ],
+          "value": "80/20"
+        }
+      },
+      "coded_at": "2026-12-18T13:27:19.203Z",
+      "coding_method": "explicit_source_statement",
+      "disposition": "coded",
+      "evidence_url": "https://www.nsd.org/schools/programs-services/dual-language-program",
+      "grade_scope": "K",
+      "notes": "",
+      "reference_year": "2025-26",
+      "review_id": "44a3fb50-e1f4-4851-85be-81873c571849",
+      "reviewer": "bklawrence",
+      "school_id": "WA-S101642",
+      "school_name": "Woodin Elementary",
+      "selected_site_id": "site_candidate-969eebe162605ba6841e50160727fccb",
+      "source_locator": "",
+      "source_quote": "",
+      "source_school_year": null,
+      "supersedes_review_id": null
+    }
+  ],
+  "submission": {
+    "github_actor": "bklawrence",
+    "hand_coded": true,
+    "issue_number": 114,
+    "issue_url": "https://github.com/bklawrence/dual-language-outcomes/issues/114",
+    "received_at": "2026-12-18T13:58:16.170753+00:00",
+    "submitted_at": "2026-12-18T13:28:50Z"
+  },
+  "version": 1
+}

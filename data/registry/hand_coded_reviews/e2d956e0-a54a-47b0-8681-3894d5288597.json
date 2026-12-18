@@ -1,0 +1,66 @@
+{
+  "batch_id": "e2d956e0-a54a-47b0-8681-3894d5288597",
+  "records": [
+    {
+      "changes": {
+        "delivery_structure": {
+          "site_ids": [
+            "site_candidate-8bca99f0d65b5309b0abc34561b181a5"
+          ],
+          "value": "strand"
+        }
+      },
+      "coded_at": "2026-12-18T13:38:05.296Z",
+      "coding_method": "researcher_interpretation",
+      "disposition": "coded",
+      "evidence_url": "https://garlandisd.net/newsroom/thriving-two-languages-inside-gisds-dual-language-immersion-program",
+      "grade_scope": "",
+      "notes": "AI-assisted research classification. District reports the Vietnamese program enrolls 272 students spread across Hickman, Lister and Parsons pre-K, including 127 at Hickman. Families specifically select the program. Applies to Vietnamese records, not separate Spanish lead at Lister.",
+      "reference_year": "2025-26",
+      "review_id": "8bca99f0-d65b-4309-a0ab-c34561b181a5",
+      "reviewer": "ChatGPT (AI-assisted research)",
+      "school_id": "TX-S057909133",
+      "school_name": "HICKMAN EL",
+      "selected_site_id": "site_candidate-8bca99f0d65b5309b0abc34561b181a5",
+      "source_locator": "September 5, 2025",
+      "source_quote": "",
+      "source_school_year": "2025-26",
+      "supersedes_review_id": null
+    },
+    {
+      "changes": {
+        "delivery_structure": {
+          "site_ids": [
+            "site_candidate-0c9656b19b985eb481e92af2c1b73b51"
+          ],
+          "value": "strand"
+        }
+      },
+      "coded_at": "2026-12-18T13:38:05.296Z",
+      "coding_method": "researcher_interpretation",
+      "disposition": "coded",
+      "evidence_url": "https://garlandisd.net/newsroom/thriving-two-languages-inside-gisds-dual-language-immersion-program",
+      "grade_scope": "",
+      "notes": "AI-assisted research classification. District reports the Vietnamese program enrolls 272 students spread across Hickman, Lister and Parsons pre-K, including 127 at Hickman. Families specifically select the program. Applies to Vietnamese records, not separate Spanish lead at Lister.",
+      "reference_year": "2025-26",
+      "review_id": "0c9656b1-9b98-4eb4-a1e9-2af2c1b73b51",
+      "reviewer": "ChatGPT (AI-assisted research)",
+      "school_id": "TX-S057909147",
+      "school_name": "VERNAL LISTER EL",
+      "selected_site_id": "site_candidate-0c9656b19b985eb481e92af2c1b73b51",
+      "source_locator": "September 5, 2025",
+      "source_quote": "",
+      "source_school_year": "2025-26",
+      "supersedes_review_id": null
+    }
+  ],
+  "submission": {
+    "github_actor": "bklawrence",
+    "hand_coded": true,
+    "issue_number": 118,
+    "issue_url": "https://github.com/bklawrence/dual-language-outcomes/issues/118",
+    "received_at": "2026-12-18T13:58:12.076414+00:00",
+    "submitted_at": "2026-12-18T13:42:20Z"
+  },
+  "version": 1
+}
