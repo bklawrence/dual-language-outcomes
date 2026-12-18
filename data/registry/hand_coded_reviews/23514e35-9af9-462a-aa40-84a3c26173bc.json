@@ -1,0 +1,40 @@
+{
+  "batch_id": "23514e35-9af9-462a-aa40-84a3c26173bc",
+  "records": [
+    {
+      "changes": {
+        "delivery_structure": {
+          "site_ids": [
+            "site_candidate-434d31dd994255a1b197a96c4dd97c33"
+          ],
+          "value": "strand"
+        }
+      },
+      "coded_at": "2026-12-18T23:16:53.899855Z",
+      "coding_method": "researcher_interpretation",
+      "disposition": "coded",
+      "evidence_url": "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/3152/Lajoyaisd/a75a8051-dbe4-4515-90d3-677077483276/Seguin_Elementary_-_CIP.pdf?disposition=inline#page=8",
+      "grade_scope": "",
+      "notes": "Campus plan explicitly distinguishes monolingual instruction from one-way dual language and reports two pre-K two-way classrooms. Existing one-way record is strand; two-way PK classes are noted without creating or merging a separate program identity.",
+      "reference_year": "2024-25",
+      "review_id": "fb99e922-03c6-452a-8137-aa7b981c88de",
+      "reviewer": "ChatGPT (AI-assisted research)",
+      "school_id": "TX-S108912120",
+      "school_name": "JUAN SEGUIN EL",
+      "selected_site_id": "site_candidate-434d31dd994255a1b197a96c4dd97c33",
+      "source_locator": "December 20, 2024 campus improvement plan, p. 8, Scheduling",
+      "source_quote": "",
+      "source_school_year": "2024-25",
+      "supersedes_review_id": null
+    }
+  ],
+  "submission": {
+    "github_actor": "bklawrence",
+    "hand_coded": true,
+    "issue_number": 170,
+    "issue_url": "https://github.com/bklawrence/dual-language-outcomes/issues/170",
+    "received_at": "2026-12-18T23:20:12.734471+00:00",
+    "submitted_at": "2026-12-18T23:16:56Z"
+  },
+  "version": 1
+}
