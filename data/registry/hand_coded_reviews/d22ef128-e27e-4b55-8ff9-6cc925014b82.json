@@ -1,0 +1,72 @@
+{
+  "batch_id": "d22ef128-e27e-4b55-8ff9-6cc925014b82",
+  "records": [
+    {
+      "changes": {},
+      "coded_at": "2026-12-18T21:40:49.520114Z",
+      "coding_method": "researcher_interpretation",
+      "disposition": "coded",
+      "evidence_url": "https://www.fwisd.org/about/betterspaces/boundary-maps",
+      "grade_scope": "",
+      "notes": "AI-assisted operation correction. Updated district consolidation timeline supersedes earlier June 2027 planned closure; site closed June 2026, reassignment to Lily B. Clayton and Daggett. District closure listing corroborates timeline (https://www.fwisd.org/about/betterspaces). This marks the end of DL at the old site, not a verified single-site move or a statement about operation earlier than the closure.",
+      "program_event": {
+        "destination_school_id": null,
+        "destination_school_name": "",
+        "destination_url": "",
+        "first_school_year": "2026-27",
+        "kind": "ended",
+        "site_ids": [
+          "site_candidate-149166761e8a55ada39310c0fede0713"
+        ]
+      },
+      "reference_year": "2026-27",
+      "review_id": "45f273a6-b760-4907-af4a-d750e9955b13",
+      "reviewer": "ChatGPT (AI-assisted research)",
+      "school_id": "TX-S220905121",
+      "school_name": "DE ZAVALA EL",
+      "selected_site_id": "site_candidate-149166761e8a55ada39310c0fede0713",
+      "source_locator": "FWISD School Consolidation Plan, Closure Timeline, campus-specific boundary change",
+      "source_quote": "",
+      "source_school_year": "2026-27",
+      "supersedes_review_id": null
+    },
+    {
+      "changes": {},
+      "coded_at": "2026-12-18T21:40:49.520117Z",
+      "coding_method": "researcher_interpretation",
+      "disposition": "coded",
+      "evidence_url": "https://www.fwisd.org/about/betterspaces/boundary-maps",
+      "grade_scope": "",
+      "notes": "AI-assisted operation correction. Permanent facility retirement after 2025–26, students reassigned to Washington Heights and Dolores Huerta. District closure listing corroborates timeline (https://www.fwisd.org/about/betterspaces). This marks the end of DL at the old site, not a verified single-site move or a statement about operation earlier than the closure.",
+      "program_event": {
+        "destination_school_id": null,
+        "destination_school_name": "",
+        "destination_url": "",
+        "first_school_year": "2026-27",
+        "kind": "ended",
+        "site_ids": [
+          "site_candidate-73ab3103cfb851138ec8e42d92e9ea44"
+        ]
+      },
+      "reference_year": "2026-27",
+      "review_id": "1f82dfeb-5f32-4eac-8bb2-84fb522a2e80",
+      "reviewer": "ChatGPT (AI-assisted research)",
+      "school_id": "TX-S220905139",
+      "school_name": "KIRKPATRICK EL",
+      "selected_site_id": "site_candidate-73ab3103cfb851138ec8e42d92e9ea44",
+      "source_locator": "FWISD School Consolidation Plan, Closure Timeline, campus-specific boundary change",
+      "source_quote": "",
+      "source_school_year": "2026-27",
+      "supersedes_review_id": null
+    }
+  ],
+  "submission": {
+    "github_actor": "bklawrence",
+    "hand_coded": true,
+    "issue_number": 148,
+    "issue_url": "https://github.com/bklawrence/dual-language-outcomes/issues/148",
+    "received_at": "2026-12-18T21:41:30.110230+00:00",
+    "submitted_at": "2026-12-18T21:41:04Z"
+  },
+  "version": 1
+}
