@@ -1,0 +1,92 @@
+{
+  "batch_id": "cbf4b79c-1227-4aa2-92ef-a63d86cb6806",
+  "records": [
+    {
+      "changes": {
+        "delivery_structure": {
+          "site_ids": [
+            "site_candidate-8f2ea9df80fa513194d94a9f18b7257b"
+          ],
+          "value": "strand"
+        }
+      },
+      "coded_at": "2026-12-18T14:18:36.174366+00:00",
+      "coding_method": "explicit_source_statement",
+      "disposition": "coded",
+      "evidence_url": "https://resources.finalsite.net/images/v1762191688/galenaparkisdcom/ltc0aacsetthjosgnemc/SAMCampusImprovementPlan25-26.pdf#page=5",
+      "grade_scope": "",
+      "notes": "AI-assisted research classification. Sam Houston Elementary reports 64.7% of students in bilingual education, and identifies its bilingual model as one-way 50/50 DL. The program enrollment share is below whole-school coverage.",
+      "reference_year": "2025-26",
+      "review_id": "64b6c584-f6f1-4c32-8721-fc0a939b69de",
+      "reviewer": "ChatGPT (AI-assisted research)",
+      "school_id": "TX-S101910116",
+      "school_name": "SAM HOUSTON EL",
+      "selected_site_id": "site_candidate-8f2ea9df80fa513194d94a9f18b7257b",
+      "source_locator": "2025–26 Comprehensive Needs Assessment, p. 5, demographics",
+      "source_quote": "",
+      "source_school_year": "2025-26",
+      "supersedes_review_id": null
+    },
+    {
+      "changes": {
+        "delivery_structure": {
+          "site_ids": [
+            "site_candidate-5983066ea764592fbdd7b16a561bd513"
+          ],
+          "value": "strand"
+        }
+      },
+      "coded_at": "2026-12-18T14:18:36.174366+00:00",
+      "coding_method": "explicit_source_statement",
+      "disposition": "coded",
+      "evidence_url": "https://resources.finalsite.net/images/v1797521348/libertyhilltxednet2/d59dv41s51dalnjlrnq1/LHISDCIP-LibertyHillElementarySchoolPlan.pdf#page=17",
+      "grade_scope": "",
+      "notes": "AI-assisted research classification. The plan reports a single DL class per grade and roughly 128 expected K–5 participants, with 26 additional EB pupils in ESL outside the DL program. No assumption about kindergarten allocation or prior-year delivery.",
+      "reference_year": "2026-27",
+      "review_id": "7e174ee7-488e-41ff-85fb-20adff4a628f",
+      "reviewer": "ChatGPT (AI-assisted research)",
+      "school_id": "TX-S246908101",
+      "school_name": "LIBERTY HILL EL",
+      "selected_site_id": "site_candidate-5983066ea764592fbdd7b16a561bd513",
+      "source_locator": "2026–27 campus improvement plan, p. 17, DL and ESL services",
+      "source_quote": "",
+      "source_school_year": "2026-27",
+      "supersedes_review_id": null
+    },
+    {
+      "changes": {
+        "delivery_structure": {
+          "site_ids": [
+            "site_candidate-569d4cdc81f557bcb591b2bea9500837"
+          ],
+          "value": "strand"
+        }
+      },
+      "coded_at": "2026-12-18T14:18:36.174366+00:00",
+      "coding_method": "researcher_interpretation",
+      "disposition": "coded",
+      "evidence_url": "https://porterelementary.mesquiteisd.org/meet-our-campus-leadership-t",
+      "grade_scope": "",
+      "notes": "AI-assisted research classification. The campus instructional coach describes serving both monolingual and bilingual grade-level settings. Mesquite ISD instructional program page https://www.mesquiteisd.org/bilingualesl-home specifies its elementary bilingual program is one-way dual language. This supports separate tracks; undated source is provisionally applied to 2025–26.",
+      "reference_year": "2025-26",
+      "review_id": "5453d7f6-829c-4e49-8663-5c198ff694c0",
+      "reviewer": "ChatGPT (AI-assisted research)",
+      "school_id": "TX-S057914117",
+      "school_name": "PORTER EL",
+      "selected_site_id": "site_candidate-569d4cdc81f557bcb591b2bea9500837",
+      "source_locator": "Undated campus leadership page, instructional coach bio",
+      "source_quote": "",
+      "source_school_year": null,
+      "supersedes_review_id": null
+    }
+  ],
+  "submission": {
+    "github_actor": "bklawrence",
+    "hand_coded": true,
+    "issue_number": 121,
+    "issue_url": "https://github.com/bklawrence/dual-language-outcomes/issues/121",
+    "received_at": "2026-12-18T14:20:25.245296+00:00",
+    "submitted_at": "2026-12-18T14:18:49Z"
+  },
+  "version": 1
+}
