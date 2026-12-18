@@ -66,6 +66,27 @@ class AllocationReviewTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, 'One-way and two-way'):
             validate_matches(self.tables, [decision])
 
+    def test_delivery_only_observation_preserves_population_match(self):
+        decision = next(d for d in self.decisions if d['decision_id'] == 'TXR_DENTON_ONEWAY')
+        site_id = decision['sites'][0]['site_id']
+        row = next(r for r in self.tables['program_configurations'] if r['site_id'] == site_id)
+        delivery = dict(row, configuration_id='test-delivery-observation', population_model='unknown',
+                        delivery_structure='strand', program_kind='hand_coded_structural_observation')
+        tables = dict(self.tables, program_configurations=[*self.tables['program_configurations'], delivery])
+        validate_matches(tables, [decision])
+
+        # A genuinely contradictory observation still blocks inheritance.
+        conflict = dict(delivery, configuration_id='test-conflicting-population', population_model='two_way')
+        with self.assertRaisesRegex(ValueError, 'One-way and two-way'):
+            validate_matches(dict(tables, program_configurations=[*tables['program_configurations'], conflict]),
+                             [decision])
+
+        # Unknown alone cannot establish a compatible programme type.
+        unknown_only = [dict(r, population_model='unknown') if r['site_id'] == site_id else r
+                        for r in tables['program_configurations']]
+        with self.assertRaisesRegex(ValueError, 'One-way and two-way'):
+            validate_matches(dict(tables, program_configurations=unknown_only), [decision])
+
     def test_mandarin_cannot_inherit_a_spanish_model(self):
         decision = copy.deepcopy(next(d for d in self.decisions if d['decision_id'] == 'TXR_IRVING_TWOWAY'))
         decision['district_id'] = '227901'

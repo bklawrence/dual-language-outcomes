@@ -57,7 +57,11 @@ def validate_matches(tables, decisions):
     sites = {r['site_id']: r for r in tables['program_sites']}
     configurations, languages = defaultdict(set), defaultdict(set)
     for row in tables['program_configurations']:
-        if row['population_model']:
+        # A delivery-only observation records population_model='unknown'.
+        # Unknown is missing evidence, not a competing population model.
+        # An empty set or any genuinely different reported type still fails
+        # the exact-match check below.
+        if row['population_model'] and row['population_model'] != 'unknown':
             configurations[row['site_id']].add(row['population_model'])
     for row in tables['program_languages']:
         if row['language_name'] != 'English':
