@@ -1,0 +1,66 @@
+{
+  "batch_id": "22ac278b-1280-4634-8734-fb510e6ad3b9",
+  "records": [
+    {
+      "changes": {
+        "delivery_structure": {
+          "site_ids": [
+            "site_candidate-8feea8d6c4bf5151bc7628a4c0d7fb60"
+          ],
+          "value": "strand"
+        }
+      },
+      "coded_at": "2026-12-18T23:15:50.638931Z",
+      "coding_method": "researcher_interpretation",
+      "disposition": "coded",
+      "evidence_url": "https://legacy.episd.org/district_info/directory_new_legacy.php?action=search&field=tdp_pos_loc&how=is&str=121",
+      "grade_scope": "",
+      "notes": "Campus directory lists regular fifth-grade classroom teacher separately from dual-language instruction, with DL fifth-grade teacher confirmed in https://legacy.episd.org/district_info/directory_new_legacy.php?action=list&pos=108. Same-grade parallel teaching positions support strand, not whole-school. Directory is undated and indexed in 2026; reference year reflects observation, not start date.",
+      "reference_year": "2026-27",
+      "review_id": "a79c0d13-3d06-4fd9-b6f8-cf3e86386896",
+      "reviewer": "ChatGPT (AI-assisted research)",
+      "school_id": "TX-S071902121",
+      "school_name": "HILLSIDE EL",
+      "selected_site_id": "site_candidate-8feea8d6c4bf5151bc7628a4c0d7fb60",
+      "source_locator": "Campus-specific district personnel directory grade-level roles",
+      "source_quote": "",
+      "source_school_year": "2026-27",
+      "supersedes_review_id": null
+    },
+    {
+      "changes": {
+        "delivery_structure": {
+          "site_ids": [
+            "site_candidate-f9e2af1e05445c8bac857780958e9576"
+          ],
+          "value": "strand"
+        }
+      },
+      "coded_at": "2026-12-18T23:15:50.638945Z",
+      "coding_method": "researcher_interpretation",
+      "disposition": "coded",
+      "evidence_url": "https://legacy.episd.org/district_info/directory_new_legacy.php?action=search&field=tdp_pos_loc&how=is&str=168",
+      "grade_scope": "",
+      "notes": "Campus directory simultaneously lists regular fifth-grade, dual-language fifth-grade, and dual-language English fifth-grade teachers. Same-grade parallel teaching positions support strand, not whole-school. Directory is undated and indexed in 2026; reference year reflects observation, not start date.",
+      "reference_year": "2026-27",
+      "review_id": "6876ba9b-3df9-4211-bc07-d41f58597dc5",
+      "reviewer": "ChatGPT (AI-assisted research)",
+      "school_id": "TX-S071902168",
+      "school_name": "TIPPIN EL",
+      "selected_site_id": "site_candidate-f9e2af1e05445c8bac857780958e9576",
+      "source_locator": "Campus-specific district personnel directory grade-level roles",
+      "source_quote": "",
+      "source_school_year": "2026-27",
+      "supersedes_review_id": null
+    }
+  ],
+  "submission": {
+    "github_actor": "bklawrence",
+    "hand_coded": true,
+    "issue_number": 169,
+    "issue_url": "https://github.com/bklawrence/dual-language-outcomes/issues/169",
+    "received_at": "2026-12-18T23:16:30.225910+00:00",
+    "submitted_at": "2026-12-18T23:16:06Z"
+  },
+  "version": 1
+}
