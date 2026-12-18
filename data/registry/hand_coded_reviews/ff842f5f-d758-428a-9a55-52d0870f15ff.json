@@ -1,0 +1,118 @@
+{
+  "batch_id": "ff842f5f-d758-428a-9a55-52d0870f15ff",
+  "records": [
+    {
+      "changes": {
+        "delivery_structure": {
+          "site_ids": [
+            "site_candidate-98657713d21c52fa87cfbb5226c1eab3"
+          ],
+          "value": "whole_school"
+        }
+      },
+      "coded_at": "2026-12-18T21:57:02.979510Z",
+      "coding_method": "researcher_interpretation",
+      "disposition": "coded",
+      "evidence_url": "https://aims.houstonisd.org/",
+      "grade_scope": "K-5",
+      "notes": "AI-assisted classification. AIMS homepage explicitly describes the campus as a school-wide Arabic immersion program; the school history documents expansion from PK/K in 2015 to grade 8 (https://aims.houstonisd.org/our-school/school-history), and the 2025/26 parent orientation documents ongoing immersion (https://aims.houstonisd.org/p/~board/arabic-immersion-magnet-school-home-page-news/post/new-parent-orientation). This classification applies to elementary grade delivery only; middle-school course structure differs. The undated program page does not independently establish the school year.",
+      "reference_year": "2025-26",
+      "review_id": "946d1e0a-1f4d-4449-b153-ac93f4f3e633",
+      "reviewer": "ChatGPT (AI-assisted research)",
+      "school_id": "TX-S101912478",
+      "school_name": "ARABIC IMMERSION MAGNET SCHOOL",
+      "selected_site_id": "site_candidate-98657713d21c52fa87cfbb5226c1eab3",
+      "source_locator": "School homepage, A Trailblazing Campus; 2025/26 parent orientation",
+      "source_quote": "",
+      "source_school_year": null,
+      "supersedes_review_id": null
+    },
+    {
+      "changes": {
+        "delivery_structure": {
+          "site_ids": [
+            "site_candidate-b1cf79f0e7175b2a9391b1d6c93795c6"
+          ],
+          "value": "whole_school"
+        }
+      },
+      "coded_at": "2026-12-18T21:57:02.979532Z",
+      "coding_method": "researcher_interpretation",
+      "disposition": "coded",
+      "evidence_url": "https://mims.houstonisd.org/academics-programs/elementary-school",
+      "grade_scope": "K-5",
+      "notes": "AI-assisted classification. Official elementary school FAQ explicitly states all PK–5 students receive daily Mandarin and English instruction in a 50:50 model, teaching math and science in Mandarin. 2025 school report card identifies this campus as the Mandarin Immersion Magnet School. Scope is elementary grades K–5 only: the middle school page (https://mims.houstonisd.org/academics-programs/middle-school) identifies beginning and immersion language-course tracks. Do not extend the elementary whole-school designation to these secondary tracks. The program page is undated.",
+      "reference_year": "2025-26",
+      "review_id": "0a29635d-a6bd-43e7-b12c-f62b92ed5739",
+      "reviewer": "ChatGPT (AI-assisted research)",
+      "school_id": "TX-S101912460",
+      "school_name": "MANDARIN IMMERSION MAGNET SCHOOL",
+      "selected_site_id": "site_candidate-b1cf79f0e7175b2a9391b1d6c93795c6",
+      "source_locator": "Elementary School, Program Structure Questions; Middle School, Program Description",
+      "source_quote": "",
+      "source_school_year": null,
+      "supersedes_review_id": null
+    },
+    {
+      "changes": {
+        "delivery_structure": {
+          "site_ids": [
+            "site_candidate-d0ca5de1c05453659554db24bd84fc3b"
+          ],
+          "value": "strand"
+        }
+      },
+      "coded_at": "2026-12-18T21:57:02.979538Z",
+      "coding_method": "researcher_interpretation",
+      "disposition": "coded",
+      "evidence_url": "https://mwhite.houstonisd.org/academics-programs/dual-language-immersion-programs",
+      "grade_scope": "",
+      "notes": "AI-assisted classification. Campus program page explicitly offers families traditional instruction as an alternative to French and Spanish immersion, with named grade coverage for 2025–26. This site is the French strand only. Houston Chronicle reported plans to reduce grades 1–5 to French enrichment in 2026–27 while retaining PK/K immersion (https://www.houstonchronicle.com/news/houston-texas/education/hisd/article/hisd-ends-french-dual-language-21284000.php); this is not proof of complete program termination and no ending event entered.",
+      "reference_year": "2025-26",
+      "review_id": "7b563254-dabb-4000-8282-c840148d1bab",
+      "reviewer": "ChatGPT (AI-assisted research)",
+      "school_id": "TX-S101912483",
+      "school_name": "MARK WHITE EL",
+      "selected_site_id": "site_candidate-d0ca5de1c05453659554db24bd84fc3b",
+      "source_locator": "Dual Language Immersion Programs, 2025–26 program choices",
+      "source_quote": "",
+      "source_school_year": "2025-26",
+      "supersedes_review_id": null
+    },
+    {
+      "changes": {
+        "delivery_structure": {
+          "site_ids": [
+            "site_candidate-fd0c9f132c9555c08223f35178c23ebf"
+          ],
+          "value": "strand"
+        }
+      },
+      "coded_at": "2026-12-18T21:57:02.979542Z",
+      "coding_method": "researcher_interpretation",
+      "disposition": "coded",
+      "evidence_url": "https://mwhite.houstonisd.org/academics-programs/dual-language-immersion-programs",
+      "grade_scope": "",
+      "notes": "AI-assisted classification. Campus program page explicitly offers families traditional instruction as an alternative to French and Spanish immersion, with named grade coverage for 2025–26. This site is the Spanish strand only. ",
+      "reference_year": "2025-26",
+      "review_id": "ab04b34c-ea4f-4c7c-a885-c50638861eab",
+      "reviewer": "ChatGPT (AI-assisted research)",
+      "school_id": "TX-S101912483",
+      "school_name": "MARK WHITE EL",
+      "selected_site_id": "site_candidate-fd0c9f132c9555c08223f35178c23ebf",
+      "source_locator": "Dual Language Immersion Programs, 2025–26 program choices",
+      "source_quote": "",
+      "source_school_year": "2025-26",
+      "supersedes_review_id": null
+    }
+  ],
+  "submission": {
+    "github_actor": "bklawrence",
+    "hand_coded": true,
+    "issue_number": 154,
+    "issue_url": "https://github.com/bklawrence/dual-language-outcomes/issues/154",
+    "received_at": "2026-12-18T22:00:25.043783+00:00",
+    "submitted_at": "2026-12-18T21:57:06Z"
+  },
+  "version": 1
+}
