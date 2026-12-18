@@ -1,0 +1,41 @@
+{
+  "batch_id": "5e7afa7a-8f9c-44be-8262-d32411f00e23",
+  "records": [
+    {
+      "changes": {
+        "delivery_structure": {
+          "site_ids": [
+            "site_candidate-ba2c76c6110f582a81f24f29b46c28f5",
+            "site_candidate-fc9f3a4968395a1792a33e17a5146cfb"
+          ],
+          "value": "strand"
+        }
+      },
+      "coded_at": "2026-12-18T17:22:16.974501Z",
+      "coding_method": "explicit_source_statement",
+      "disposition": "coded",
+      "evidence_url": "https://resources.finalsite.net/images/v1792769761/pfisdnet/osvqn492piui67jrpif6/HPESCIP2026-27_BA.pdf#page=13",
+      "grade_scope": "",
+      "notes": "AI-assisted research classification. October 2026 plan explicitly describes separate monolingual and dual language classrooms at every grade level. Apply to 2026–27 only, not 2025–26.",
+      "reference_year": "2026-27",
+      "review_id": "1eaafed7-04b5-4a9d-974e-81314af64379",
+      "reviewer": "ChatGPT (AI-assisted research)",
+      "school_id": "TX-S227904116",
+      "school_name": "HIGHLAND PARK EL",
+      "selected_site_id": "site_candidate-ba2c76c6110f582a81f24f29b46c28f5",
+      "source_locator": "2026–27 campus improvement plan, p. 13, School Processes & Programs",
+      "source_quote": "",
+      "source_school_year": "2026-27",
+      "supersedes_review_id": null
+    }
+  ],
+  "submission": {
+    "github_actor": "bklawrence",
+    "hand_coded": true,
+    "issue_number": 125,
+    "issue_url": "https://github.com/bklawrence/dual-language-outcomes/issues/125",
+    "received_at": "2026-12-18T17:23:19.201154+00:00",
+    "submitted_at": "2026-12-18T17:22:37Z"
+  },
+  "version": 1
+}
