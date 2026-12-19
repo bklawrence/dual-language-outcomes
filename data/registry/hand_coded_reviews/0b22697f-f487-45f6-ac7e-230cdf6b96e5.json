@@ -1,0 +1,95 @@
+{
+  "batch_id": "0b22697f-f487-45f6-ac7e-230cdf6b96e5",
+  "records": [
+    {
+      "changes": {
+        "delivery_structure": {
+          "site_ids": [
+            "site_candidate-654b8110da9e57f48c1da95c389007ca"
+          ],
+          "value": "strand"
+        }
+      },
+      "coded_at": "2026-12-19T04:45:27.006Z",
+      "coding_method": "researcher_interpretation",
+      "disposition": "coded",
+      "evidence_url": "https://rptsvr1.tea.texas.gov/cgi/sas/broker?_debug=0&_program=perfrept.perfmast.sas&_service=marykay&ccyy=2025&dds_report=D7&id=057912107&lev=C&prgopt=reports%2Ftapr%2Fbe_esl.sas",
+      "grade_scope": "",
+      "notes": "The state reports distinct tested groups enrolled in two-way DL and ESL, and EB students with parental denial; values are STAAR performance percentages (not enrollment shares). These groups establish that not all students receive the DL program. No inference of K scope or later continued operation.",
+      "reference_year": "2024-25",
+      "review_id": "7e74ee27-362a-4051-88e9-848a823c8fda",
+      "reviewer": "ChatGPT (AI-assisted research)",
+      "school_id": "TX-S057912107",
+      "school_name": "HALEY T EL",
+      "selected_site_id": "site_candidate-654b8110da9e57f48c1da95c389007ca",
+      "source_locator": "TEA 2024-25 TPRS, campus 057912107, Bilingual Education/ESL, all grades/all subjects, 2025 row",
+      "source_quote": "BE-Dual Two-Way: 43%; Total ESL: 65%; EB/EL with Parental Denial: 25%",
+      "source_school_year": "2024-25",
+      "supersedes_review_id": null
+    },
+    {
+      "changes": {
+        "delivery_structure": {
+          "site_ids": [
+            "site_candidate-9d31e631b8fe558c8d27a9a30d8616b5"
+          ],
+          "value": "strand"
+        }
+      },
+      "coded_at": "2026-12-19T04:45:27.006Z",
+      "coding_method": "researcher_interpretation",
+      "disposition": "coded",
+      "evidence_url": "https://rptsvr1.tea.texas.gov/cgi/sas/broker?_debug=0&_program=perfrept.perfmast.sas&_service=marykay&ccyy=2024&id=057912122&lev=C&prgopt=reports%2Ftapr%2Fbe_esl.sas",
+      "grade_scope": "",
+      "notes": "The state reports separate tested one-way DL, transitional early-exit, and ESL groups; percentages are performance rates, not enrollment proportions. This is direct evidence of parallel language service models and strand delivery while the DL record operated. No later-year backdating.",
+      "reference_year": "2023-24",
+      "review_id": "01d9ea9b-f4d2-4d19-a5f6-f01a83f84a7a",
+      "reviewer": "ChatGPT (AI-assisted research)",
+      "school_id": "TX-S057912122",
+      "school_name": "GILBERT F M EL",
+      "selected_site_id": "site_candidate-9d31e631b8fe558c8d27a9a30d8616b5",
+      "source_locator": "TEA 2023-24 TPRS, campus 057912122, Bilingual Education/ESL, all grades/all subjects, 2024 row",
+      "source_quote": "BE-Dual One-Way: 68%; BE-Trans Early Exit: 47%; Total ESL: 83%",
+      "source_school_year": "2023-24",
+      "supersedes_review_id": null
+    },
+    {
+      "changes": {},
+      "coded_at": "2026-12-19T04:45:27.006Z",
+      "coding_method": "researcher_interpretation",
+      "disposition": "coded",
+      "evidence_url": "https://www.ksat.com/news/local/2024/12/20/judson-isd-board-of-trustees-votes-to-move-consolidation-plan-forward/",
+      "grade_scope": "",
+      "notes": "Board-approved move from Coronado Village to Selma beginning 2025-26. Selma officially opened in fall 2025 (https://selma.judsonisd.org/o/selma/article/2487005); district lists Selma as a two-way site. The destination campus identity is left unmatched rather than guessing the local registry entry.",
+      "program_event": {
+        "destination_school_id": null,
+        "destination_school_name": "Selma Elementary School",
+        "destination_url": "https://selma.judsonisd.org/",
+        "first_school_year": "2025-26",
+        "kind": "moved",
+        "site_ids": [
+          "site_candidate-2b7eac4413595e2a9613b977bc472274"
+        ]
+      },
+      "reference_year": "2025-26",
+      "review_id": "fe54b9cc-01af-40b6-af51-5df7196c66eb",
+      "reviewer": "ChatGPT (AI-assisted research)",
+      "school_id": "TX-S015916104",
+      "school_name": "CORONADO VILLAGE EL",
+      "selected_site_id": "site_candidate-2b7eac4413595e2a9613b977bc472274",
+      "source_locator": "December 20, 2024 reporting of approved trustees' decision",
+      "source_quote": "Coronado Village Elementary students and its dual language program will be moved to the newly built Selma Elementary School.",
+      "source_school_year": "2024-25",
+      "supersedes_review_id": null
+    }
+  ],
+  "submission": {
+    "github_actor": "bklawrence",
+    "hand_coded": true,
+    "issue_number": 196,
+    "issue_url": "https://github.com/bklawrence/dual-language-outcomes/issues/196",
+    "received_at": "2026-12-19T04:48:58.955817+00:00",
+    "submitted_at": "2026-12-19T04:45:30Z"
+  },
+  "version": 1
+}

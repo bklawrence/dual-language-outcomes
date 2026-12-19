@@ -604,6 +604,36 @@ df184dc7-1352-4d3c-ae3c-395c2dd553dd,IL-S002,2025-26,True,bklawrence,bklawrence,
 ",,coded
 016b079c-fef8-4fc6-8906-66b4bf462fab,SE-FL-S-ff1ffa31cd44,2025-26,True,bklawrence,bklawrence,2026-11-07T17:58:02Z,not_recorded,https://www.youtube.com/watch?v=HjLpc0APtPM&t=26s,The school is described as a language academy and describes itself as the largest DL program in the district. It explicitly states that it is supported by an exchange program from Spain. Still not sure if it is a strand or whole.,,"{}
 ",,needs_review
+7e74ee27-362a-4051-88e9-848a823c8fda,TX-S057912107,2024-25,True,ChatGPT (AI-assisted research),bklawrence,2026-12-19T04:45:30Z,researcher_interpretation,https://rptsvr1.tea.texas.gov/cgi/sas/broker?_debug=0&_program=perfrept.perfmast.sas&_service=marykay&ccyy=2025&dds_report=D7&id=057912107&lev=C&prgopt=reports%2Ftapr%2Fbe_esl.sas,"The state reports distinct tested groups enrolled in two-way DL and ESL, and EB students with parental denial; values are STAAR performance percentages (not enrollment shares). These groups establish that not all students receive the DL program. No inference of K scope or later continued operation.",BE-Dual Two-Way: 43%; Total ESL: 65%; EB/EL with Parental Denial: 25%,"{
+  ""delivery_structure"": {
+    ""site_ids"": [
+      ""site_candidate-654b8110da9e57f48c1da95c389007ca""
+    ],
+    ""value"": ""strand""
+  }
+}
+",,coded
+01d9ea9b-f4d2-4d19-a5f6-f01a83f84a7a,TX-S057912122,2023-24,True,ChatGPT (AI-assisted research),bklawrence,2026-12-19T04:45:30Z,researcher_interpretation,https://rptsvr1.tea.texas.gov/cgi/sas/broker?_debug=0&_program=perfrept.perfmast.sas&_service=marykay&ccyy=2024&id=057912122&lev=C&prgopt=reports%2Ftapr%2Fbe_esl.sas,"The state reports separate tested one-way DL, transitional early-exit, and ESL groups; percentages are performance rates, not enrollment proportions. This is direct evidence of parallel language service models and strand delivery while the DL record operated. No later-year backdating.",BE-Dual One-Way: 68%; BE-Trans Early Exit: 47%; Total ESL: 83%,"{
+  ""delivery_structure"": {
+    ""site_ids"": [
+      ""site_candidate-9d31e631b8fe558c8d27a9a30d8616b5""
+    ],
+    ""value"": ""strand""
+  }
+}
+",,coded
+fe54b9cc-01af-40b6-af51-5df7196c66eb,TX-S015916104,2025-26,True,ChatGPT (AI-assisted research),bklawrence,2026-12-19T04:45:30Z,researcher_interpretation,https://www.ksat.com/news/local/2024/12/20/judson-isd-board-of-trustees-votes-to-move-consolidation-plan-forward/,Board-approved move from Coronado Village to Selma beginning 2025-26. Selma officially opened in fall 2025 (https://selma.judsonisd.org/o/selma/article/2487005); district lists Selma as a two-way site. The destination campus identity is left unmatched rather than guessing the local registry entry.,Coronado Village Elementary students and its dual language program will be moved to the newly built Selma Elementary School.,"{}
+","{
+  ""destination_school_id"": null,
+  ""destination_school_name"": ""Selma Elementary School"",
+  ""destination_url"": ""https://selma.judsonisd.org/"",
+  ""first_school_year"": ""2025-26"",
+  ""kind"": ""moved"",
+  ""site_ids"": [
+    ""site_candidate-2b7eac4413595e2a9613b977bc472274""
+  ]
+}
+",coded
 a59bc3d6-ebd1-4c00-8e89-23f254aa851c,TX-S227901168,2025-26,True,ChatGPT (AI-assisted research),bklawrence,2026-12-18T17:27:08Z,researcher_interpretation,https://www.austinisd.org/sites/default/files/dept/cda/docs/campus-cip/2025-2026/227901168.pdf?1770536847=#page=6,"AI-assisted research classification. Campus-specific 2025–26 plan provides a DL instructional walkthrough objective; district April 2025 campus-level DL student counts corroborate an existing program (https://www.austinisd.org/sites/default/files/dept/strategic-plan/docs/scorecard/20250508_Constraint%203%20-%20CPM%203.2%20Historically%20Marginalized%20Groups.pdf#page=9, appendix 1). District's October 10, 2025 board bulletin (https://www.austinisd.org/announcements/2025/10/10/board-bulletin-trustees-discuss-draft-school-consolidation-and-boundary) identifies four existing school-wide DL programs for relocation and continued campus-specific strands; the named four were Becker, Reilly, Ridgetop and Sunset Valley (https://go.boarddocs.com/tx/austinisd/Board.nsf/files/DNLN795E82CB/%24file/Attachment%201%20%20Austin%20ISD%20Recommended%20School%20Closures%20%26%20Programmatic%20Reassignments.pdf#page=3; Sunset Valley relocation confirmed separately). LANGFORD EL is not among these whole-school programs. Interpret campus structure as strand for 2025–26, not a measurement of individual student exposure or verification of every historical candidate track.",,"{
   ""delivery_structure"": {
     ""site_ids"": [
@@ -3400,6 +3430,66 @@ c738411b-dcc0-4536-9388-77c71d284317,M6-NY-S-a5ec4abb54f0,2025-26,True,bklawrenc
   }
 }
 ",,coded
+f904039c-4cd7-4480-8995-7b699a78eed3,TX-S057912101,2024-25,True,ChatGPT (AI-assisted research),bklawrence,2026-12-19T04:46:52Z,researcher_interpretation,https://resources.finalsite.net/images/v1752012677/irvingisdnet/nflmvo8qft9wnstx5zpd/2024-2025duallanguage-onewayframeworkpptx.pdf,"Dated 2024-25 district instructional schedule explicitly identifies K 80/20 and names this campus among one-way participating schools. Partner language Spanish is the 80% share (Spanish literacy and math etc.). This establishes the kindergarten-specific historical model, not a currently operating program; the program ended with the 2025-26 transitional early-exit shift.",K - 80/20,"{
+  ""elementary_allocation_model"": {
+    ""kindergarten_partner_language_pct"": 80,
+    ""site_ids"": [
+      ""site_candidate-3eb438acf52c5a99b78d0864560c32f0""
+    ],
+    ""value"": ""80/20""
+  }
+}
+",,coded
+1ff9871c-3b01-4b43-986a-05d939271b41,TX-S057912102,2024-25,True,ChatGPT (AI-assisted research),bklawrence,2026-12-19T04:46:52Z,researcher_interpretation,https://resources.finalsite.net/images/v1752012677/irvingisdnet/nflmvo8qft9wnstx5zpd/2024-2025duallanguage-onewayframeworkpptx.pdf,"Dated 2024-25 district instructional schedule explicitly identifies K 80/20 and names this campus among one-way participating schools. Partner language Spanish is the 80% share (Spanish literacy and math etc.). This establishes the kindergarten-specific historical model, not a currently operating program; the program ended with the 2025-26 transitional early-exit shift.",K - 80/20,"{
+  ""elementary_allocation_model"": {
+    ""kindergarten_partner_language_pct"": 80,
+    ""site_ids"": [
+      ""site_candidate-99183a14db1653678281ea751447f1d5""
+    ],
+    ""value"": ""80/20""
+  }
+}
+",,coded
+c30d9280-1bb2-46c8-b538-695418fbe553,TX-S057912121,2024-25,True,ChatGPT (AI-assisted research),bklawrence,2026-12-19T04:46:52Z,researcher_interpretation,https://resources.finalsite.net/images/v1752012677/irvingisdnet/nflmvo8qft9wnstx5zpd/2024-2025duallanguage-onewayframeworkpptx.pdf,"Dated 2024-25 district instructional schedule explicitly identifies K 80/20 and names this campus among one-way participating schools. Partner language Spanish is the 80% share (Spanish literacy and math etc.). This establishes the kindergarten-specific historical model, not a currently operating program; the program ended with the 2025-26 transitional early-exit shift.",K - 80/20,"{
+  ""elementary_allocation_model"": {
+    ""kindergarten_partner_language_pct"": 80,
+    ""site_ids"": [
+      ""site_candidate-8c0b4469a5ef5b8696d2cfff35e7e48d""
+    ],
+    ""value"": ""80/20""
+  }
+}
+",,coded
+ee993c35-57f4-4c7f-95de-03a5ff7163aa,TX-S057912122,2024-25,True,ChatGPT (AI-assisted research),bklawrence,2026-12-19T04:46:52Z,researcher_interpretation,https://resources.finalsite.net/images/v1752012677/irvingisdnet/nflmvo8qft9wnstx5zpd/2024-2025duallanguage-onewayframeworkpptx.pdf,"Dated 2024-25 district instructional schedule explicitly identifies K 80/20 and names this campus among one-way participating schools. Partner language Spanish is the 80% share (Spanish literacy and math etc.). This establishes the kindergarten-specific historical model, not a currently operating program; the program ended with the 2025-26 transitional early-exit shift.",K - 80/20,"{
+  ""elementary_allocation_model"": {
+    ""kindergarten_partner_language_pct"": 80,
+    ""site_ids"": [
+      ""site_candidate-9d31e631b8fe558c8d27a9a30d8616b5""
+    ],
+    ""value"": ""80/20""
+  }
+}
+",,coded
+15186c6f-ef87-4632-b095-52ec29081677,TX-S057912105,2024-25,True,ChatGPT (AI-assisted research),bklawrence,2026-12-19T04:46:52Z,researcher_interpretation,https://resources.finalsite.net/images/v1752012677/irvingisdnet/nflmvo8qft9wnstx5zpd/2024-2025duallanguage-onewayframeworkpptx.pdf,"Dated 2024-25 district instructional schedule explicitly identifies K 80/20 and names this campus among one-way participating schools. Partner language Spanish is the 80% share (Spanish literacy and math etc.). This establishes the kindergarten-specific historical model, not a currently operating program; the program ended with the 2025-26 transitional early-exit shift.",K - 80/20,"{
+  ""elementary_allocation_model"": {
+    ""kindergarten_partner_language_pct"": 80,
+    ""site_ids"": [
+      ""site_candidate-43e43460920b5cc9bd490b22acd008d4""
+    ],
+    ""value"": ""80/20""
+  }
+}
+",,coded
+a6292d5d-09b4-4eaa-aa0c-88c527abbdea,TX-S057912106,2024-25,True,ChatGPT (AI-assisted research),bklawrence,2026-12-19T04:46:52Z,researcher_interpretation,https://resources.finalsite.net/images/v1752012677/irvingisdnet/nflmvo8qft9wnstx5zpd/2024-2025duallanguage-onewayframeworkpptx.pdf,"Dated 2024-25 district instructional schedule explicitly identifies K 80/20 and names this campus among one-way participating schools. Partner language Spanish is the 80% share (Spanish literacy and math etc.). This establishes the kindergarten-specific historical model, not a currently operating program; the program ended with the 2025-26 transitional early-exit shift.",K - 80/20,"{
+  ""elementary_allocation_model"": {
+    ""kindergarten_partner_language_pct"": 80,
+    ""site_ids"": [
+      ""site_candidate-b229700477895e4991e900fc82b450f3""
+    ],
+    ""value"": ""80/20""
+  }
+}
+",,coded
 251d196d-9b95-49d4-beb7-a2c202d43fa7,WA-S102296,2025-26,True,bklawrence,bklawrence,2026-11-09T15:42:22Z,researcher_interpretation,https://www.bethelsd.org/programs/spanish-dual-language-immersion,Neighborhood pref. first in enrollment,,"{
   ""delivery_structure"": {
     ""site_ids"": [
@@ -4107,6 +4197,60 @@ da4bda93-7f6c-4159-a783-0756d480632a,CA-S-277fecde8631,2025-26,True,bklawrence,b
   ""delivery_structure"": {
     ""site_ids"": [
       ""site-7fb5254cd0d05c53a2a67d87c02842f6""
+    ],
+    ""value"": ""strand""
+  }
+}
+",,coded
+bc8d9d7b-067d-4464-90ab-64c4c728d1ac,TX-S015916104,2023-24,True,ChatGPT (AI-assisted research),bklawrence,2026-12-19T04:44:09Z,researcher_interpretation,https://resources.finalsite.net/images/v1708416214/judsonisdorg/qkwgbr1uar4guv3sfcis/cvecip-24.pdf#page=4,Parallel regular and dual language classes explicitly enumerated. Historical observation; campus closed after 2024-25.,approximately 155 students participate in K-5 monolingual regular classes and 187 participate in K-5 dual-language classes,"{
+  ""delivery_structure"": {
+    ""site_ids"": [
+      ""site_candidate-2b7eac4413595e2a9613b977bc472274""
+    ],
+    ""value"": ""strand""
+  }
+}
+",,coded
+91918a3b-d1da-4485-9e3a-ab3f00831f39,TX-S015916102,2025-26,True,ChatGPT (AI-assisted research),bklawrence,2026-12-19T04:44:09Z,researcher_interpretation,https://www.judsonisd.org/o/hopkins/live-feed?page_no=5,Separate monolingual third-grade students explicitly identified; campus September 2025 teacher recognition confirms a second-grade DL teacher https://hopkins.judsonisd.org/o/hopkins/live-feed?page_no=7. District program list confirms two-way grades 1-5. No inference of K allocation.,Our 3rd grade Monolingual students (English language) will be taking a State Assessment,"{
+  ""delivery_structure"": {
+    ""site_ids"": [
+      ""site_candidate-0f562c366dbe5006b87ca8725ac24c19""
+    ],
+    ""value"": ""strand""
+  }
+}
+",,coded
+cbe4cf2f-3495-47f3-aab8-4820e772a954,TX-S015916124,2024-25,True,ChatGPT (AI-assisted research),bklawrence,2026-12-19T04:44:09Z,researcher_interpretation,https://www.expressnews.com/news/education/article/judson-isd-board-approves-school-closure-program-19986602.php/,"Board reporting identifies a limited Spanish immersion program for English-speaking students, not a campus-wide two-way model. District November 2024 FAQ distinguishes the Wortham Spanish Immersion Program from Selma two-way DL: https://resources.finalsite.net/images/v1732298731/judsonisdorg/nvfabjprfw5auehfppad/SpanishImmersionProgramNextSteps.pdf. Board modified the proposed phaseout, so no future end date inferred. Population model discrepancy: the documented English-speaking enrichment immersion model appears one-way, not the site's existing two-way label. Do not interchange the models within this candidate; program identity requires separate reconciliation.",a program with only 80 students,"{
+  ""delivery_structure"": {
+    ""site_ids"": [
+      ""site_candidate-86f88db8604353ed9ffe89c02f8370c8""
+    ],
+    ""value"": ""strand""
+  }
+}
+",,coded
+13d6d52f-701c-4115-a463-98c7e6f78c20,TX-S220908101,2025-26,True,ChatGPT (AI-assisted research),bklawrence,2026-12-19T04:44:09Z,researcher_interpretation,https://resources.finalsite.net/images/v1759325731/mansfieldisd/exvqx7oxobfuzbw4lwf6/25-26PKHandbook1.pdf#page=5,The 2025-26 handbook identifies Alice Ponder as a one-way bilingual site and a PK-4 bilingual program hub for surrounding attendance zones. The campus lists Bilingual Classes and ESL as separate special programs at https://ponder.mansfieldisd.org/about-us/history-facts. The selective language eligibility and separate ESL program establish strand delivery; not a kindergarten allocation change.,The one-way model is for students identified as English Learners whose home language is Spanish.,"{
+  ""delivery_structure"": {
+    ""site_ids"": [
+      ""site_candidate-0d81c5782efa51f1a40b0befdbd8f1fb""
+    ],
+    ""value"": ""strand""
+  }
+}
+",,coded
+588497b6-ab69-4089-818c-0c69b1ca9b7a,TX-S220908113,2025-26,True,ChatGPT (AI-assisted research),bklawrence,2026-12-19T04:44:09Z,researcher_interpretation,https://nash.mansfieldisd.org/news-events/campus-news/nash-news-details/~board/nash-campus-news/post/upcoming-twdl-program-for-the-2025-26-school-year,"Separate opt-in TWDL application for entering kindergarten, not ordinary neighborhood enrollment. The 2025-26 district handbook additionally identifies the school as a bilingual PK-4 hub. The published typo 2025-256 is preserved in the quote.","If you are interested in applying for the 2025-256 Kindergarten school year, please plan to attend one in-person parent information meeting.","{
+  ""delivery_structure"": {
+    ""site_ids"": [
+      ""site_candidate-ce653455a2d55b60a7f30d8a54539585""
+    ],
+    ""value"": ""strand""
+  }
+}
+",,coded
+aeb2486b-35ef-489f-bd64-9d06993caf23,TX-S220908109,2026-27,True,ChatGPT (AI-assisted research),bklawrence,2026-12-19T04:44:09Z,researcher_interpretation,https://www.mansfieldisd.org/departments/special-populations/language-acquisition/twdl,"The current district page identifies D.P. Morris as one of three schools offering the opt-in enrichment program; assignment is mapped from home attendance zones. Distinct application to the program versus neighborhood school enrollment indicates strand. Source observed 2026-27, not backdated.",Parents must attend an in-person meeting before submitting an application for Kindergarten.,"{
+  ""delivery_structure"": {
+    ""site_ids"": [
+      ""site_candidate-b73f071dd62251069f2d5f05b72a059c""
     ],
     ""value"": ""strand""
   }
@@ -5044,6 +5188,66 @@ a24c0562-c014-4184-93e8-5ffcd02cdf6e,TX-S227901164,2025-26,True,ChatGPT (AI-assi
       ""site_candidate-781edf921c4c58e6a6b34c6205ed6371""
     ],
     ""value"": ""strand""
+  }
+}
+",,coded
+93e761e8-6c50-45b8-98b4-35561710b799,TX-S057912123,2024-25,True,ChatGPT (AI-assisted research),bklawrence,2026-12-19T04:46:56Z,researcher_interpretation,https://resources.finalsite.net/images/v1752012677/irvingisdnet/nflmvo8qft9wnstx5zpd/2024-2025duallanguage-onewayframeworkpptx.pdf,"Dated 2024-25 district instructional schedule explicitly identifies K 80/20 and names this campus among one-way participating schools. Partner language Spanish is the 80% share (Spanish literacy and math etc.). This establishes the kindergarten-specific historical model, not a currently operating program; the program ended with the 2025-26 transitional early-exit shift.",K - 80/20,"{
+  ""elementary_allocation_model"": {
+    ""kindergarten_partner_language_pct"": 80,
+    ""site_ids"": [
+      ""site_candidate-924a839ecce65d01a1901719b7c18779""
+    ],
+    ""value"": ""80/20""
+  }
+}
+",,coded
+c353bcd2-3254-4609-b538-834d9013e1a4,TX-S057912108,2024-25,True,ChatGPT (AI-assisted research),bklawrence,2026-12-19T04:46:56Z,researcher_interpretation,https://resources.finalsite.net/images/v1752012677/irvingisdnet/nflmvo8qft9wnstx5zpd/2024-2025duallanguage-onewayframeworkpptx.pdf,"Dated 2024-25 district instructional schedule explicitly identifies K 80/20 and names this campus among one-way participating schools. Partner language Spanish is the 80% share (Spanish literacy and math etc.). This establishes the kindergarten-specific historical model, not a currently operating program; the program ended with the 2025-26 transitional early-exit shift.",K - 80/20,"{
+  ""elementary_allocation_model"": {
+    ""kindergarten_partner_language_pct"": 80,
+    ""site_ids"": [
+      ""site_candidate-9cc7c7afbaf65c9799f18c708006fda4""
+    ],
+    ""value"": ""80/20""
+  }
+}
+",,coded
+cd224660-1ff6-4fa0-8c76-887bda835a6f,TX-S057912109,2024-25,True,ChatGPT (AI-assisted research),bklawrence,2026-12-19T04:46:56Z,researcher_interpretation,https://resources.finalsite.net/images/v1752012677/irvingisdnet/nflmvo8qft9wnstx5zpd/2024-2025duallanguage-onewayframeworkpptx.pdf,"Dated 2024-25 district instructional schedule explicitly identifies K 80/20 and names this campus among one-way participating schools. Partner language Spanish is the 80% share (Spanish literacy and math etc.). This establishes the kindergarten-specific historical model, not a currently operating program; the program ended with the 2025-26 transitional early-exit shift.",K - 80/20,"{
+  ""elementary_allocation_model"": {
+    ""kindergarten_partner_language_pct"": 80,
+    ""site_ids"": [
+      ""site_candidate-cf8100362dc45e858b76c9b5c4de28d1""
+    ],
+    ""value"": ""80/20""
+  }
+}
+",,coded
+e82f2de9-c073-4d10-ae18-9c2cc8d89f18,TX-S057912111,2024-25,True,ChatGPT (AI-assisted research),bklawrence,2026-12-19T04:46:56Z,researcher_interpretation,https://resources.finalsite.net/images/v1752012677/irvingisdnet/nflmvo8qft9wnstx5zpd/2024-2025duallanguage-onewayframeworkpptx.pdf,"Dated 2024-25 district instructional schedule explicitly identifies K 80/20 and names this campus among one-way participating schools. Partner language Spanish is the 80% share (Spanish literacy and math etc.). This establishes the kindergarten-specific historical model, not a currently operating program; the program ended with the 2025-26 transitional early-exit shift.",K - 80/20,"{
+  ""elementary_allocation_model"": {
+    ""kindergarten_partner_language_pct"": 80,
+    ""site_ids"": [
+      ""site_candidate-cae1b34b4bd159fbb4b0d5124a62fda4""
+    ],
+    ""value"": ""80/20""
+  }
+}
+",,coded
+236ff57d-b8a2-4df5-8b49-2bc3c08d24be,TX-S057912112,2024-25,True,ChatGPT (AI-assisted research),bklawrence,2026-12-19T04:46:56Z,researcher_interpretation,https://resources.finalsite.net/images/v1752012677/irvingisdnet/nflmvo8qft9wnstx5zpd/2024-2025duallanguage-onewayframeworkpptx.pdf,"Dated 2024-25 district instructional schedule explicitly identifies K 80/20 and names this campus among one-way participating schools. Partner language Spanish is the 80% share (Spanish literacy and math etc.). This establishes the kindergarten-specific historical model, not a currently operating program; the program ended with the 2025-26 transitional early-exit shift.",K - 80/20,"{
+  ""elementary_allocation_model"": {
+    ""kindergarten_partner_language_pct"": 80,
+    ""site_ids"": [
+      ""site_candidate-c91384b9e66c578da541cb3937d7d63a""
+    ],
+    ""value"": ""80/20""
+  }
+}
+",,coded
+e827dd3e-4d53-4a3f-a2b3-9b23ced090e1,TX-S057912114,2024-25,True,ChatGPT (AI-assisted research),bklawrence,2026-12-19T04:46:56Z,researcher_interpretation,https://resources.finalsite.net/images/v1752012677/irvingisdnet/nflmvo8qft9wnstx5zpd/2024-2025duallanguage-onewayframeworkpptx.pdf,"Dated 2024-25 district instructional schedule explicitly identifies K 80/20 and names this campus among one-way participating schools. Partner language Spanish is the 80% share (Spanish literacy and math etc.). This establishes the kindergarten-specific historical model, not a currently operating program; the program ended with the 2025-26 transitional early-exit shift.",K - 80/20,"{
+  ""elementary_allocation_model"": {
+    ""kindergarten_partner_language_pct"": 80,
+    ""site_ids"": [
+      ""site_candidate-6dc27ec9a24b541e987cd03cf1f2910c""
+    ],
+    ""value"": ""80/20""
   }
 }
 ",,coded
