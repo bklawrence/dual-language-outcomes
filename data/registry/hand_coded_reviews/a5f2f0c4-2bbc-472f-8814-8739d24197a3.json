@@ -1,0 +1,66 @@
+{
+  "batch_id": "a5f2f0c4-2bbc-472f-8814-8739d24197a3",
+  "records": [
+    {
+      "changes": {
+        "delivery_structure": {
+          "site_ids": [
+            "site_candidate-0630889fb5e75616a4b2c201d1790bfb"
+          ],
+          "value": "whole_school"
+        }
+      },
+      "coded_at": "2026-12-19T14:17:42.694Z",
+      "coding_method": "researcher_interpretation",
+      "disposition": "coded",
+      "evidence_url": "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/4599/Episd/dfda021b-9259-4f9a-9da2-55d7aaa81132/Aoy_Elementary_School_Spanish.pdf?disposition=inline#page=12",
+      "grade_scope": "PK-5",
+      "notes": "Explicit general-education-wide dual-language design; special education classes operate in English. Translation: general education classrooms follow the dual language model while special education classrooms are taught in English. The campus plan describes PK through grade 5 and 87% bilingual program enrollment. This is campus-wide delivery structure evidence, applied to both existing Spanish-English provisional reporting-group candidates; neither separate simultaneous tracks nor 2025-26 one-way/two-way cohort enrollments are independently established by this source. No population model or allocation changes.",
+      "reference_year": "2025-26",
+      "review_id": "dc4b271b-1d03-4e8b-8d61-747696783c29",
+      "reviewer": "ChatGPT (AI-assisted research)",
+      "school_id": "TX-S071902103",
+      "school_name": "AOY EL",
+      "selected_site_id": "site_candidate-0630889fb5e75616a4b2c201d1790bfb",
+      "source_locator": "Aoy Elementary 2025-26 Campus Improvement Plan (Spanish), p. 12, L5 Equity by Design; generated 12/04/2025",
+      "source_quote": "Las aulas de educación general siguen el modelo de Idioma Dual, mientras que las aulas de educación especial se imparten en inglés.",
+      "source_school_year": "2025-26",
+      "supersedes_review_id": null
+    },
+    {
+      "changes": {
+        "delivery_structure": {
+          "site_ids": [
+            "site_candidate-0ae4129d5f325b968d949613419916bc"
+          ],
+          "value": "whole_school"
+        }
+      },
+      "coded_at": "2026-12-19T14:17:42.694Z",
+      "coding_method": "researcher_interpretation",
+      "disposition": "coded",
+      "evidence_url": "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/4599/Episd/dfda021b-9259-4f9a-9da2-55d7aaa81132/Aoy_Elementary_School_Spanish.pdf?disposition=inline#page=12",
+      "grade_scope": "PK-5",
+      "notes": "Explicit general-education-wide dual-language design; special education classes operate in English. Translation: general education classrooms follow the dual language model while special education classrooms are taught in English. The campus plan describes PK through grade 5 and 87% bilingual program enrollment. This is campus-wide delivery structure evidence, applied to both existing Spanish-English provisional reporting-group candidates; neither separate simultaneous tracks nor 2025-26 one-way/two-way cohort enrollments are independently established by this source. No population model or allocation changes.",
+      "reference_year": "2025-26",
+      "review_id": "d7472e65-625c-462e-9bfa-0a18ecae03da",
+      "reviewer": "ChatGPT (AI-assisted research)",
+      "school_id": "TX-S071902103",
+      "school_name": "AOY EL",
+      "selected_site_id": "site_candidate-0ae4129d5f325b968d949613419916bc",
+      "source_locator": "Aoy Elementary 2025-26 Campus Improvement Plan (Spanish), p. 12, L5 Equity by Design; generated 12/04/2025",
+      "source_quote": "Las aulas de educación general siguen el modelo de Idioma Dual, mientras que las aulas de educación especial se imparten en inglés.",
+      "source_school_year": "2025-26",
+      "supersedes_review_id": null
+    }
+  ],
+  "submission": {
+    "github_actor": "bklawrence",
+    "hand_coded": true,
+    "issue_number": 202,
+    "issue_url": "https://github.com/bklawrence/dual-language-outcomes/issues/202",
+    "received_at": "2026-12-19T14:18:40.078471+00:00",
+    "submitted_at": "2026-12-19T14:17:52Z"
+  },
+  "version": 1
+}
