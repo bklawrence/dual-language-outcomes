@@ -1,0 +1,92 @@
+{
+  "batch_id": "195a2489-807e-4b71-847f-8fa43add126f",
+  "records": [
+    {
+      "changes": {
+        "delivery_structure": {
+          "site_ids": [
+            "site_candidate-1f41a5c7e81a5e5594365a7820476274"
+          ],
+          "value": "whole_school"
+        }
+      },
+      "coded_at": "2026-12-19T03:48:17.747Z",
+      "coding_method": "researcher_interpretation",
+      "disposition": "coded",
+      "evidence_url": "https://resources.finalsite.net/images/v1746461994/psjaisdus/r8an7pj6gir4fm9wxwu3/24-25CIP_DrsReedandMockElementary.pdf",
+      "grade_scope": "PK-5",
+      "notes": "Campus improvement plan explicitly describes schoolwide two-way DL participation and classrooms with both EB and non-EB students.",
+      "reference_year": "2024-25",
+      "review_id": "edd3355f-b48a-44c7-ad02-94252b83b356",
+      "reviewer": "ChatGPT (AI-assisted research)",
+      "school_id": "TX-S108909122",
+      "school_name": "DRS REED - MOCK EL",
+      "selected_site_id": "site_candidate-1f41a5c7e81a5e5594365a7820476274",
+      "source_locator": "2024-25 Campus Improvement Plan, campus profile",
+      "source_quote": "all students participate in Dual language classroom settings",
+      "source_school_year": "2024-25",
+      "supersedes_review_id": null
+    },
+    {
+      "changes": {
+        "delivery_structure": {
+          "site_ids": [
+            "site_candidate-449d030dbb4f50e7817cc8164a88faad"
+          ],
+          "value": "whole_school"
+        }
+      },
+      "coded_at": "2026-12-19T03:48:17.747Z",
+      "coding_method": "researcher_interpretation",
+      "disposition": "coded",
+      "evidence_url": "https://resources.finalsite.net/images/v1758641875/psjaisdus/x6r6cluhicjvwbbpb0mq/25-26CIP_DanielRamirezElem.pdf#page=7",
+      "grade_scope": "",
+      "notes": "Campus improvement plan identifies a two-way campus and describes universal participation in bilingual education and exposure to the district DL program.",
+      "reference_year": "2025-26",
+      "review_id": "e0d9a44c-8a72-4109-b360-002a5ee62802",
+      "reviewer": "ChatGPT (AI-assisted research)",
+      "school_id": "TX-S108909116",
+      "school_name": "DANIEL RAMIREZ EL",
+      "selected_site_id": "site_candidate-449d030dbb4f50e7817cc8164a88faad",
+      "source_locator": "2025-26 Campus Improvement Plan, p. 7, curriculum and instruction",
+      "source_quote": "all students receive bilingual education",
+      "source_school_year": "2025-26",
+      "supersedes_review_id": null
+    },
+    {
+      "changes": {
+        "delivery_structure": {
+          "site_ids": [
+            "site_candidate-449d030dbb4f50e7817cc8164a88faad"
+          ],
+          "value": "whole_school"
+        }
+      },
+      "coded_at": "2026-12-19T03:48:17.747Z",
+      "coding_method": "researcher_interpretation",
+      "disposition": "coded",
+      "evidence_url": "https://resources.finalsite.net/images/v1790709000/psjaisdus/sqqqxsmrhismisfbvmpt/DanielRamirezCIP2026-2027.pdf#page=6",
+      "grade_scope": "",
+      "notes": "Campus improvement plan reports all students receive bilingual education and are exposed to the DL enrichment program; continued schoolwide participation.",
+      "reference_year": "2026-27",
+      "review_id": "26b9b9cc-a4c8-4d6d-b027-cfeb2a49156f",
+      "reviewer": "ChatGPT (AI-assisted research)",
+      "school_id": "TX-S108909116",
+      "school_name": "DANIEL RAMIREZ EL",
+      "selected_site_id": "site_candidate-449d030dbb4f50e7817cc8164a88faad",
+      "source_locator": "2026-27 Campus Improvement Plan, p. 6, Curriculum and Instruction and Assessment",
+      "source_quote": "all students receive bilingual education",
+      "source_school_year": "2026-27",
+      "supersedes_review_id": null
+    }
+  ],
+  "submission": {
+    "github_actor": "bklawrence",
+    "hand_coded": true,
+    "issue_number": 181,
+    "issue_url": "https://github.com/bklawrence/dual-language-outcomes/issues/181",
+    "received_at": "2026-12-19T03:51:32.932000+00:00",
+    "submitted_at": "2026-12-19T03:48:29Z"
+  },
+  "version": 1
+}
