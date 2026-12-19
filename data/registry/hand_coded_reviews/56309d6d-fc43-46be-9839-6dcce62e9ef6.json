@@ -1,0 +1,124 @@
+{
+  "batch_id": "56309d6d-fc43-46be-9839-6dcce62e9ef6",
+  "records": [
+    {
+      "changes": {},
+      "coded_at": "2026-12-19T04:06:33.601Z",
+      "coding_method": "explicit_source_statement",
+      "disposition": "coded",
+      "evidence_url": "https://meetings.boardbook.org/Public/DownloadAgenda/828?meeting=613768#page=189",
+      "grade_scope": "",
+      "notes": "Board closure approved effective 2024-25; confirmed by contemporaneous reporting https://www.irvingweekly.com/s/6737/irving-isd-board-of-trustees-approves-measures-to-address-enrollment-and-budget-concerns.php and 2026 retrospective https://www.keranews.org/text/education/2026-07-14/irving-school-board-952-million-bond-package-election. Candidate cannot operate at closed campus; no specific DL relocation established.",
+      "program_event": {
+        "destination_school_id": null,
+        "destination_school_name": "",
+        "destination_url": "",
+        "first_school_year": "2024-25",
+        "kind": "ended",
+        "site_ids": [
+          "site_candidate-6585e58395555b03bc8c84e31a33fe14"
+        ]
+      },
+      "reference_year": "2024-25",
+      "review_id": "e36d8fe1-a5fb-4cd9-b3cd-fe837025f2a6",
+      "reviewer": "ChatGPT (AI-assisted research)",
+      "school_id": "TX-S057912103",
+      "school_name": "BRITAIN EL",
+      "selected_site_id": "site_candidate-6585e58395555b03bc8c84e31a33fe14",
+      "source_locator": "December 18 2023 school boundary and closure board agenda",
+      "source_quote": "",
+      "source_school_year": "2023-24",
+      "supersedes_review_id": null
+    },
+    {
+      "changes": {},
+      "coded_at": "2026-12-19T04:06:33.601Z",
+      "coding_method": "explicit_source_statement",
+      "disposition": "coded",
+      "evidence_url": "https://meetings.boardbook.org/Public/DownloadAgenda/828?meeting=613768#page=189",
+      "grade_scope": "",
+      "notes": "Board closure approved effective 2024-25; confirmed by contemporaneous reporting https://www.irvingweekly.com/s/6737/irving-isd-board-of-trustees-approves-measures-to-address-enrollment-and-budget-concerns.php and 2026 retrospective https://www.keranews.org/text/education/2026-07-14/irving-school-board-952-million-bond-package-election. Candidate cannot operate at closed campus; no specific DL relocation established.",
+      "program_event": {
+        "destination_school_id": null,
+        "destination_school_name": "",
+        "destination_url": "",
+        "first_school_year": "2024-25",
+        "kind": "ended",
+        "site_ids": [
+          "site_candidate-024db6469d6851b78409179c917b3e3a"
+        ]
+      },
+      "reference_year": "2024-25",
+      "review_id": "7a2048a3-3843-49fa-8a8a-b1e06ea66194",
+      "reviewer": "ChatGPT (AI-assisted research)",
+      "school_id": "TX-S057912118",
+      "school_name": "ELLIOTT EL",
+      "selected_site_id": "site_candidate-024db6469d6851b78409179c917b3e3a",
+      "source_locator": "December 18 2023 school boundary and closure board agenda",
+      "source_quote": "",
+      "source_school_year": "2023-24",
+      "supersedes_review_id": null
+    },
+    {
+      "changes": {
+        "delivery_structure": {
+          "site_ids": [
+            "site_candidate-822987258e275726a0cbf8c567fa8a89"
+          ],
+          "value": "strand"
+        }
+      },
+      "coded_at": "2026-12-19T04:06:33.601Z",
+      "coding_method": "researcher_interpretation",
+      "disposition": "coded",
+      "evidence_url": "https://www.irvingisd.net/departments-services/bilingual-esl-and-language-services/district-programs/dual-language-two-way-at-elementary",
+      "grade_scope": "",
+      "notes": "Current district list specifically names this campus; resident students must apply for DL and await acceptance, with waitlist and signed acceptance letter. Selective DL enrollment distinct from school registration. Undated current policy, not backdated.",
+      "reference_year": "2026-27",
+      "review_id": "2c6c5059-7b62-4434-a05c-11a0ac0714b5",
+      "reviewer": "ChatGPT (AI-assisted research)",
+      "school_id": "TX-S057912116",
+      "school_name": "BRANDENBURG EL",
+      "selected_site_id": "site_candidate-822987258e275726a0cbf8c567fa8a89",
+      "source_locator": "Participating Schools / How to Enroll",
+      "source_quote": "pending space availability",
+      "source_school_year": null,
+      "supersedes_review_id": null
+    },
+    {
+      "changes": {
+        "delivery_structure": {
+          "site_ids": [
+            "site_candidate-ae008cdd97f35e5896c0e093420eed01"
+          ],
+          "value": "strand"
+        }
+      },
+      "coded_at": "2026-12-19T04:06:33.601Z",
+      "coding_method": "researcher_interpretation",
+      "disposition": "coded",
+      "evidence_url": "https://www.irvingisd.net/departments-services/bilingual-esl-and-language-services/district-programs/dual-language-two-way-at-elementary",
+      "grade_scope": "",
+      "notes": "Current district list specifically names this campus; resident students must apply for DL and await acceptance, with waitlist and signed acceptance letter. Selective DL enrollment distinct from school registration. Undated current policy, not backdated.",
+      "reference_year": "2026-27",
+      "review_id": "16acff7e-bf2d-4753-aa7f-53e2014ccdd0",
+      "reviewer": "ChatGPT (AI-assisted research)",
+      "school_id": "TX-S057912113",
+      "school_name": "FARINE EL",
+      "selected_site_id": "site_candidate-ae008cdd97f35e5896c0e093420eed01",
+      "source_locator": "Participating Schools / How to Enroll",
+      "source_quote": "pending space availability",
+      "source_school_year": null,
+      "supersedes_review_id": null
+    }
+  ],
+  "submission": {
+    "github_actor": "bklawrence",
+    "hand_coded": true,
+    "issue_number": 184,
+    "issue_url": "https://github.com/bklawrence/dual-language-outcomes/issues/184",
+    "received_at": "2026-12-19T04:07:48.394282+00:00",
+    "submitted_at": "2026-12-19T04:06:56Z"
+  },
+  "version": 1
+}
