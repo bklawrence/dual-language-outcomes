@@ -1,0 +1,324 @@
+{
+  "batch_id": "93e2feec-99c3-4efc-89cd-64822f97d2b3",
+  "records": [
+    {
+      "changes": {
+        "delivery_structure": {
+          "site_ids": [
+            "site_candidate-4a627635178b5013a5fb7d64b32cbaf8"
+          ],
+          "value": "strand"
+        }
+      },
+      "coded_at": "2026-12-19T16:47:10.529Z",
+      "coding_method": "researcher_interpretation",
+      "disposition": "coded",
+      "evidence_url": "https://resources.finalsite.net/images/v1747407806/donnaisdnet/vcaimpujevabztfzopqg/BGGuzmanElementaryCampusImprovementPlan2024-2025-Updated5-16-25.pdf",
+      "grade_scope": "PK-3",
+      "notes": "The campus documents concurrent DLI and early-exit programming. Historical strand; closure following 2024–25 is separately recorded. District early exit and parent-permission policy: https://resources.finalsite.net/images/v1713165128/donnaisdnet/j0wyix4ornqgvtbrqucj/early_exit_model_2022-2023.pdf#page=2",
+      "reference_year": "2024-25",
+      "review_id": "55db5b11-0a71-439c-a757-91b1a5a53133",
+      "reviewer": "ChatGPT (AI-assisted research)",
+      "school_id": "TX-S108902102",
+      "school_name": "GUZMAN EL",
+      "selected_site_id": "site_candidate-4a627635178b5013a5fb7d64b32cbaf8",
+      "source_locator": "2024–25 CIP, Demographics / Bilingual Program",
+      "source_quote": "The school offers Dual-Language Instruction (PreK4- 3rd Grade) and Early-Exit (4th & 5th)",
+      "source_school_year": "2024-25",
+      "supersedes_review_id": null
+    },
+    {
+      "changes": {},
+      "coded_at": "2026-12-19T16:47:10.529Z",
+      "coding_method": "researcher_interpretation",
+      "disposition": "coded",
+      "evidence_url": "https://www.k12dive.com/news/a-texas-district-closed-2-schools-how-innovation-made-it-a-smoother-proces/817562/",
+      "grade_scope": "PK-5",
+      "notes": "School closure following 2024–25 confirmed by superintendent in retrospective report. January 28, 2025 KRGV report (https://www.krgv.com/news/donna-isd-closing-two-elementary-schools-as-part-of-consolidation-plan) identifies both Guzman and Truman Price as the campuses approved for closure at year end. District's consolidation page https://www.donnaisd.net/o/disd/page/overview identifies three receiving academies, but no unique transfer destination for this program, so record ended at this site from 2025–26 rather than a claimed program move. Preserve historical program evidence.",
+      "program_event": {
+        "first_school_year": "2025-26",
+        "kind": "ended",
+        "site_ids": [
+          "site_candidate-4a627635178b5013a5fb7d64b32cbaf8"
+        ]
+      },
+      "reference_year": "2025-26",
+      "review_id": "48a91325-5b70-4d0e-a5bd-5cbf809e5d2e",
+      "reviewer": "ChatGPT (AI-assisted research)",
+      "school_id": "TX-S108902102",
+      "school_name": "GUZMAN EL",
+      "selected_site_id": "site_candidate-4a627635178b5013a5fb7d64b32cbaf8",
+      "source_locator": "April 2026 reporting, interview with superintendent",
+      "source_quote": "Closing the two elementary schools gave Donna ISD more resources to help launch the academies",
+      "source_school_year": "2025-26",
+      "supersedes_review_id": null
+    },
+    {
+      "changes": {
+        "elementary_allocation_model": {
+          "kindergarten_partner_language_pct": 50,
+          "site_ids": [
+            "site_candidate-942fe899bf505e2886f5eb39100826ff"
+          ],
+          "value": "50/50"
+        },
+        "instruction_languages": {
+          "site_ids": [
+            "site_candidate-942fe899bf505e2886f5eb39100826ff"
+          ],
+          "value": [
+            "Spanish",
+            "English"
+          ]
+        }
+      },
+      "coded_at": "2026-12-19T16:47:10.529Z",
+      "coding_method": "researcher_interpretation",
+      "disposition": "coded",
+      "evidence_url": "https://www.krgv.com/news/donna-isd-launches-new-dual-language-program/",
+      "grade_scope": "K",
+      "notes": "Existing 2023–24 campus-specific TAPR two-way candidate. District launch in 2022–23 covered PK–2, including kindergarten. English and Spanish language arts were provided daily; mathematics, science and social studies used consecutive two-day blocks in each language, with Fridays alternating. This supports a nominal balanced 50/50 kindergarten allocation as researcher interpretation; literacy block durations and precise measured minutes are not provided. The Ochoa 2024–25 CIP (https://resources.finalsite.net/images/v1744128464/donnaisdnet/bty1ussb0zefocrfajhm/AMOchoaElementaryCampusImprovementPlan2024-2025-Updated4-8-25.pdf#page=35) later describes the district-wide biliteracy model scheduling both languages on alternating days for all subjects; current district description https://www.donnaisd.net/page/elementary-school corroborates Spanish/English. No 2026–27 allocation or current campus operation claimed. ",
+      "reference_year": "2023-24",
+      "review_id": "48340603-47db-4c38-970f-9f1f630edc60",
+      "reviewer": "ChatGPT (AI-assisted research)",
+      "school_id": "TX-S108902118",
+      "school_name": "JULIAN S ADAME",
+      "selected_site_id": "site_candidate-942fe899bf505e2886f5eb39100826ff",
+      "source_locator": "KRGV district launch report, October 11, 2022",
+      "source_quote": "Math, science and social studies will be taught in Spanish two days in a row",
+      "source_school_year": "2022-23",
+      "supersedes_review_id": null
+    },
+    {
+      "changes": {
+        "delivery_structure": {
+          "site_ids": [
+            "site_candidate-942fe899bf505e2886f5eb39100826ff"
+          ],
+          "value": "strand"
+        }
+      },
+      "coded_at": "2026-12-19T16:47:10.529Z",
+      "coding_method": "researcher_interpretation",
+      "disposition": "coded",
+      "evidence_url": "https://resources.finalsite.net/images/v1746047018/donnaisdnet/tgvdjcjh7fazsggr7ddd/JSAdameElementaryCampusImprovementPlan2024-2025-Updated4-30-25.pdf#page=23",
+      "grade_scope": "K-3",
+      "notes": "The plan describes 2023–24 and K–3 dual language in 2024–25. Concurrent DLI and early-exit programs support strand at the historical campus. Grade expansion or campus redesign may change the structure later. District early exit and parent-permission policy: https://resources.finalsite.net/images/v1713165128/donnaisdnet/j0wyix4ornqgvtbrqucj/early_exit_model_2022-2023.pdf#page=2",
+      "reference_year": "2024-25",
+      "review_id": "9162bbea-3e16-4ee4-a8cd-2c17ad03bc87",
+      "reviewer": "ChatGPT (AI-assisted research)",
+      "school_id": "TX-S108902118",
+      "school_name": "JULIAN S ADAME",
+      "selected_site_id": "site_candidate-942fe899bf505e2886f5eb39100826ff",
+      "source_locator": "2024–25 CIP, p. 23, question 18",
+      "source_quote": "This past year K-2nd implemented the Dual Language Program while 3rd-5th continued with Early Exit.",
+      "source_school_year": "2024-25",
+      "supersedes_review_id": null
+    },
+    {
+      "changes": {
+        "elementary_allocation_model": {
+          "kindergarten_partner_language_pct": 50,
+          "site_ids": [
+            "site_candidate-a43338efbc885acdb952f72adb69c45f"
+          ],
+          "value": "50/50"
+        },
+        "instruction_languages": {
+          "site_ids": [
+            "site_candidate-a43338efbc885acdb952f72adb69c45f"
+          ],
+          "value": [
+            "Spanish",
+            "English"
+          ]
+        }
+      },
+      "coded_at": "2026-12-19T16:47:10.529Z",
+      "coding_method": "researcher_interpretation",
+      "disposition": "coded",
+      "evidence_url": "https://www.krgv.com/news/donna-isd-launches-new-dual-language-program/",
+      "grade_scope": "K",
+      "notes": "Existing 2023–24 campus-specific TAPR two-way candidate. District launch in 2022–23 covered PK–2, including kindergarten. English and Spanish language arts were provided daily; mathematics, science and social studies used consecutive two-day blocks in each language, with Fridays alternating. This supports a nominal balanced 50/50 kindergarten allocation as researcher interpretation; literacy block durations and precise measured minutes are not provided. The Ochoa 2024–25 CIP (https://resources.finalsite.net/images/v1744128464/donnaisdnet/bty1ussb0zefocrfajhm/AMOchoaElementaryCampusImprovementPlan2024-2025-Updated4-8-25.pdf#page=35) later describes the district-wide biliteracy model scheduling both languages on alternating days for all subjects; current district description https://www.donnaisd.net/page/elementary-school corroborates Spanish/English. No 2026–27 allocation or current campus operation claimed. ",
+      "reference_year": "2023-24",
+      "review_id": "3a89f688-6be7-4ec2-a264-b8cda62acad2",
+      "reviewer": "ChatGPT (AI-assisted research)",
+      "school_id": "TX-S108902115",
+      "school_name": "LE NOIR EL",
+      "selected_site_id": "site_candidate-a43338efbc885acdb952f72adb69c45f",
+      "source_locator": "KRGV district launch report, October 11, 2022",
+      "source_quote": "Math, science and social studies will be taught in Spanish two days in a row",
+      "source_school_year": "2022-23",
+      "supersedes_review_id": null
+    },
+    {
+      "changes": {
+        "elementary_allocation_model": {
+          "kindergarten_partner_language_pct": 50,
+          "site_ids": [
+            "site_candidate-a7caa6d36cdd524f86df5f3bf81b7872"
+          ],
+          "value": "50/50"
+        },
+        "instruction_languages": {
+          "site_ids": [
+            "site_candidate-a7caa6d36cdd524f86df5f3bf81b7872"
+          ],
+          "value": [
+            "Spanish",
+            "English"
+          ]
+        }
+      },
+      "coded_at": "2026-12-19T16:47:10.529Z",
+      "coding_method": "researcher_interpretation",
+      "disposition": "coded",
+      "evidence_url": "https://www.krgv.com/news/donna-isd-launches-new-dual-language-program/",
+      "grade_scope": "K",
+      "notes": "Existing 2023–24 campus-specific TAPR two-way candidate. District launch in 2022–23 covered PK–2, including kindergarten. English and Spanish language arts were provided daily; mathematics, science and social studies used consecutive two-day blocks in each language, with Fridays alternating. This supports a nominal balanced 50/50 kindergarten allocation as researcher interpretation; literacy block durations and precise measured minutes are not provided. The Ochoa 2024–25 CIP (https://resources.finalsite.net/images/v1744128464/donnaisdnet/bty1ussb0zefocrfajhm/AMOchoaElementaryCampusImprovementPlan2024-2025-Updated4-8-25.pdf#page=35) later describes the district-wide biliteracy model scheduling both languages on alternating days for all subjects; current district description https://www.donnaisd.net/page/elementary-school corroborates Spanish/English. No 2026–27 allocation or current campus operation claimed. ",
+      "reference_year": "2023-24",
+      "review_id": "a43e8cb2-0b2c-45cb-9ddc-e7d3a0423d76",
+      "reviewer": "ChatGPT (AI-assisted research)",
+      "school_id": "TX-S108902114",
+      "school_name": "MARIA ALICIA P MUNOZ EL",
+      "selected_site_id": "site_candidate-a7caa6d36cdd524f86df5f3bf81b7872",
+      "source_locator": "KRGV district launch report, October 11, 2022",
+      "source_quote": "Math, science and social studies will be taught in Spanish two days in a row",
+      "source_school_year": "2022-23",
+      "supersedes_review_id": null
+    },
+    {
+      "changes": {
+        "elementary_allocation_model": {
+          "kindergarten_partner_language_pct": 50,
+          "site_ids": [
+            "site_candidate-fcbbb16805b451f9b85813900fcc1c8b"
+          ],
+          "value": "50/50"
+        },
+        "instruction_languages": {
+          "site_ids": [
+            "site_candidate-fcbbb16805b451f9b85813900fcc1c8b"
+          ],
+          "value": [
+            "Spanish",
+            "English"
+          ]
+        }
+      },
+      "coded_at": "2026-12-19T16:47:10.529Z",
+      "coding_method": "researcher_interpretation",
+      "disposition": "coded",
+      "evidence_url": "https://www.krgv.com/news/donna-isd-launches-new-dual-language-program/",
+      "grade_scope": "K",
+      "notes": "Existing 2023–24 campus-specific TAPR two-way candidate. District launch in 2022–23 covered PK–2, including kindergarten. English and Spanish language arts were provided daily; mathematics, science and social studies used consecutive two-day blocks in each language, with Fridays alternating. This supports a nominal balanced 50/50 kindergarten allocation as researcher interpretation; literacy block durations and precise measured minutes are not provided. The Ochoa 2024–25 CIP (https://resources.finalsite.net/images/v1744128464/donnaisdnet/bty1ussb0zefocrfajhm/AMOchoaElementaryCampusImprovementPlan2024-2025-Updated4-8-25.pdf#page=35) later describes the district-wide biliteracy model scheduling both languages on alternating days for all subjects; current district description https://www.donnaisd.net/page/elementary-school corroborates Spanish/English. No 2026–27 allocation or current campus operation claimed. ",
+      "reference_year": "2023-24",
+      "review_id": "6d6678a3-0076-432a-bb85-5860e30992e2",
+      "reviewer": "ChatGPT (AI-assisted research)",
+      "school_id": "TX-S108902113",
+      "school_name": "PATRICIA S GARZA EL",
+      "selected_site_id": "site_candidate-fcbbb16805b451f9b85813900fcc1c8b",
+      "source_locator": "KRGV district launch report, October 11, 2022",
+      "source_quote": "Math, science and social studies will be taught in Spanish two days in a row",
+      "source_school_year": "2022-23",
+      "supersedes_review_id": null
+    },
+    {
+      "changes": {
+        "elementary_allocation_model": {
+          "kindergarten_partner_language_pct": 50,
+          "site_ids": [
+            "site_candidate-c8e9aec2c7eb554f9511f8006cbc81ce"
+          ],
+          "value": "50/50"
+        },
+        "instruction_languages": {
+          "site_ids": [
+            "site_candidate-c8e9aec2c7eb554f9511f8006cbc81ce"
+          ],
+          "value": [
+            "Spanish",
+            "English"
+          ]
+        }
+      },
+      "coded_at": "2026-12-19T16:47:10.529Z",
+      "coding_method": "researcher_interpretation",
+      "disposition": "coded",
+      "evidence_url": "https://www.krgv.com/news/donna-isd-launches-new-dual-language-program/",
+      "grade_scope": "K",
+      "notes": "Existing 2023–24 campus-specific TAPR two-way candidate. District launch in 2022–23 covered PK–2, including kindergarten. English and Spanish language arts were provided daily; mathematics, science and social studies used consecutive two-day blocks in each language, with Fridays alternating. This supports a nominal balanced 50/50 kindergarten allocation as researcher interpretation; literacy block durations and precise measured minutes are not provided. The Ochoa 2024–25 CIP (https://resources.finalsite.net/images/v1744128464/donnaisdnet/bty1ussb0zefocrfajhm/AMOchoaElementaryCampusImprovementPlan2024-2025-Updated4-8-25.pdf#page=35) later describes the district-wide biliteracy model scheduling both languages on alternating days for all subjects; current district description https://www.donnaisd.net/page/elementary-school corroborates Spanish/English. No 2026–27 allocation or current campus operation claimed. Campus closed after 2024–25; separate ended event.",
+      "reference_year": "2023-24",
+      "review_id": "f1799cd8-db71-4110-b037-9b29cb9b6b87",
+      "reviewer": "ChatGPT (AI-assisted research)",
+      "school_id": "TX-S108902103",
+      "school_name": "T PRICE EL",
+      "selected_site_id": "site_candidate-c8e9aec2c7eb554f9511f8006cbc81ce",
+      "source_locator": "KRGV district launch report, October 11, 2022",
+      "source_quote": "Math, science and social studies will be taught in Spanish two days in a row",
+      "source_school_year": "2022-23",
+      "supersedes_review_id": null
+    },
+    {
+      "changes": {
+        "delivery_structure": {
+          "site_ids": [
+            "site_candidate-c8e9aec2c7eb554f9511f8006cbc81ce"
+          ],
+          "value": "strand"
+        }
+      },
+      "coded_at": "2026-12-19T16:47:10.529Z",
+      "coding_method": "researcher_interpretation",
+      "disposition": "coded",
+      "evidence_url": "https://resources.finalsite.net/images/v1740671829/donnaisdnet/twjuhbprkjupov0ldnky/TrumanPriceElementaryCampusImprovementPlan2024-2025-Updated2-27-25.pdf#page=7",
+      "grade_scope": "PK-5",
+      "notes": "Separate dual language classrooms are identified and the staffing count distinguishes 19 bilingual-certified and seven other teachers; district early-exit and opt-in rules corroborate historical strand. Closure from 2025–26 is separately recorded. District early exit and parent-permission policy: https://resources.finalsite.net/images/v1713165128/donnaisdnet/j0wyix4ornqgvtbrqucj/early_exit_model_2022-2023.pdf#page=2",
+      "reference_year": "2024-25",
+      "review_id": "bb0d4931-5f9e-4533-a012-52c1fb1e6ef0",
+      "reviewer": "ChatGPT (AI-assisted research)",
+      "school_id": "TX-S108902103",
+      "school_name": "T PRICE EL",
+      "selected_site_id": "site_candidate-c8e9aec2c7eb554f9511f8006cbc81ce",
+      "source_locator": "2024–25 CIP pp. 7, student learning & staffing",
+      "source_quote": "The dual language classes were over populated and students performed below grade levels.",
+      "source_school_year": "2024-25",
+      "supersedes_review_id": null
+    },
+    {
+      "changes": {},
+      "coded_at": "2026-12-19T16:47:10.529Z",
+      "coding_method": "researcher_interpretation",
+      "disposition": "coded",
+      "evidence_url": "https://www.k12dive.com/news/a-texas-district-closed-2-schools-how-innovation-made-it-a-smoother-proces/817562/",
+      "grade_scope": "PK-5",
+      "notes": "School closure following 2024–25 confirmed by superintendent in retrospective report. January 28, 2025 KRGV report (https://www.krgv.com/news/donna-isd-closing-two-elementary-schools-as-part-of-consolidation-plan) identifies both Guzman and Truman Price as the campuses approved for closure at year end. District's consolidation page https://www.donnaisd.net/o/disd/page/overview identifies three receiving academies, but no unique transfer destination for this program, so record ended at this site from 2025–26 rather than a claimed program move. Preserve historical program evidence.",
+      "program_event": {
+        "first_school_year": "2025-26",
+        "kind": "ended",
+        "site_ids": [
+          "site_candidate-c8e9aec2c7eb554f9511f8006cbc81ce"
+        ]
+      },
+      "reference_year": "2025-26",
+      "review_id": "d4160013-71f9-4390-ad7a-1b473cdd4ef7",
+      "reviewer": "ChatGPT (AI-assisted research)",
+      "school_id": "TX-S108902103",
+      "school_name": "T PRICE EL",
+      "selected_site_id": "site_candidate-c8e9aec2c7eb554f9511f8006cbc81ce",
+      "source_locator": "April 2026 reporting, interview with superintendent",
+      "source_quote": "Closing the two elementary schools gave Donna ISD more resources to help launch the academies",
+      "source_school_year": "2025-26",
+      "supersedes_review_id": null
+    }
+  ],
+  "submission": {
+    "github_actor": "bklawrence",
+    "hand_coded": true,
+    "issue_number": 229,
+    "issue_url": "https://github.com/bklawrence/dual-language-outcomes/issues/229",
+    "received_at": "2026-12-19T16:48:51.317691+00:00",
+    "submitted_at": "2026-12-19T16:48:00Z"
+  },
+  "version": 1
+}

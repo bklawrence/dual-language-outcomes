@@ -1,0 +1,49 @@
+{
+  "batch_id": "948325a5-5c23-45a2-8e24-70181b694450",
+  "records": [
+    {
+      "changes": {
+        "delivery_structure": {
+          "site_ids": [
+            "site_candidate-4b9ebf5e70215c6a83a994803f8b50b1"
+          ],
+          "value": "strand"
+        },
+        "instruction_languages": {
+          "site_ids": [
+            "site_candidate-4b9ebf5e70215c6a83a994803f8b50b1"
+          ],
+          "value": [
+            "Spanish",
+            "English"
+          ]
+        }
+      },
+      "coded_at": "2026-12-19T16:47:10.529Z",
+      "coding_method": "researcher_interpretation",
+      "disposition": "coded",
+      "evidence_url": "https://resources.finalsite.net/images/v1766006419/donnaisdnet/dnjbmkwtyxgfrj0pxs78/VeteransMiddleSchoolCampusImprovementPlan2025-2026-Updated12-17-25.pdf#page=10",
+      "grade_scope": "6-8",
+      "notes": "A specific Spanish-DL class and dual-language teacher team are described, rather than a whole-school instructional model. The district middle-school page specifies an optional Dual-Language Academy providing Spanish/English core classes: https://www.donnaisd.net/o/disd/page/middle-school. Existing 2023–24 TAPR identifies two-way evidence; CIP confirms more recent structural evidence, but does not establish 2026–27 operation. District early exit and parent-permission policy: https://resources.finalsite.net/images/v1713165128/donnaisdnet/j0wyix4ornqgvtbrqucj/early_exit_model_2022-2023.pdf#page=2 The same CIP p. 16 identifies required curriculum resources and assignments in both English and Spanish.",
+      "reference_year": "2025-26",
+      "review_id": "2fdf6d44-5ce0-4104-840e-9c79c54e68df",
+      "reviewer": "ChatGPT (AI-assisted research)",
+      "school_id": "TX-S108902046",
+      "school_name": "VETERANS MIDDLE",
+      "selected_site_id": "site_candidate-4b9ebf5e70215c6a83a994803f8b50b1",
+      "source_locator": "2025–26 CIP p. 10, Student Learning Strengths, and p. 16",
+      "source_quote": "Spanish-DL class offered for EB students.",
+      "source_school_year": "2025-26",
+      "supersedes_review_id": null
+    }
+  ],
+  "submission": {
+    "github_actor": "bklawrence",
+    "hand_coded": true,
+    "issue_number": 230,
+    "issue_url": "https://github.com/bklawrence/dual-language-outcomes/issues/230",
+    "received_at": "2026-12-19T16:48:50.226220+00:00",
+    "submitted_at": "2026-12-19T16:48:04Z"
+  },
+  "version": 1
+}
