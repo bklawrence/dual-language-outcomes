@@ -1,0 +1,106 @@
+{
+  "batch_id": "99b88e65-db6a-40d3-893c-a367b2fdbecb",
+  "records": [
+    {
+      "changes": {
+        "delivery_structure": {
+          "site_ids": [
+            "site_candidate-dd3d9ac7516b548d8be97bba49b359f2"
+          ],
+          "value": "strand"
+        }
+      },
+      "coded_at": "2026-12-19T16:57:44.776Z",
+      "coding_method": "researcher_interpretation",
+      "disposition": "coded",
+      "evidence_url": "https://web.risd.org/multilingual/one-way-spanish/",
+      "grade_scope": "PK-5",
+      "notes": "SKYVIEW EL is named in the district's current one-way program roster. Eligibility requires Spanish as a first language on the initial home-language survey and emergent bilingual identification; the program serves a restricted subset of the elementary campus, supporting strand rather than whole school. Current district overview references 2026–27: https://web.risd.org/multilingual/dual-language-overview/. No numeric allocation is established for this one-way record.",
+      "program_event": {
+        "first_school_year": "2026-27",
+        "kind": "operating",
+        "site_ids": [
+          "site_candidate-dd3d9ac7516b548d8be97bba49b359f2"
+        ]
+      },
+      "reference_year": "2026-27",
+      "review_id": "30f2714b-c67d-4881-a448-5c63f3927ad4",
+      "reviewer": "ChatGPT (AI-assisted research)",
+      "school_id": "TX-S057916126",
+      "school_name": "SKYVIEW EL",
+      "selected_site_id": "site_candidate-dd3d9ac7516b548d8be97bba49b359f2",
+      "source_locator": "Dual Language Immersion/One-Way Program: eligibility and named campus roster",
+      "source_quote": "Students identified as emergent bilingual students based on results from a language proficiency assessment administered upon initial enrollment.",
+      "source_school_year": "2026-27",
+      "supersedes_review_id": null
+    },
+    {
+      "changes": {},
+      "coded_at": "2026-12-19T16:57:44.776Z",
+      "coding_method": "explicit_source_statement",
+      "disposition": "coded",
+      "evidence_url": "https://web.risd.org/home/risd-board-approves-elementary-school-consolidation-plan/",
+      "grade_scope": "",
+      "notes": "District trustees approved school consolidation and building repurposing in March 2024. The elementary campus ceased operating at this location in 2024–25; no single receiving program/site is established by this source. October 2024 board agenda confirms repurposing into learning centers: https://meetings.boardbook.org/Public/DownloadAgenda/705?meeting=657136#page=86. Retain historical program identity without asserting a specific destination.",
+      "program_event": {
+        "first_school_year": "2024-25",
+        "kind": "ended",
+        "site_ids": [
+          "site_candidate-d194abda3a265d9a94239819c6808ce4"
+        ]
+      },
+      "reference_year": "2024-25",
+      "review_id": "fa39d93e-0793-40c8-ac12-1628695543ee",
+      "reviewer": "ChatGPT (AI-assisted research)",
+      "school_id": "TX-S057916113",
+      "school_name": "SPRING VALLEY EL",
+      "selected_site_id": "site_candidate-d194abda3a265d9a94239819c6808ce4",
+      "source_locator": "April 17, 2024 district announcement, paragraph 2",
+      "source_quote": "will be consolidated with neighboring elementary schools starting with the upcoming 2024-25 school year.",
+      "source_school_year": "2023-24",
+      "supersedes_review_id": null
+    },
+    {
+      "changes": {
+        "delivery_structure": {
+          "site_ids": [
+            "site_candidate-c79328282ffe5a0a995aa27ddae45c8a"
+          ],
+          "value": "strand"
+        }
+      },
+      "coded_at": "2026-12-19T16:57:44.776Z",
+      "coding_method": "researcher_interpretation",
+      "disposition": "coded",
+      "evidence_url": "https://web.risd.org/multilingual/one-way-spanish/",
+      "grade_scope": "PK-5",
+      "notes": "STULTS ROAD EL is named in the district's current one-way program roster. Eligibility requires Spanish as a first language on the initial home-language survey and emergent bilingual identification; the program serves a restricted subset of the elementary campus, supporting strand rather than whole school. Current district overview references 2026–27: https://web.risd.org/multilingual/dual-language-overview/. No numeric allocation is established for this one-way record. The distinct lottery-entry two-way program at this campus must have a separate identity; do not transfer its 80/20 allocation to one-way.",
+      "program_event": {
+        "first_school_year": "2026-27",
+        "kind": "operating",
+        "site_ids": [
+          "site_candidate-c79328282ffe5a0a995aa27ddae45c8a"
+        ]
+      },
+      "reference_year": "2026-27",
+      "review_id": "bde3c434-aaa2-4ccd-b136-595c8edb58a7",
+      "reviewer": "ChatGPT (AI-assisted research)",
+      "school_id": "TX-S057916114",
+      "school_name": "STULTS ROAD EL",
+      "selected_site_id": "site_candidate-c79328282ffe5a0a995aa27ddae45c8a",
+      "source_locator": "Dual Language Immersion/One-Way Program: eligibility and named campus roster",
+      "source_quote": "Students identified as emergent bilingual students based on results from a language proficiency assessment administered upon initial enrollment.",
+      "source_school_year": "2026-27",
+      "supersedes_review_id": null
+    }
+  ],
+  "submission": {
+    "github_actor": "bklawrence",
+    "hand_coded": true,
+    "issue_number": 232,
+    "issue_url": "https://github.com/bklawrence/dual-language-outcomes/issues/232",
+    "received_at": "2026-12-19T16:58:46.871237+00:00",
+    "submitted_at": "2026-12-19T16:57:57Z"
+  },
+  "version": 1
+}
