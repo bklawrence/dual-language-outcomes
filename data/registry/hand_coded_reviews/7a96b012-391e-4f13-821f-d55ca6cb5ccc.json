@@ -1,0 +1,136 @@
+{
+  "batch_id": "7a96b012-391e-4f13-821f-d55ca6cb5ccc",
+  "records": [
+    {
+      "changes": {
+        "delivery_structure": {
+          "site_ids": [
+            "site_candidate-217e9e9804095894b2c368e1ffe95781"
+          ],
+          "value": "strand"
+        },
+        "instruction_languages": {
+          "site_ids": [
+            "site_candidate-217e9e9804095894b2c368e1ffe95781"
+          ],
+          "value": [
+            "Spanish",
+            "English"
+          ]
+        }
+      },
+      "coded_at": "2026-12-19T17:30:32.503Z",
+      "coding_method": "researcher_interpretation",
+      "disposition": "coded",
+      "evidence_url": "https://www.cfbisd.edu/students/programs-of-choice/multilingual-programs",
+      "grade_scope": "K-4",
+      "notes": "District one-way roster explicitly names SHEFFIELD EL; 2026–27 feeder table lists the campus as a K–5 bilingual placement site: https://www.cfbisd.edu/students/prek-enrollment-page/pre-k-campuses. The restricted native-Spanish population and separate general education enrollment support strand. The program is currently advertised as one-way in early grades; district states late-exit transition in fourth/fifth grades, so operating designation does not certify that it meets a sustained K–5 dual language definition. Numeric K allocation is retained separately as dated 2024–25 schedule; no independently verified later minutes.",
+      "program_event": {
+        "first_school_year": "2026-27",
+        "kind": "operating",
+        "site_ids": [
+          "site_candidate-217e9e9804095894b2c368e1ffe95781"
+        ]
+      },
+      "reference_year": "2026-27",
+      "review_id": "96e21b67-0528-4c9d-acb3-27361eff4cd3",
+      "reviewer": "ChatGPT (AI-assisted research)",
+      "school_id": "TX-S057903125",
+      "school_name": "SHEFFIELD EL",
+      "selected_site_id": "site_candidate-217e9e9804095894b2c368e1ffe95781",
+      "source_locator": "One-Way Dual Language K–4: named campus and target population",
+      "source_quote": "A one-way dual language program for native Spanish-speaking students that provides instruction in both Spanish and English",
+      "source_school_year": "2026-27",
+      "supersedes_review_id": null
+    },
+    {
+      "changes": {
+        "elementary_allocation_model": {
+          "kindergarten_partner_language_pct": 50,
+          "site_ids": [
+            "site_candidate-7cd906f9d5995e20a68d410734a55d2d"
+          ],
+          "value": "50/50"
+        }
+      },
+      "coded_at": "2026-12-19T17:30:32.503Z",
+      "coding_method": "researcher_interpretation",
+      "disposition": "coded",
+      "evidence_url": "https://docs.google.com/presentation/d/1yKl4axixIcyP-MjGHUQJWZj0_gIHYaiW/htmlpresent",
+      "grade_scope": "K",
+      "notes": "The district schedule specifies 165 daily instructional minutes Spanish and 165 English in K–2 for both population models. 50/50 is computed from the designated instructional minutes; this is published policy, not measured exposure. District schedule is linked by a campus staff resource: https://sites.google.com/view/good-central/staff-links/instruction/instructional-minutes-and-rti. Slide 4 and 5 explicitly describe one-way reclassification to transitional late exit in upper grades; allocation coding does not establish program eligibility under a sustained-elementary DL definition. Earlier two-way identity is preserved; the current roster now advertises Stark alone as a two-way option. Do not infer current K entry for this historical program from the schedule. Do not claim this schedule has been independently verified for 2026–27.",
+      "reference_year": "2024-25",
+      "review_id": "a1b02258-7914-4ea6-be24-7991c4bf67d4",
+      "reviewer": "ChatGPT (AI-assisted research)",
+      "school_id": "TX-S057903106",
+      "school_name": "STARK EL",
+      "selected_site_id": "site_candidate-7cd906f9d5995e20a68d410734a55d2d",
+      "source_locator": "2024-25 CFB Elementary Instructional Minutes, slide 2 (K–2, both one-way and two-way)",
+      "source_quote": "Total 165; Total 165",
+      "source_school_year": "2024-25",
+      "supersedes_review_id": null
+    },
+    {
+      "changes": {},
+      "coded_at": "2026-12-19T17:30:32.503Z",
+      "coding_method": "researcher_interpretation",
+      "disposition": "coded",
+      "evidence_url": "https://www.cfbisd.edu/students/programs-of-choice",
+      "grade_scope": "K",
+      "notes": "Current 2026–27 kindergarten intake at Stark is confirmed by the district choice directory. District multilingual roster separately lists only Stark as the current two-way program: https://www.cfbisd.edu/students/programs-of-choice/multilingual-programs. The named 2024–25 50/50 schedule is retained as dated policy; no new 2026–27 minutes independently verified.",
+      "program_event": {
+        "first_school_year": "2026-27",
+        "kind": "operating",
+        "site_ids": [
+          "site_candidate-7cd906f9d5995e20a68d410734a55d2d"
+        ]
+      },
+      "reference_year": "2026-27",
+      "review_id": "f78f908c-597e-423b-a79b-4ba780e2e700",
+      "reviewer": "ChatGPT (AI-assisted research)",
+      "school_id": "TX-S057903106",
+      "school_name": "STARK EL",
+      "selected_site_id": "site_candidate-7cd906f9d5995e20a68d410734a55d2d",
+      "source_locator": "2026-2027 Important Dates; dual-language kindergarten application at Stark",
+      "source_quote": "Dual Language Kinder available at Stark Elementary",
+      "source_school_year": "2026-27",
+      "supersedes_review_id": null
+    },
+    {
+      "changes": {
+        "elementary_allocation_model": {
+          "kindergarten_partner_language_pct": 50,
+          "site_ids": [
+            "site_candidate-bb3a00de9e55523ea9fd5d9dcb08496f"
+          ],
+          "value": "50/50"
+        }
+      },
+      "coded_at": "2026-12-19T17:30:32.503Z",
+      "coding_method": "researcher_interpretation",
+      "disposition": "coded",
+      "evidence_url": "https://docs.google.com/presentation/d/1yKl4axixIcyP-MjGHUQJWZj0_gIHYaiW/htmlpresent",
+      "grade_scope": "K",
+      "notes": "The district schedule specifies 165 daily instructional minutes Spanish and 165 English in K–2 for both population models. 50/50 is computed from the designated instructional minutes; this is published policy, not measured exposure. District schedule is linked by a campus staff resource: https://sites.google.com/view/good-central/staff-links/instruction/instructional-minutes-and-rti. Slide 4 and 5 explicitly describe one-way reclassification to transitional late exit in upper grades; allocation coding does not establish program eligibility under a sustained-elementary DL definition. Earlier two-way identity is preserved; the current roster now advertises Stark alone as a two-way option. Do not infer current K entry for this historical program from the schedule. Do not claim this schedule has been independently verified for 2026–27.",
+      "reference_year": "2024-25",
+      "review_id": "87571e83-d31c-47c2-84ed-b2ed7b47545b",
+      "reviewer": "ChatGPT (AI-assisted research)",
+      "school_id": "TX-S057903111",
+      "school_name": "THOMPSON EL",
+      "selected_site_id": "site_candidate-bb3a00de9e55523ea9fd5d9dcb08496f",
+      "source_locator": "2024-25 CFB Elementary Instructional Minutes, slide 2 (K–2, both one-way and two-way)",
+      "source_quote": "Total 165; Total 165",
+      "source_school_year": "2024-25",
+      "supersedes_review_id": null
+    }
+  ],
+  "submission": {
+    "github_actor": "bklawrence",
+    "hand_coded": true,
+    "issue_number": 239,
+    "issue_url": "https://github.com/bklawrence/dual-language-outcomes/issues/239",
+    "received_at": "2026-12-19T17:31:19.174655+00:00",
+    "submitted_at": "2026-12-19T17:30:54Z"
+  },
+  "version": 1
+}
