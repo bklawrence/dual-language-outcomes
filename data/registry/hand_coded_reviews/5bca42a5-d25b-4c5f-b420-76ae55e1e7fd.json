@@ -1,0 +1,68 @@
+{
+  "batch_id": "5bca42a5-d25b-4c5f-b420-76ae55e1e7fd",
+  "records": [
+    {
+      "changes": {
+        "elementary_allocation_model": {
+          "kindergarten_partner_language_pct": 70,
+          "site_ids": [
+            "site_candidate-84825916e2d6596ab48e87b81396dde0"
+          ],
+          "value": "70/30"
+        }
+      },
+      "coded_at": "2026-12-19T14:24:26.337Z",
+      "coding_method": "researcher_interpretation",
+      "disposition": "coded",
+      "evidence_url": "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/4599/Episd/e3b389b7-ada8-49e7-9640-85fad7808da1/CNA-25-2026-El-Paso-Independent-School-District.pdf?disposition=inline#page=9",
+      "grade_scope": "K",
+      "notes": "2025-26 K policy, not observed classroom minutes. Board rollout p.10 specifies 70/30 K, 50/50 grades 1–5 in 2025-26: https://episd.novusagenda.com/agendapublic/AttachmentViewer.ashx?AttachmentID=16399&ItemID=7163#page=10. January district CNA confirms implementation district-wide but notes uneven fidelity. Campus listed in district DL directory: https://www.episd.org/page/dual-language/. Keep historical 50/50 cohorts and provisional candidate identities; campus-specific exceptions supersede district policy. Spanish is the partner language per March 2024 announcement: https://www.episd.org/article/1662924. Multiple candidate IDs do not establish independently operating strands.",
+      "reference_year": "2025-26",
+      "review_id": "cfee15b7-66a1-4154-a2b1-3217c005e8fa",
+      "reviewer": "ChatGPT (AI-assisted research)",
+      "school_id": "TX-S071902147",
+      "school_name": "ZACH WHITE EL",
+      "selected_site_id": "site_candidate-84825916e2d6596ab48e87b81396dde0",
+      "source_locator": "District CNA, January 14, 2026, p.9; May 2024 board rollout, p.10",
+      "source_quote": "90/10 Dual Language Framework has been implemented at all elementary campuses.",
+      "source_school_year": "2025-26",
+      "supersedes_review_id": null
+    },
+    {
+      "changes": {
+        "elementary_allocation_model": {
+          "kindergarten_partner_language_pct": 50,
+          "site_ids": [
+            "site_candidate-358aa15a19c055f3a854aa7f05816e80"
+          ],
+          "value": "50/50"
+        }
+      },
+      "coded_at": "2026-12-19T14:24:26.337Z",
+      "coding_method": "researcher_interpretation",
+      "disposition": "coded",
+      "evidence_url": "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/4599/Episd/8f7f0f4c-348c-48f0-a79e-bf56ca076ce3/Mesita-Elementary-School---Formative-Reviews.pdf?disposition=inline#page=36",
+      "grade_scope": "K",
+      "notes": "Campus-specific ECDC review confirms continued 50/50, including K; overrides district-wide K rollout. ECDC and Mesita main campus share TEA campus ID; no separate site identity asserted.",
+      "reference_year": "2025-26",
+      "review_id": "35b17ecf-8731-4c34-ae8d-123259002b7d",
+      "reviewer": "ChatGPT (AI-assisted research)",
+      "school_id": "TX-S071902130",
+      "school_name": "MESITA EL",
+      "selected_site_id": "site_candidate-358aa15a19c055f3a854aa7f05816e80",
+      "source_locator": "February 6, 2026 formative review, pp.35–36",
+      "source_quote": "fidelity to continue the two-way 50/50 instructional model, classroom environment, and language acquisition in all grade levels.",
+      "source_school_year": "2025-26",
+      "supersedes_review_id": null
+    }
+  ],
+  "submission": {
+    "github_actor": "bklawrence",
+    "hand_coded": true,
+    "issue_number": 206,
+    "issue_url": "https://github.com/bklawrence/dual-language-outcomes/issues/206",
+    "received_at": "2026-12-19T14:35:45.130044+00:00",
+    "submitted_at": "2026-12-19T14:34:46Z"
+  },
+  "version": 1
+}
