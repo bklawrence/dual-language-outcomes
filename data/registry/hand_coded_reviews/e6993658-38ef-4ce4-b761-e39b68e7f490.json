@@ -1,0 +1,402 @@
+{
+  "batch_id": "e6993658-38ef-4ce4-b761-e39b68e7f490",
+  "records": [
+    {
+      "changes": {
+        "elementary_allocation_model": {
+          "kindergarten_partner_language_pct": 60,
+          "site_ids": [
+            "site_candidate-3a3f3981efb4530c8d87b1de0d32b820"
+          ],
+          "value": "60/40"
+        },
+        "instruction_languages": {
+          "site_ids": [
+            "site_candidate-3a3f3981efb4530c8d87b1de0d32b820"
+          ],
+          "value": [
+            "Spanish",
+            "English"
+          ]
+        },
+        "population_model": {
+          "site_ids": [
+            "site_candidate-3a3f3981efb4530c8d87b1de0d32b820"
+          ],
+          "value": "two_way"
+        }
+      },
+      "coded_at": "2026-12-19T15:11:20.920Z",
+      "coding_method": "researcher_interpretation",
+      "disposition": "coded",
+      "evidence_url": "https://core-docs.s3.amazonaws.com/la_joya_isd_ar/live_feed_image/image/27336692/large_DUAL_LANGUAGE_PROGRAM_UPDATES.jpg",
+      "grade_scope": "K",
+      "notes": "District's current policy explicitly sets kindergarten and first-grade language allocation at 60/40 (Spanish/English), corroborating the two-way program presentation https://core-docs.s3.us-east-1.amazonaws.com/documents/asset/uploaded_file/3152/lajoyaisd/4740244/LJISD_Two-Way_Program.pdf#page=27. District board materials https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/3152/Lajoyaisd/6807ad7f-c9c6-4d51-907a-e53abbe83e2d/Board_Meeting_4_9_25.pptx.pdf?disposition=inline#page=24 state that the two-way kindergarten launch is in 2025-26. District course redesign and current school directory https://www.lajoyaisd.com/bilingual-and-migrant-education list this active elementary campus; earlier district-wide offering all elementary campuses documented https://core-docs.s3.amazonaws.com/documents/asset/uploaded_file/3152/lajoyaisd/2360786/Diamond_News_May_2022_Issue__8.pdf#page=8. Apply district-level instructional policy to existing program record; current kindergarten cohort two-way, older one-way cohorts may continue in upper grades. This is a dated policy observation, not independent classroom-level verification or an assertion that every grade uses the new population model. Preserve historical one-way and older 50/50 records. Monolingual placement varies by campus; no new delivery-structure inference here.",
+      "reference_year": "2026-27",
+      "review_id": "06784578-fd7a-404b-83b9-58586c8721e4",
+      "reviewer": "ChatGPT (AI-assisted research)",
+      "school_id": "TX-S108912110",
+      "school_name": "JOSE DE ESCANDON EL",
+      "selected_site_id": "site_candidate-3a3f3981efb4530c8d87b1de0d32b820",
+      "source_locator": "La Joya ISD Dual Language Program Updates 2026–2027, What's New; corroborated by district two-way presentation, slide 27",
+      "source_quote": "Kinder (60/40)",
+      "source_school_year": "2026-27",
+      "supersedes_review_id": null
+    },
+    {
+      "changes": {
+        "elementary_allocation_model": {
+          "kindergarten_partner_language_pct": 60,
+          "site_ids": [
+            "site_candidate-434d31dd994255a1b197a96c4dd97c33"
+          ],
+          "value": "60/40"
+        },
+        "instruction_languages": {
+          "site_ids": [
+            "site_candidate-434d31dd994255a1b197a96c4dd97c33"
+          ],
+          "value": [
+            "Spanish",
+            "English"
+          ]
+        },
+        "population_model": {
+          "site_ids": [
+            "site_candidate-434d31dd994255a1b197a96c4dd97c33"
+          ],
+          "value": "two_way"
+        }
+      },
+      "coded_at": "2026-12-19T15:11:20.920Z",
+      "coding_method": "researcher_interpretation",
+      "disposition": "coded",
+      "evidence_url": "https://core-docs.s3.amazonaws.com/la_joya_isd_ar/live_feed_image/image/27336692/large_DUAL_LANGUAGE_PROGRAM_UPDATES.jpg",
+      "grade_scope": "K",
+      "notes": "District's current policy explicitly sets kindergarten and first-grade language allocation at 60/40 (Spanish/English), corroborating the two-way program presentation https://core-docs.s3.us-east-1.amazonaws.com/documents/asset/uploaded_file/3152/lajoyaisd/4740244/LJISD_Two-Way_Program.pdf#page=27. District board materials https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/3152/Lajoyaisd/6807ad7f-c9c6-4d51-907a-e53abbe83e2d/Board_Meeting_4_9_25.pptx.pdf?disposition=inline#page=24 state that the two-way kindergarten launch is in 2025-26. District course redesign and current school directory https://www.lajoyaisd.com/bilingual-and-migrant-education list this active elementary campus; earlier district-wide offering all elementary campuses documented https://core-docs.s3.amazonaws.com/documents/asset/uploaded_file/3152/lajoyaisd/2360786/Diamond_News_May_2022_Issue__8.pdf#page=8. Apply district-level instructional policy to existing program record; current kindergarten cohort two-way, older one-way cohorts may continue in upper grades. This is a dated policy observation, not independent classroom-level verification or an assertion that every grade uses the new population model. Preserve historical one-way and older 50/50 records. Monolingual placement varies by campus; no new delivery-structure inference here.",
+      "reference_year": "2026-27",
+      "review_id": "d3d19d41-0b58-40fa-be6a-96e34f80225b",
+      "reviewer": "ChatGPT (AI-assisted research)",
+      "school_id": "TX-S108912120",
+      "school_name": "JUAN SEGUIN EL",
+      "selected_site_id": "site_candidate-434d31dd994255a1b197a96c4dd97c33",
+      "source_locator": "La Joya ISD Dual Language Program Updates 2026–2027, What's New; corroborated by district two-way presentation, slide 27",
+      "source_quote": "Kinder (60/40)",
+      "source_school_year": "2026-27",
+      "supersedes_review_id": null
+    },
+    {
+      "changes": {
+        "elementary_allocation_model": {
+          "kindergarten_partner_language_pct": 60,
+          "site_ids": [
+            "site_candidate-fc39654141035b3ab9660eebcbc9866f"
+          ],
+          "value": "60/40"
+        },
+        "instruction_languages": {
+          "site_ids": [
+            "site_candidate-fc39654141035b3ab9660eebcbc9866f"
+          ],
+          "value": [
+            "Spanish",
+            "English"
+          ]
+        },
+        "population_model": {
+          "site_ids": [
+            "site_candidate-fc39654141035b3ab9660eebcbc9866f"
+          ],
+          "value": "two_way"
+        }
+      },
+      "coded_at": "2026-12-19T15:11:20.920Z",
+      "coding_method": "researcher_interpretation",
+      "disposition": "coded",
+      "evidence_url": "https://core-docs.s3.amazonaws.com/la_joya_isd_ar/live_feed_image/image/27336692/large_DUAL_LANGUAGE_PROGRAM_UPDATES.jpg",
+      "grade_scope": "K",
+      "notes": "District's current policy explicitly sets kindergarten and first-grade language allocation at 60/40 (Spanish/English), corroborating the two-way program presentation https://core-docs.s3.us-east-1.amazonaws.com/documents/asset/uploaded_file/3152/lajoyaisd/4740244/LJISD_Two-Way_Program.pdf#page=27. District board materials https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/3152/Lajoyaisd/6807ad7f-c9c6-4d51-907a-e53abbe83e2d/Board_Meeting_4_9_25.pptx.pdf?disposition=inline#page=24 state that the two-way kindergarten launch is in 2025-26. District course redesign and current school directory https://www.lajoyaisd.com/bilingual-and-migrant-education list this active elementary campus; earlier district-wide offering all elementary campuses documented https://core-docs.s3.amazonaws.com/documents/asset/uploaded_file/3152/lajoyaisd/2360786/Diamond_News_May_2022_Issue__8.pdf#page=8. Apply district-level instructional policy to existing program record; current kindergarten cohort two-way, older one-way cohorts may continue in upper grades. This is a dated policy observation, not independent classroom-level verification or an assertion that every grade uses the new population model. Preserve historical one-way and older 50/50 records. Monolingual placement varies by campus; no new delivery-structure inference here.",
+      "reference_year": "2026-27",
+      "review_id": "f884d905-77ab-4f0f-aeed-fa8f08ee5c0b",
+      "reviewer": "ChatGPT (AI-assisted research)",
+      "school_id": "TX-S108912116",
+      "school_name": "LLOYD M BENTSEN EL",
+      "selected_site_id": "site_candidate-fc39654141035b3ab9660eebcbc9866f",
+      "source_locator": "La Joya ISD Dual Language Program Updates 2026–2027, What's New; corroborated by district two-way presentation, slide 27",
+      "source_quote": "Kinder (60/40)",
+      "source_school_year": "2026-27",
+      "supersedes_review_id": null
+    },
+    {
+      "changes": {
+        "elementary_allocation_model": {
+          "kindergarten_partner_language_pct": 60,
+          "site_ids": [
+            "site_candidate-1152f6e081e85847b1d42fa2b3bbddb5"
+          ],
+          "value": "60/40"
+        },
+        "instruction_languages": {
+          "site_ids": [
+            "site_candidate-1152f6e081e85847b1d42fa2b3bbddb5"
+          ],
+          "value": [
+            "Spanish",
+            "English"
+          ]
+        },
+        "population_model": {
+          "site_ids": [
+            "site_candidate-1152f6e081e85847b1d42fa2b3bbddb5"
+          ],
+          "value": "two_way"
+        }
+      },
+      "coded_at": "2026-12-19T15:11:20.920Z",
+      "coding_method": "researcher_interpretation",
+      "disposition": "coded",
+      "evidence_url": "https://core-docs.s3.amazonaws.com/la_joya_isd_ar/live_feed_image/image/27336692/large_DUAL_LANGUAGE_PROGRAM_UPDATES.jpg",
+      "grade_scope": "K",
+      "notes": "District's current policy explicitly sets kindergarten and first-grade language allocation at 60/40 (Spanish/English), corroborating the two-way program presentation https://core-docs.s3.us-east-1.amazonaws.com/documents/asset/uploaded_file/3152/lajoyaisd/4740244/LJISD_Two-Way_Program.pdf#page=27. District board materials https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/3152/Lajoyaisd/6807ad7f-c9c6-4d51-907a-e53abbe83e2d/Board_Meeting_4_9_25.pptx.pdf?disposition=inline#page=24 state that the two-way kindergarten launch is in 2025-26. District course redesign and current school directory https://www.lajoyaisd.com/bilingual-and-migrant-education list this active elementary campus; earlier district-wide offering all elementary campuses documented https://core-docs.s3.amazonaws.com/documents/asset/uploaded_file/3152/lajoyaisd/2360786/Diamond_News_May_2022_Issue__8.pdf#page=8. Apply district-level instructional policy to existing program record; current kindergarten cohort two-way, older one-way cohorts may continue in upper grades. This is a dated policy observation, not independent classroom-level verification or an assertion that every grade uses the new population model. Preserve historical one-way and older 50/50 records. Monolingual placement varies by campus; no new delivery-structure inference here.",
+      "reference_year": "2026-27",
+      "review_id": "a3e9f27a-6948-4c44-b2bc-ac809c00b4e0",
+      "reviewer": "ChatGPT (AI-assisted research)",
+      "school_id": "TX-S108912112",
+      "school_name": "NARCISO CAVAZOS",
+      "selected_site_id": "site_candidate-1152f6e081e85847b1d42fa2b3bbddb5",
+      "source_locator": "La Joya ISD Dual Language Program Updates 2026–2027, What's New; corroborated by district two-way presentation, slide 27",
+      "source_quote": "Kinder (60/40)",
+      "source_school_year": "2026-27",
+      "supersedes_review_id": null
+    },
+    {
+      "changes": {
+        "elementary_allocation_model": {
+          "kindergarten_partner_language_pct": 60,
+          "site_ids": [
+            "site_candidate-be8d1676704a5a6f84398b82dbb45333"
+          ],
+          "value": "60/40"
+        },
+        "instruction_languages": {
+          "site_ids": [
+            "site_candidate-be8d1676704a5a6f84398b82dbb45333"
+          ],
+          "value": [
+            "Spanish",
+            "English"
+          ]
+        },
+        "population_model": {
+          "site_ids": [
+            "site_candidate-be8d1676704a5a6f84398b82dbb45333"
+          ],
+          "value": "two_way"
+        }
+      },
+      "coded_at": "2026-12-19T15:11:20.920Z",
+      "coding_method": "researcher_interpretation",
+      "disposition": "coded",
+      "evidence_url": "https://core-docs.s3.amazonaws.com/la_joya_isd_ar/live_feed_image/image/27336692/large_DUAL_LANGUAGE_PROGRAM_UPDATES.jpg",
+      "grade_scope": "K",
+      "notes": "District's current policy explicitly sets kindergarten and first-grade language allocation at 60/40 (Spanish/English), corroborating the two-way program presentation https://core-docs.s3.us-east-1.amazonaws.com/documents/asset/uploaded_file/3152/lajoyaisd/4740244/LJISD_Two-Way_Program.pdf#page=27. District board materials https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/3152/Lajoyaisd/6807ad7f-c9c6-4d51-907a-e53abbe83e2d/Board_Meeting_4_9_25.pptx.pdf?disposition=inline#page=24 state that the two-way kindergarten launch is in 2025-26. District course redesign and current school directory https://www.lajoyaisd.com/bilingual-and-migrant-education list this active elementary campus; earlier district-wide offering all elementary campuses documented https://core-docs.s3.amazonaws.com/documents/asset/uploaded_file/3152/lajoyaisd/2360786/Diamond_News_May_2022_Issue__8.pdf#page=8. Apply district-level instructional policy to existing program record; current kindergarten cohort two-way, older one-way cohorts may continue in upper grades. This is a dated policy observation, not independent classroom-level verification or an assertion that every grade uses the new population model. Preserve historical one-way and older 50/50 records. Monolingual placement varies by campus; no new delivery-structure inference here.",
+      "reference_year": "2026-27",
+      "review_id": "93830525-95a1-4f2b-9137-97ae9778d1d2",
+      "reviewer": "ChatGPT (AI-assisted research)",
+      "school_id": "TX-S108912114",
+      "school_name": "PATRICIO PEREZ EL",
+      "selected_site_id": "site_candidate-be8d1676704a5a6f84398b82dbb45333",
+      "source_locator": "La Joya ISD Dual Language Program Updates 2026–2027, What's New; corroborated by district two-way presentation, slide 27",
+      "source_quote": "Kinder (60/40)",
+      "source_school_year": "2026-27",
+      "supersedes_review_id": null
+    },
+    {
+      "changes": {
+        "elementary_allocation_model": {
+          "kindergarten_partner_language_pct": 60,
+          "site_ids": [
+            "site_candidate-222c6a0d859358b29da21526db81db59"
+          ],
+          "value": "60/40"
+        },
+        "instruction_languages": {
+          "site_ids": [
+            "site_candidate-222c6a0d859358b29da21526db81db59"
+          ],
+          "value": [
+            "Spanish",
+            "English"
+          ]
+        },
+        "population_model": {
+          "site_ids": [
+            "site_candidate-222c6a0d859358b29da21526db81db59"
+          ],
+          "value": "two_way"
+        }
+      },
+      "coded_at": "2026-12-19T15:11:20.920Z",
+      "coding_method": "researcher_interpretation",
+      "disposition": "coded",
+      "evidence_url": "https://core-docs.s3.amazonaws.com/la_joya_isd_ar/live_feed_image/image/27336692/large_DUAL_LANGUAGE_PROGRAM_UPDATES.jpg",
+      "grade_scope": "K",
+      "notes": "District's current policy explicitly sets kindergarten and first-grade language allocation at 60/40 (Spanish/English), corroborating the two-way program presentation https://core-docs.s3.us-east-1.amazonaws.com/documents/asset/uploaded_file/3152/lajoyaisd/4740244/LJISD_Two-Way_Program.pdf#page=27. District board materials https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/3152/Lajoyaisd/6807ad7f-c9c6-4d51-907a-e53abbe83e2d/Board_Meeting_4_9_25.pptx.pdf?disposition=inline#page=24 state that the two-way kindergarten launch is in 2025-26. District course redesign and current school directory https://www.lajoyaisd.com/bilingual-and-migrant-education list this active elementary campus; earlier district-wide offering all elementary campuses documented https://core-docs.s3.amazonaws.com/documents/asset/uploaded_file/3152/lajoyaisd/2360786/Diamond_News_May_2022_Issue__8.pdf#page=8. Apply district-level instructional policy to existing program record; current kindergarten cohort two-way, older one-way cohorts may continue in upper grades. This is a dated policy observation, not independent classroom-level verification or an assertion that every grade uses the new population model. Preserve historical one-way and older 50/50 records. Monolingual placement varies by campus; no new delivery-structure inference here.",
+      "reference_year": "2026-27",
+      "review_id": "6d53577e-18c4-4436-a4de-a1e04eaff53c",
+      "reviewer": "ChatGPT (AI-assisted research)",
+      "school_id": "TX-S108912117",
+      "school_name": "SAM FORDYCE EL",
+      "selected_site_id": "site_candidate-222c6a0d859358b29da21526db81db59",
+      "source_locator": "La Joya ISD Dual Language Program Updates 2026–2027, What's New; corroborated by district two-way presentation, slide 27",
+      "source_quote": "Kinder (60/40)",
+      "source_school_year": "2026-27",
+      "supersedes_review_id": null
+    },
+    {
+      "changes": {
+        "elementary_allocation_model": {
+          "kindergarten_partner_language_pct": 60,
+          "site_ids": [
+            "site_candidate-563f337f39b7519991df844a830e3be8"
+          ],
+          "value": "60/40"
+        },
+        "instruction_languages": {
+          "site_ids": [
+            "site_candidate-563f337f39b7519991df844a830e3be8"
+          ],
+          "value": [
+            "Spanish",
+            "English"
+          ]
+        },
+        "population_model": {
+          "site_ids": [
+            "site_candidate-563f337f39b7519991df844a830e3be8"
+          ],
+          "value": "two_way"
+        }
+      },
+      "coded_at": "2026-12-19T15:11:20.920Z",
+      "coding_method": "researcher_interpretation",
+      "disposition": "coded",
+      "evidence_url": "https://core-docs.s3.amazonaws.com/la_joya_isd_ar/live_feed_image/image/27336692/large_DUAL_LANGUAGE_PROGRAM_UPDATES.jpg",
+      "grade_scope": "K",
+      "notes": "District's current policy explicitly sets kindergarten and first-grade language allocation at 60/40 (Spanish/English), corroborating the two-way program presentation https://core-docs.s3.us-east-1.amazonaws.com/documents/asset/uploaded_file/3152/lajoyaisd/4740244/LJISD_Two-Way_Program.pdf#page=27. District board materials https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/3152/Lajoyaisd/6807ad7f-c9c6-4d51-907a-e53abbe83e2d/Board_Meeting_4_9_25.pptx.pdf?disposition=inline#page=24 state that the two-way kindergarten launch is in 2025-26. District course redesign and current school directory https://www.lajoyaisd.com/bilingual-and-migrant-education list this active elementary campus; earlier district-wide offering all elementary campuses documented https://core-docs.s3.amazonaws.com/documents/asset/uploaded_file/3152/lajoyaisd/2360786/Diamond_News_May_2022_Issue__8.pdf#page=8. Apply district-level instructional policy to existing program record; current kindergarten cohort two-way, older one-way cohorts may continue in upper grades. This is a dated policy observation, not independent classroom-level verification or an assertion that every grade uses the new population model. Preserve historical one-way and older 50/50 records. Monolingual placement varies by campus; no new delivery-structure inference here.",
+      "reference_year": "2026-27",
+      "review_id": "986e6029-6f39-4292-bd26-05239d51bc30",
+      "reviewer": "ChatGPT (AI-assisted research)",
+      "school_id": "TX-S108912113",
+      "school_name": "TABASCO EL",
+      "selected_site_id": "site_candidate-563f337f39b7519991df844a830e3be8",
+      "source_locator": "La Joya ISD Dual Language Program Updates 2026–2027, What's New; corroborated by district two-way presentation, slide 27",
+      "source_quote": "Kinder (60/40)",
+      "source_school_year": "2026-27",
+      "supersedes_review_id": null
+    },
+    {
+      "changes": {
+        "elementary_allocation_model": {
+          "kindergarten_partner_language_pct": 60,
+          "site_ids": [
+            "site_candidate-fc29f0900f3f5f13b5b4f107246f1b00"
+          ],
+          "value": "60/40"
+        },
+        "instruction_languages": {
+          "site_ids": [
+            "site_candidate-fc29f0900f3f5f13b5b4f107246f1b00"
+          ],
+          "value": [
+            "Spanish",
+            "English"
+          ]
+        },
+        "population_model": {
+          "site_ids": [
+            "site_candidate-fc29f0900f3f5f13b5b4f107246f1b00"
+          ],
+          "value": "two_way"
+        }
+      },
+      "coded_at": "2026-12-19T15:11:20.920Z",
+      "coding_method": "researcher_interpretation",
+      "disposition": "coded",
+      "evidence_url": "https://core-docs.s3.amazonaws.com/la_joya_isd_ar/live_feed_image/image/27336692/large_DUAL_LANGUAGE_PROGRAM_UPDATES.jpg",
+      "grade_scope": "K",
+      "notes": "District's current policy explicitly sets kindergarten and first-grade language allocation at 60/40 (Spanish/English), corroborating the two-way program presentation https://core-docs.s3.us-east-1.amazonaws.com/documents/asset/uploaded_file/3152/lajoyaisd/4740244/LJISD_Two-Way_Program.pdf#page=27. District board materials https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/3152/Lajoyaisd/6807ad7f-c9c6-4d51-907a-e53abbe83e2d/Board_Meeting_4_9_25.pptx.pdf?disposition=inline#page=24 state that the two-way kindergarten launch is in 2025-26. District course redesign and current school directory https://www.lajoyaisd.com/bilingual-and-migrant-education list this active elementary campus; earlier district-wide offering all elementary campuses documented https://core-docs.s3.amazonaws.com/documents/asset/uploaded_file/3152/lajoyaisd/2360786/Diamond_News_May_2022_Issue__8.pdf#page=8. Apply district-level instructional policy to existing program record; current kindergarten cohort two-way, older one-way cohorts may continue in upper grades. This is a dated policy observation, not independent classroom-level verification or an assertion that every grade uses the new population model. Preserve historical one-way and older 50/50 records. Monolingual placement varies by campus; no new delivery-structure inference here.",
+      "reference_year": "2026-27",
+      "review_id": "b15a8906-b5e6-451b-b65f-70c60c399f01",
+      "reviewer": "ChatGPT (AI-assisted research)",
+      "school_id": "TX-S108912123",
+      "school_name": "WILLIAM J CLINTON EL",
+      "selected_site_id": "site_candidate-fc29f0900f3f5f13b5b4f107246f1b00",
+      "source_locator": "La Joya ISD Dual Language Program Updates 2026–2027, What's New; corroborated by district two-way presentation, slide 27",
+      "source_quote": "Kinder (60/40)",
+      "source_school_year": "2026-27",
+      "supersedes_review_id": null
+    },
+    {
+      "changes": {},
+      "coded_at": "2026-12-19T15:11:20.920Z",
+      "coding_method": "researcher_interpretation",
+      "disposition": "coded",
+      "evidence_url": "https://core-docs.s3.us-east-1.amazonaws.com/documents/asset/uploaded_file/3152/lajoyaisd/5258184/Press_Release_ACE012925.docx-2.pdf#page=1",
+      "grade_scope": "K",
+      "notes": "Board approved January 29, 2025 closure effective after 2024-25. Students may attend Garza or Seguin; current official campus roster omits Zapata. No unique transfer destination for the program; retain historical site and code ended starting 2025-26.",
+      "program_event": {
+        "first_school_year": "2025-26",
+        "kind": "ended",
+        "site_ids": [
+          "site_candidate-94d82705df335dec86f4bd94aabc61b3"
+        ]
+      },
+      "reference_year": "2026-27",
+      "review_id": "0ebcd6dd-bb6a-4fe6-a28e-2beab1f88426",
+      "reviewer": "ChatGPT (AI-assisted research)",
+      "school_id": "TX-S108912118",
+      "school_name": "EMILIANO ZAPATA EL",
+      "selected_site_id": "site_candidate-94d82705df335dec86f4bd94aabc61b3",
+      "source_locator": "January 30, 2025 district press release; Closure of Emiliano Zapata Elementary School",
+      "source_quote": "will close at the end of the current school year due to enrollment and facility concerns",
+      "source_school_year": "2024-25",
+      "supersedes_review_id": null
+    },
+    {
+      "changes": {
+        "delivery_structure": {
+          "site_ids": [
+            "site_candidate-e0b17f5561d959b8bd8d89dba6af02b2"
+          ],
+          "value": "strand"
+        }
+      },
+      "coded_at": "2026-12-19T15:11:20.920Z",
+      "coding_method": "researcher_interpretation",
+      "disposition": "coded",
+      "evidence_url": "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/3152/Lajoyaisd/c69ac2ee-e6da-4b4d-99a6-38175ae49b18/Benavides_Elementary_-_Entire_Plan__w__Notes__.pdf?disposition=inline#page=6",
+      "grade_scope": "PK-5",
+      "notes": "Campus-specific direct statement establishes separate school programs, not whole-school delivery, during 2025-26. Existing closure event for 2026-27 unaffected; no current-year allocation or population claim for closed campus.",
+      "reference_year": "2025-26",
+      "review_id": "64ab5396-6414-410a-b2e5-ae0e568b94f8",
+      "reviewer": "ChatGPT (AI-assisted research)",
+      "school_id": "TX-S108912105",
+      "school_name": "ROSENDO BENAVIDES EL",
+      "selected_site_id": "site_candidate-e0b17f5561d959b8bd8d89dba6af02b2",
+      "source_locator": "Benavides Elementary CIP, p. 6, November 17 2025; Description of School",
+      "source_quote": "We provide both monolingual and dual language programs.",
+      "source_school_year": "2025-26",
+      "supersedes_review_id": null
+    }
+  ],
+  "submission": {
+    "github_actor": "bklawrence",
+    "hand_coded": true,
+    "issue_number": 215,
+    "issue_url": "https://github.com/bklawrence/dual-language-outcomes/issues/215",
+    "received_at": "2026-12-19T15:12:09.886503+00:00",
+    "submitted_at": "2026-12-19T15:11:48Z"
+  },
+  "version": 1
+}
