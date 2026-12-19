@@ -1,0 +1,49 @@
+{
+  "batch_id": "5392e789-b4ed-48d6-99e9-422e2b507314",
+  "records": [
+    {
+      "changes": {
+        "delivery_structure": {
+          "site_ids": [
+            "site_candidate-6f68fd39573d5fc9aab2edfdf42c675b"
+          ],
+          "value": "strand"
+        },
+        "instruction_languages": {
+          "site_ids": [
+            "site_candidate-6f68fd39573d5fc9aab2edfdf42c675b"
+          ],
+          "value": [
+            "Spanish",
+            "English"
+          ]
+        }
+      },
+      "coded_at": "2026-12-19T16:19:52.601Z",
+      "coding_method": "researcher_interpretation",
+      "disposition": "coded",
+      "evidence_url": "https://resources.finalsite.net/images/v1668548232/springbranchisdcom/a3lhyk6j2dpq9ckddjt8/Program_Final.pdf#page=3",
+      "grade_scope": "9-12",
+      "notes": "Contemporaneous district choice brochure identifies Spanish and English instruction and lottery admission. https://resources.finalsite.net/images/v1693237779/springbranchisdcom/dxwcph9pfpwlwjjqtlsk/MarchMaterials_3223.pdf#page=70 independently names the schools. Later 2024-25 brochure https://resources.finalsite.net/images/v1698768049/springbranchisdcom/irdvxdtvar78h2ahzuju/Choice_brochure_2024_25.pdf#page=3 and 2026 district release https://www.springbranchisd.com/article/3242480 instead list Spring Forest, Spring Oaks and Westchester; the old Spring Woods High choice description persists at https://swh.springbranchisd.com/o/swh/page/choice-program. Current program status and exact end/move dates are unresolved; do not assume cessation solely from roster omission. Historical strand and languages only; no K applies.",
+      "reference_year": "2023-24",
+      "review_id": "db702b9c-e2a1-4677-89ce-318f94b089a9",
+      "reviewer": "ChatGPT (AI-assisted research)",
+      "school_id": "TX-S101920003",
+      "school_name": "SPRING WOODS H S",
+      "selected_site_id": "site_candidate-6f68fd39573d5fc9aab2edfdf42c675b",
+      "source_locator": "2023-24 choice program brochure, middle and high school TWI",
+      "source_quote": "Schools offering Two-Dual Language programming middle and high school include Spring Forest Middle, Spring Woods Middle, Spring Woods High, and Westchester Academy for International Studies.",
+      "source_school_year": "2023-24",
+      "supersedes_review_id": null
+    }
+  ],
+  "submission": {
+    "github_actor": "bklawrence",
+    "hand_coded": true,
+    "issue_number": 224,
+    "issue_url": "https://github.com/bklawrence/dual-language-outcomes/issues/224",
+    "received_at": "2026-12-19T16:20:54.931308+00:00",
+    "submitted_at": "2026-12-19T16:20:31Z"
+  },
+  "version": 1
+}
