@@ -1,0 +1,40 @@
+{
+  "batch_id": "e7eca674-2f5f-474e-b88c-5e5eadbe50ea",
+  "records": [
+    {
+      "changes": {
+        "delivery_structure": {
+          "site_ids": [
+            "site_candidate-924a839ecce65d01a1901719b7c18779"
+          ],
+          "value": "strand"
+        }
+      },
+      "coded_at": "2026-12-19T14:11:57.784Z",
+      "coding_method": "researcher_interpretation",
+      "disposition": "coded",
+      "evidence_url": "https://resources.finalsite.net/images/v1777650094/irvingisdnet/piby4ekg0syhlhraesse/TownsellElementarySchool-TownsellElementarySchoolPlan.pdf#page=6",
+      "grade_scope": "",
+      "notes": "Historical classification only: the plan explicitly describes 2024-25 student demographics and identifies a separate ESL program alongside dual language. The district 2024-25 one-way framework, p. 2, also explicitly lists Townsell: https://resources.finalsite.net/images/v1752012677/irvingisdnet/nflmvo8qft9wnstx5zpd/2024-2025duallanguage-onewayframeworkpptx.pdf. Together these support a one-way strand rather than whole-school immersion. Do not extrapolate to 2025-26.",
+      "reference_year": "2024-25",
+      "review_id": "f095b105-62e3-46b4-ad84-b610bada0288",
+      "reviewer": "ChatGPT (AI-assisted research)",
+      "school_id": "TX-S057912123",
+      "school_name": "JACKIE MAE TOWNSELL EL",
+      "selected_site_id": "site_candidate-924a839ecce65d01a1901719b7c18779",
+      "source_locator": "Townsell Elementary School Plan, pp. 6-7, 2024-25 student demographics; generated 2026-04-30",
+      "source_quote": "60% of students are identified as English learners, with dual-language and ESL programs in place to promote biliteracy and academic success.",
+      "source_school_year": "2024-25",
+      "supersedes_review_id": null
+    }
+  ],
+  "submission": {
+    "github_actor": "bklawrence",
+    "hand_coded": true,
+    "issue_number": 201,
+    "issue_url": "https://github.com/bklawrence/dual-language-outcomes/issues/201",
+    "received_at": "2026-12-19T14:14:21.972798+00:00",
+    "submitted_at": "2026-12-19T14:12:09Z"
+  },
+  "version": 1
+}
