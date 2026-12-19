@@ -1,0 +1,68 @@
+{
+  "batch_id": "fde9bb0e-e9ab-40b7-a54a-1a57820ad759",
+  "records": [
+    {
+      "changes": {
+        "elementary_allocation_model": {
+          "kindergarten_partner_language_pct": 70,
+          "site_ids": [
+            "site_candidate-9f6784e52cda52b093efad2ded8da714"
+          ],
+          "value": "70/30"
+        }
+      },
+      "coded_at": "2026-12-19T04:39:40.724Z",
+      "coding_method": "researcher_interpretation",
+      "disposition": "coded",
+      "evidence_url": "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/4599/Cves/f92d14fc-e1d4-42f8-902a-6431d7b31400/2025-2026-Cielo-Vista-Elementary-School---Entire-Plan.pdf?disposition=inline#page=31",
+      "grade_scope": "K",
+      "notes": "Campus-specific improvement planning identifies the new kindergarten allocation in the 2025-26 year. District language allocation sequence assigns the larger share to Spanish. This is the documented model, not a classroom fidelity observation. Do not backdate to an earlier cohort.",
+      "reference_year": "2025-26",
+      "review_id": "75b5290b-4549-4e30-846d-7d019bed9405",
+      "reviewer": "ChatGPT (AI-assisted research)",
+      "school_id": "TX-S071902151",
+      "school_name": "CIELO VISTA EL",
+      "selected_site_id": "site_candidate-9f6784e52cda52b093efad2ded8da714",
+      "source_locator": "p. 31, Goal 2, Performance Objective 2, Strategy 1",
+      "source_quote": "Kindergarten 70/30 model for the 2025-2026 school year.",
+      "source_school_year": "2025-26",
+      "supersedes_review_id": null
+    },
+    {
+      "changes": {
+        "elementary_allocation_model": {
+          "kindergarten_partner_language_pct": 70,
+          "site_ids": [
+            "site_candidate-af500a02abbd51e48157935cfb902285"
+          ],
+          "value": "70/30"
+        }
+      },
+      "coded_at": "2026-12-19T04:39:40.724Z",
+      "coding_method": "researcher_interpretation",
+      "disposition": "coded",
+      "evidence_url": "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/4599/Poes/e1213cd2-df31-4506-8ce3-c6c03919cb76/Polk-Elementary-School---Comprehensive-Needs-Assessment.pdf?disposition=inline#page=15",
+      "grade_scope": "K",
+      "notes": "Campus-specific improvement planning identifies the new kindergarten allocation in the 2025-26 year. District language allocation sequence assigns the larger share to Spanish. This is the documented model, not a classroom fidelity observation. Do not backdate to an earlier cohort.",
+      "reference_year": "2025-26",
+      "review_id": "ed11764e-ca0e-4a52-9a83-02f39540100e",
+      "reviewer": "ChatGPT (AI-assisted research)",
+      "school_id": "TX-S071902159",
+      "school_name": "POLK EL",
+      "selected_site_id": "site_candidate-af500a02abbd51e48157935cfb902285",
+      "source_locator": "p. 15, Prioritized Need 2 (September 24, 2025)",
+      "source_quote": "Dual Language Program in our district is progressing from 80-20 in PK-4 to 70-30 in Kindergarten.",
+      "source_school_year": "2025-26",
+      "supersedes_review_id": null
+    }
+  ],
+  "submission": {
+    "github_actor": "bklawrence",
+    "hand_coded": true,
+    "issue_number": 193,
+    "issue_url": "https://github.com/bklawrence/dual-language-outcomes/issues/193",
+    "received_at": "2026-12-19T04:41:05.907808+00:00",
+    "submitted_at": "2026-12-19T04:39:44Z"
+  },
+  "version": 1
+}
