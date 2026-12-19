@@ -1,8 +1,8 @@
 {
   "schema_version": "1.5.0",
-  "build_id": "build-204be5667ad55049b965ebc5b8e44ba2",
-  "built_at": "2026-12-19T16:21:20.965419+00:00",
-  "base_git_revision": "c5e9685b9d9e3a025233de27e075ced27d6a032e",
+  "build_id": "build-1283ca697dd15d72aba9312229847c6c",
+  "built_at": "2026-12-19T16:33:45.120693+00:00",
+  "base_git_revision": "b7c8740df87df33774b7f8f55de8f9cb333c3ed4",
   "inputs": {
     "config/baselines/national_structural_v1.json": "15b487bea4ac10dee1ff2530e7fc551f83b457039ea1a682745fb05631feba46",
     "config/edc_district_identity_reviews.csv": "1307f3faac5980b2dd97bc0eea2ac0b393c91befc3699171d61317d762843792",
@@ -3808,6 +3808,7 @@
     "data/registry/hand_coded_reviews/0b22697f-f487-45f6-ac7e-230cdf6b96e5.json": "4a21ed0006883929c3879ca552688bcf05b43a1e6784a135cecc99fadc28a39d",
     "data/registry/hand_coded_reviews/0b46eec9-abf5-4431-a5ef-d665991daa91.json": "56c1f194119c2cbffe052982f754c26776dfed778d2552d6de378d576002eecc",
     "data/registry/hand_coded_reviews/0d2cdd93-4bc0-4ab8-8538-563860b892fc.json": "9879a91715eec5c7c60c8a26a4723112aaf4264a4e9376094ce4f993231d6771",
+    "data/registry/hand_coded_reviews/0d5108a9-c8a6-4483-bb6f-49184b951e8f.json": "3208b60137ba9dfc98618c9ddeabdc7651b29dca0e046b63c8c8c4fcaa7a36ca",
     "data/registry/hand_coded_reviews/1141d690-c88a-46c5-b891-1627013a5558.json": "14109175bfd408fe1e751a4a2342ce5212d4433c51b5462341b617638f135855",
     "data/registry/hand_coded_reviews/126e2f74-291f-4abe-8ab0-fc6d102886dd.json": "41c0a52cdb942e5359731d2fb9c562fabf92bc36e2c116b5f7f6002caccdc222",
     "data/registry/hand_coded_reviews/146a7c93-87a6-49c4-8281-1c29a01b0edc.json": "0c59f414694971cedc2248193d21acd9b009b498f1bc1eabd262f699e750ffe3",
@@ -3929,6 +3930,7 @@
     "data/registry/hand_coded_reviews/b14a8c27-9478-4fd6-a84b-aa3cb9770863.json": "2eddbb530b64edc29b4f3d355db6b5217049b833bdd433a1ebc90fec595898d0",
     "data/registry/hand_coded_reviews/b1a4217d-da4b-4187-b656-4d15bc411976.json": "42edfe08fbf8394474e0b4e5f04731de2e7d0addb310e009199ebe34169440f1",
     "data/registry/hand_coded_reviews/b250b0d5-33b0-40d4-9a33-7d0c7b420ef9.json": "803e86e3ae10c8ca3e149bb18ea44b6ca18e672eb6551896ad68e1f3ce89e2b1",
+    "data/registry/hand_coded_reviews/b4b15ab8-53c7-4c55-b436-2cfae71c4ba7.json": "60e1051e43029e1ff3e352bd1da73ad8f624aa9606aae0d14cffc0af4af9d923",
     "data/registry/hand_coded_reviews/b4bdaaa6-2a39-4022-b382-7018815f2508.json": "146e9c2c757422ddc62bbbcc8fde1b1995e48f70622bbeaf3d191621d8318cd9",
     "data/registry/hand_coded_reviews/b8b9d372-d9d9-4b81-b0e9-baf01d790f1b.json": "b6d525c5bcb973085f6eb28736d2d4d0252fb090658cdb54869058d1e32b78e2",
     "data/registry/hand_coded_reviews/b94c5f74-b181-4ae2-844e-5c27822a98f0.json": "11d6b1928f35a36388b717bafecd4675989966cd3a35b6d6efc7108df5ac8aef",
@@ -5870,8 +5872,8 @@
       "rows": 73
     },
     "data/curated/sources/source_releases.csv": {
-      "sha256": "4dce176cf71de53f9d5e6b245c1d85261bba78418f8e626ee53cd1cd66e6f466",
-      "rows": 2494
+      "sha256": "bf48b1ae4c3108f2e210de162d7e253834fc64e31d36d97636b1ccca7632fdb1",
+      "rows": 2496
     },
     "data/curated/registry/districts.csv": {
       "sha256": "7495001e66619babff4bc92b8428ed0c147db59dc118984128ad65c9ecd68fad",
@@ -5902,12 +5904,12 @@
       "rows": 4169
     },
     "data/curated/program_history/program_languages.csv": {
-      "sha256": "4f75c1a33de807158ecd4487e01afb7e556e69e818fc0b65aa491085e9fedd41",
-      "rows": 9989
+      "sha256": "c9708ad5259aadd027197c80c892a4f809247b0a827fab4d8e7a22a33aa8c11f",
+      "rows": 10013
     },
     "data/curated/program_history/program_configurations.csv": {
-      "sha256": "5910c5dec62cc63ea8cedeb86020bb85b6068cc91d4fbf8bb7a162d00619c6d7",
-      "rows": 9006
+      "sha256": "4ca3e6e51c1692e31c7e9d2eb754f89268d6c3fb800cad57064fca8b2d84ac21",
+      "rows": 9018
     },
     "data/curated/program_history/allocation_schedules.csv": {
       "sha256": "b518ab9c522879fac4d1de71a05041e35658d69ec2bca4111e3b88edfedc168a",
@@ -5918,8 +5920,8 @@
       "rows": 2104
     },
     "data/curated/sources/evidence_claims.csv": {
-      "sha256": "3e73232ef7ad4f53abfd69489ebf3a4c8362edb9ac9b9428b34b741854bde792",
-      "rows": 34294
+      "sha256": "6c142356f4703ed4c63b13616cb8c0a34c0a1ddc0ff0d3d8817a440ba13d6aef",
+      "rows": 34354
     },
     "data/curated/registry/reporting_units.csv": {
       "sha256": "d1d2830718381b5ee79a8875b9964fa7303aff8780001e635bbcab9aaf0e60c9",
@@ -5970,7 +5972,7 @@
       "rows": 0
     },
     "data/curated/coverage/state_year_layer_coverage.csv": {
-      "sha256": "64d2b084fd4fffaa63130699f25d313a47e7af1a6329f12155b0d55282d93353",
+      "sha256": "a7fa0cc0f6b3ed63661c4641a11d5b1427229cc9c666371f892810fb0574bd25",
       "rows": 13200
     }
   },
@@ -6046,10 +6048,10 @@
   },
   "reports": {
     "data/reports/hand_coding/current/national_inventory_program_view.csv": {
-      "sha256": "9e9502151489bc0540ca4daa48212dbf98380b63a14f329fec9e0fec84751ff8"
+      "sha256": "260d69f5f4d9e38acb41e0f321ceaf49e2b7d7a70a1ec376bb65ec30fdd7bf92"
     },
     "data/reports/hand_coding/current/national_inventory_by_state.csv": {
-      "sha256": "303b2c11601f61990273bf11618141504453edc1d82e07d44f2be5fe92d7c2cc"
+      "sha256": "060f38aaec713273af06c6f96d1c70b62d4994d50e2fb2bc99ddc77489f1bbe5"
     },
     "data/reports/delivery_scope_cleanup_2026_11_06/revised/kindergarten_allocation_coverage_2026_11_06_new_england_by_program.csv": {
       "sha256": "1e812953053a279f03658bb16956a1ca9f3fe77106c1aca0223167e7e4494a01"
@@ -6712,13 +6714,13 @@
       "sha256": "fd90490983e0e7232ccaa0364eeff7a79ffe2e1a2a9c0261959e5bb6ac1ca2ea"
     },
     "data/reports/hand_coding/current/reviews.csv": {
-      "sha256": "04813ae1106598864fe87eae4e5d0468f577b4d2921603bc4ecaa3aa11c56f5d"
+      "sha256": "f5ccaa9a631c14626f5ba5a3915c0426495a7b2e6528cec929af5ff5afb879f3"
     },
     "data/reports/hand_coding/current/program_events.csv": {
       "sha256": "864555d451ff98441f4652608c0c67b426a899cf71056b94a2daaeb0adac5aad"
     },
     "data/reports/hand_coding/current/programs.csv": {
-      "sha256": "0fbed1c1f559c54416db2963029f27d5164868c40bb5b8e65ab08d47cf04ee66"
+      "sha256": "91c24e486f406b208461d9ff9aee04dd738fb52eb6b3d5a95ceec918807bd457"
     },
     "data/reports/hand_coding/current/README.md": {
       "sha256": "22c85a2213950d3563560e9e19c31e0bb73ab2d7a2977acfab7912dfc34a3455"
@@ -6727,7 +6729,7 @@
       "sha256": "104856eac89ec203ee6ef2d9ad7a98c8fdeaa98d25711a6ccfe421de9536aaf5"
     },
     "data/reports/hand_coding/current/national_inventory.json": {
-      "sha256": "e15a4b86c5d7f82a7362c8258567953024d2ea311df601b32675251ab035b8c4"
+      "sha256": "3122f5872c28ce7d5de8d45db467f9ffd876f4b8562f84dea57abcc1cd2a182e"
     }
   }
 }

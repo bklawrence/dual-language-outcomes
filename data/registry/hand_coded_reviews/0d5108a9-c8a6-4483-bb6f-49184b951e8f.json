@@ -1,0 +1,84 @@
+{
+  "batch_id": "0d5108a9-c8a6-4483-bb6f-49184b951e8f",
+  "records": [
+    {
+      "changes": {
+        "delivery_structure": {
+          "site_ids": [
+            "site_candidate-550e623690b4580f812254b4f81aceb0"
+          ],
+          "value": "strand"
+        },
+        "instruction_languages": {
+          "site_ids": [
+            "site_candidate-550e623690b4580f812254b4f81aceb0"
+          ],
+          "value": [
+            "Spanish",
+            "English"
+          ]
+        }
+      },
+      "coded_at": "2026-12-19T16:32:31.877Z",
+      "coding_method": "researcher_interpretation",
+      "disposition": "coded",
+      "evidence_url": "https://s3.amazonaws.com/scschoolfiles/1556/2020_district_improvement_plan_united_independent_school_district_20201006_5_najera.pdf#page=9",
+      "grade_scope": "K-5",
+      "notes": "The existing campus-specific 2023–24 Texas TAPR evidence identifies a two-way candidate; the district's 2020–21 plan explicitly identifies its two-way model as a strand, alongside early-transition bilingual education. The 2019–20 district plan (https://s3.amazonaws.com/scschoolfiles/1556/2019-20_district_improvement_plan_united_independent_school_district_20191025.pdf#page=12) reports 15 elementary strands. The district's current model description (https://uisd.net/258037_3, Program Models) independently specifies Spanish and English, kindergarten through grade 5, at select schools, and continues to describe a separate early-exit model. These sources together support historical strand and Spanish/English coding for the existing 2023–24 campus candidate. The current model page corroborates the district model, but does not verify individual campus operations in 2026–27. No kindergarten instructional allocation is documented; district language demographics are not an allocation. No current operating status claimed.",
+      "reference_year": "2023-24",
+      "review_id": "4299351b-728d-456c-94a7-00790289979a",
+      "reviewer": "ChatGPT (AI-assisted research)",
+      "school_id": "TX-S240903135",
+      "school_name": "SAN ISIDRO EL",
+      "selected_site_id": "site_candidate-550e623690b4580f812254b4f81aceb0",
+      "source_locator": "2020–21 District Improvement Plan, p. 9, Bilingual / ESL / DUAL / Foreign Language",
+      "source_quote": "United I.S.D. offers the Early Transition Model at the elementary level and a strand of DUAL Two-Way in selected campuses.",
+      "source_school_year": "2020-21",
+      "supersedes_review_id": null
+    },
+    {
+      "changes": {
+        "delivery_structure": {
+          "site_ids": [
+            "site_candidate-fc66e36507f152a1a590010356fa3734"
+          ],
+          "value": "strand"
+        },
+        "instruction_languages": {
+          "site_ids": [
+            "site_candidate-fc66e36507f152a1a590010356fa3734"
+          ],
+          "value": [
+            "Spanish",
+            "English"
+          ]
+        }
+      },
+      "coded_at": "2026-12-19T16:32:31.877Z",
+      "coding_method": "researcher_interpretation",
+      "disposition": "coded",
+      "evidence_url": "https://s3.amazonaws.com/scschoolfiles/1556/2020_district_improvement_plan_united_independent_school_district_20201006_5_najera.pdf#page=9",
+      "grade_scope": "K-5",
+      "notes": "The existing campus-specific 2023–24 Texas TAPR evidence identifies a two-way candidate; the district's 2020–21 plan explicitly identifies its two-way model as a strand, alongside early-transition bilingual education. The 2019–20 district plan (https://s3.amazonaws.com/scschoolfiles/1556/2019-20_district_improvement_plan_united_independent_school_district_20191025.pdf#page=12) reports 15 elementary strands. The district's current model description (https://uisd.net/258037_3, Program Models) independently specifies Spanish and English, kindergarten through grade 5, at select schools, and continues to describe a separate early-exit model. These sources together support historical strand and Spanish/English coding for the existing 2023–24 campus candidate. The current model page corroborates the district model, but does not verify individual campus operations in 2026–27. No kindergarten instructional allocation is documented; district language demographics are not an allocation. No current operating status claimed.",
+      "reference_year": "2023-24",
+      "review_id": "5342d4de-651a-4ca7-8bf3-e336b1ac271d",
+      "reviewer": "ChatGPT (AI-assisted research)",
+      "school_id": "TX-S240903133",
+      "school_name": "VETERANS MEMORIAL EL",
+      "selected_site_id": "site_candidate-fc66e36507f152a1a590010356fa3734",
+      "source_locator": "2020–21 District Improvement Plan, p. 9, Bilingual / ESL / DUAL / Foreign Language",
+      "source_quote": "United I.S.D. offers the Early Transition Model at the elementary level and a strand of DUAL Two-Way in selected campuses.",
+      "source_school_year": "2020-21",
+      "supersedes_review_id": null
+    }
+  ],
+  "submission": {
+    "github_actor": "bklawrence",
+    "hand_coded": true,
+    "issue_number": 227,
+    "issue_url": "https://github.com/bklawrence/dual-language-outcomes/issues/227",
+    "received_at": "2026-12-19T16:33:31.004348+00:00",
+    "submitted_at": "2026-12-19T16:32:47Z"
+  },
+  "version": 1
+}
