@@ -1,0 +1,92 @@
+{
+  "batch_id": "9a4e2674-0f32-4951-99ee-58b5991701a4",
+  "records": [
+    {
+      "changes": {
+        "delivery_structure": {
+          "site_ids": [
+            "site_candidate-73ab3103cfb851138ec8e42d92e9ea44"
+          ],
+          "value": "strand"
+        }
+      },
+      "coded_at": "2026-12-19T04:35:21.959Z",
+      "coding_method": "researcher_interpretation",
+      "disposition": "coded",
+      "evidence_url": "https://rptsvr1.tea.texas.gov/cgi/sas/broker?_debug=0&_program=perfrept.perfmast.sas&_service=marykay&ccyy=2025&id=220905139&lev=C&prgopt=reports%2Ftapr%2Fbe_esl.sas",
+      "grade_scope": "",
+      "notes": "Distinct current EB program groups with non-masked performance data demonstrate both DL and non-DL ESL. Historical record; school closed in 2026-27.",
+      "reference_year": "2024-25",
+      "review_id": "746d5c1f-b05c-4da3-b97a-49015d34c546",
+      "reviewer": "ChatGPT (AI-assisted research)",
+      "school_id": "TX-S220905139",
+      "school_name": "KIRKPATRICK EL",
+      "selected_site_id": "site_candidate-73ab3103cfb851138ec8e42d92e9ea44",
+      "source_locator": "STAAR Performance Rate, All Grades All Subjects, 2025",
+      "source_quote": "BE-Dual One-Way 50%; Total ESL 44%",
+      "source_school_year": "2024-25",
+      "supersedes_review_id": null
+    },
+    {
+      "changes": {
+        "delivery_structure": {
+          "site_ids": [
+            "site_candidate-0308625db4a45ef1b199f381c5a90a59"
+          ],
+          "value": "strand"
+        }
+      },
+      "coded_at": "2026-12-19T04:35:21.959Z",
+      "coding_method": "researcher_interpretation",
+      "disposition": "coded",
+      "evidence_url": "https://rptsvr1.tea.texas.gov/cgi/sas/broker?_debug=0&_program=perfrept.perfmast.sas&_service=marykay&ccyy=2022&id=220905125&lev=C&prgopt=reports%2Ftapr%2Fbe_esl.sas",
+      "grade_scope": "",
+      "notes": "Distinct DL and ESL groups establish historical strand; no extrapolation beyond source year.",
+      "reference_year": "2021-22",
+      "review_id": "c4e4a29f-bfc8-4791-89f6-c84d79ada9aa",
+      "reviewer": "ChatGPT (AI-assisted research)",
+      "school_id": "TX-S220905125",
+      "school_name": "EASTERN HILLS EL",
+      "selected_site_id": "site_candidate-0308625db4a45ef1b199f381c5a90a59",
+      "source_locator": "STAAR Performance Rate, All Grades All Subjects, 2022",
+      "source_quote": "BE-Dual One-Way 54%; Total ESL 89%",
+      "source_school_year": "2021-22",
+      "supersedes_review_id": null
+    },
+    {
+      "changes": {
+        "delivery_structure": {
+          "site_ids": [
+            "site_candidate-c4e3f3195b045d689c453ea6be2a1061"
+          ],
+          "value": "strand"
+        }
+      },
+      "coded_at": "2026-12-19T04:35:21.959Z",
+      "coding_method": "researcher_interpretation",
+      "disposition": "coded",
+      "evidence_url": "https://rptsvr1.tea.texas.gov/cgi/sas/broker?_debug=0&_program=perfrept.perfmast.sas&_service=marykay&ccyy=2025&id=220905111&lev=C&prgopt=reports%2Ftapr%2Fbe_esl.sas",
+      "grade_scope": "",
+      "notes": "Distinct DL and ESL groups establish historical strand separately from 2026-27 roster.",
+      "reference_year": "2024-25",
+      "review_id": "d307f2a6-6649-45ca-b10c-d982f90381fa",
+      "reviewer": "ChatGPT (AI-assisted research)",
+      "school_id": "TX-S220905111",
+      "school_name": "CARTER PARK EL",
+      "selected_site_id": "site_candidate-c4e3f3195b045d689c453ea6be2a1061",
+      "source_locator": "STAAR Performance Rate, All Grades All Subjects, 2025",
+      "source_quote": "BE-Dual One-Way 62%; Total ESL 50%",
+      "source_school_year": "2024-25",
+      "supersedes_review_id": null
+    }
+  ],
+  "submission": {
+    "github_actor": "bklawrence",
+    "hand_coded": true,
+    "issue_number": 191,
+    "issue_url": "https://github.com/bklawrence/dual-language-outcomes/issues/191",
+    "received_at": "2026-12-19T04:36:04.641107+00:00",
+    "submitted_at": "2026-12-19T04:35:26Z"
+  },
+  "version": 1
+}
