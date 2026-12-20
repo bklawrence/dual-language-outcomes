@@ -1,0 +1,454 @@
+{
+  "batch_id": "2f55568f-53da-419b-8b07-3237633ca65a",
+  "records": [
+    {
+      "changes": {
+        "delivery_structure": {
+          "site_ids": [
+            "site_candidate-471761ecbeba51b5ba23c12f53c380bd"
+          ],
+          "value": "strand"
+        },
+        "elementary_allocation_model": {
+          "kindergarten_partner_language_pct": 50,
+          "site_ids": [
+            "site_candidate-471761ecbeba51b5ba23c12f53c380bd"
+          ],
+          "value": "50/50"
+        },
+        "instruction_languages": {
+          "site_ids": [
+            "site_candidate-471761ecbeba51b5ba23c12f53c380bd"
+          ],
+          "value": [
+            "Spanish",
+            "English"
+          ]
+        },
+        "population_model": {
+          "site_ids": [
+            "site_candidate-471761ecbeba51b5ba23c12f53c380bd"
+          ],
+          "value": "one_way"
+        }
+      },
+      "coded_at": "2026-12-20T18:08:51.550Z",
+      "coding_method": "researcher_interpretation",
+      "disposition": "coded",
+      "evidence_url": "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/3544/Cvisd/0fe53b8d-c7ba-4f65-91c9-4ed393fb17f1/Amendment_09.16.25_Channelview_ISD_District_of.pdf?disposition=inline#page=3",
+      "grade_scope": "K",
+      "notes": "Dated district policy specifies one-way PK-5 Spanish/English dual language with a 50/50 allocation from school entry. Current multilingual page (https://www.cvisd.org/page/multilingual, Elementary section) specifies program for Spanish-primary emergent bilingual students; not a whole-school model. This campus has an existing one-way candidate and is among all five operating elementary campuses in the 2025-26 TEA roster (https://rptsvr1.tea.texas.gov/cgi/sas/broker?_debug=0&_program=perfrept.perfmast.sas&_service=marykay&ccyy=2026&dds_report=D7&domain=3&id=101905&lev=D&prgopt=reports%2Facct%2Fdistrict-ratings.sas).  ",
+      "program_event": {
+        "first_school_year": "2025-26",
+        "kind": "operating",
+        "site_ids": [
+          "site_candidate-471761ecbeba51b5ba23c12f53c380bd"
+        ]
+      },
+      "reference_year": "2025-26",
+      "review_id": "2a852f18-3dc3-4cfe-9eab-a301bea926e0",
+      "reviewer": "ChatGPT (AI-assisted research)",
+      "school_id": "TX-S101905106",
+      "school_name": "HARVEY S BROWN EL",
+      "selected_site_id": "site_candidate-471761ecbeba51b5ba23c12f53c380bd",
+      "source_locator": "District of Innovation amendment 09/16/2025, p. 3, Bilingual Education",
+      "source_quote": "50-50 model for bilingual instruction from the beginning of their educational experience.",
+      "source_school_year": "2025-26",
+      "supersedes_review_id": null
+    },
+    {
+      "changes": {
+        "delivery_structure": {
+          "site_ids": [
+            "site_candidate-662289a5e98e5084b0560e03eb9404c1"
+          ],
+          "value": "strand"
+        },
+        "elementary_allocation_model": {
+          "kindergarten_partner_language_pct": 50,
+          "site_ids": [
+            "site_candidate-662289a5e98e5084b0560e03eb9404c1"
+          ],
+          "value": "50/50"
+        },
+        "instruction_languages": {
+          "site_ids": [
+            "site_candidate-662289a5e98e5084b0560e03eb9404c1"
+          ],
+          "value": [
+            "Spanish",
+            "English"
+          ]
+        },
+        "population_model": {
+          "site_ids": [
+            "site_candidate-662289a5e98e5084b0560e03eb9404c1"
+          ],
+          "value": "one_way"
+        }
+      },
+      "coded_at": "2026-12-20T18:08:51.550Z",
+      "coding_method": "researcher_interpretation",
+      "disposition": "coded",
+      "evidence_url": "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/3544/Cvisd/0fe53b8d-c7ba-4f65-91c9-4ed393fb17f1/Amendment_09.16.25_Channelview_ISD_District_of.pdf?disposition=inline#page=3",
+      "grade_scope": "K",
+      "notes": "Dated district policy specifies one-way PK-5 Spanish/English dual language with a 50/50 allocation from school entry. Current multilingual page (https://www.cvisd.org/page/multilingual, Elementary section) specifies program for Spanish-primary emergent bilingual students; not a whole-school model. This campus has an existing one-way candidate and is among all five operating elementary campuses in the 2025-26 TEA roster (https://rptsvr1.tea.texas.gov/cgi/sas/broker?_debug=0&_program=perfrept.perfmast.sas&_service=marykay&ccyy=2026&dds_report=D7&domain=3&id=101905&lev=D&prgopt=reports%2Facct%2Fdistrict-ratings.sas).  ",
+      "program_event": {
+        "first_school_year": "2025-26",
+        "kind": "operating",
+        "site_ids": [
+          "site_candidate-662289a5e98e5084b0560e03eb9404c1"
+        ]
+      },
+      "reference_year": "2025-26",
+      "review_id": "4123c5af-a739-45f9-9222-092457547e3e",
+      "reviewer": "ChatGPT (AI-assisted research)",
+      "school_id": "TX-S101905103",
+      "school_name": "MCGHEE EL",
+      "selected_site_id": "site_candidate-662289a5e98e5084b0560e03eb9404c1",
+      "source_locator": "District of Innovation amendment 09/16/2025, p. 3, Bilingual Education",
+      "source_quote": "50-50 model for bilingual instruction from the beginning of their educational experience.",
+      "source_school_year": "2025-26",
+      "supersedes_review_id": null
+    },
+    {
+      "changes": {
+        "delivery_structure": {
+          "site_ids": [
+            "site_candidate-a35d230fff98597ba1f6977771bd815a"
+          ],
+          "value": "strand"
+        },
+        "elementary_allocation_model": {
+          "kindergarten_partner_language_pct": 50,
+          "site_ids": [
+            "site_candidate-a35d230fff98597ba1f6977771bd815a"
+          ],
+          "value": "50/50"
+        },
+        "instruction_languages": {
+          "site_ids": [
+            "site_candidate-a35d230fff98597ba1f6977771bd815a"
+          ],
+          "value": [
+            "Spanish",
+            "English"
+          ]
+        },
+        "population_model": {
+          "site_ids": [
+            "site_candidate-a35d230fff98597ba1f6977771bd815a"
+          ],
+          "value": "one_way"
+        }
+      },
+      "coded_at": "2026-12-20T18:08:51.550Z",
+      "coding_method": "researcher_interpretation",
+      "disposition": "coded",
+      "evidence_url": "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/3544/Cvisd/0fe53b8d-c7ba-4f65-91c9-4ed393fb17f1/Amendment_09.16.25_Channelview_ISD_District_of.pdf?disposition=inline#page=3",
+      "grade_scope": "K",
+      "notes": "Dated district policy specifies one-way PK-5 Spanish/English dual language with a 50/50 allocation from school entry. Current multilingual page (https://www.cvisd.org/page/multilingual, Elementary section) specifies program for Spanish-primary emergent bilingual students; not a whole-school model. This campus has an existing one-way candidate and is among all five operating elementary campuses in the 2025-26 TEA roster (https://rptsvr1.tea.texas.gov/cgi/sas/broker?_debug=0&_program=perfrept.perfmast.sas&_service=marykay&ccyy=2026&dds_report=D7&domain=3&id=101905&lev=D&prgopt=reports%2Facct%2Fdistrict-ratings.sas).  ",
+      "program_event": {
+        "first_school_year": "2025-26",
+        "kind": "operating",
+        "site_ids": [
+          "site_candidate-a35d230fff98597ba1f6977771bd815a"
+        ]
+      },
+      "reference_year": "2025-26",
+      "review_id": "0c6f28bf-cec2-4bf6-b692-5ec6f3d1b852",
+      "reviewer": "ChatGPT (AI-assisted research)",
+      "school_id": "TX-S101905042",
+      "school_name": "B H HAMBLEN EL",
+      "selected_site_id": "site_candidate-a35d230fff98597ba1f6977771bd815a",
+      "source_locator": "District of Innovation amendment 09/16/2025, p. 3, Bilingual Education",
+      "source_quote": "50-50 model for bilingual instruction from the beginning of their educational experience.",
+      "source_school_year": "2025-26",
+      "supersedes_review_id": null
+    },
+    {
+      "changes": {
+        "delivery_structure": {
+          "site_ids": [
+            "site_candidate-cd563017e03552e4bf5f6e24c026a1ff"
+          ],
+          "value": "strand"
+        },
+        "elementary_allocation_model": {
+          "kindergarten_partner_language_pct": 50,
+          "site_ids": [
+            "site_candidate-cd563017e03552e4bf5f6e24c026a1ff"
+          ],
+          "value": "50/50"
+        },
+        "instruction_languages": {
+          "site_ids": [
+            "site_candidate-cd563017e03552e4bf5f6e24c026a1ff"
+          ],
+          "value": [
+            "Spanish",
+            "English"
+          ]
+        },
+        "population_model": {
+          "site_ids": [
+            "site_candidate-cd563017e03552e4bf5f6e24c026a1ff"
+          ],
+          "value": "one_way"
+        }
+      },
+      "coded_at": "2026-12-20T18:08:51.550Z",
+      "coding_method": "researcher_interpretation",
+      "disposition": "coded",
+      "evidence_url": "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/3544/Cvisd/0fe53b8d-c7ba-4f65-91c9-4ed393fb17f1/Amendment_09.16.25_Channelview_ISD_District_of.pdf?disposition=inline#page=3",
+      "grade_scope": "K",
+      "notes": "Dated district policy specifies one-way PK-5 Spanish/English dual language with a 50/50 allocation from school entry. Current multilingual page (https://www.cvisd.org/page/multilingual, Elementary section) specifies program for Spanish-primary emergent bilingual students; not a whole-school model. This campus has an existing one-way candidate and is among all five operating elementary campuses in the 2025-26 TEA roster (https://rptsvr1.tea.texas.gov/cgi/sas/broker?_debug=0&_program=perfrept.perfmast.sas&_service=marykay&ccyy=2026&dds_report=D7&domain=3&id=101905&lev=D&prgopt=reports%2Facct%2Fdistrict-ratings.sas).  Renamed New Horizons Elementary in 2025, identical TEA campus ID 101905105; maintain existing record. District announcement https://www.cvisd.org/article/2109080.",
+      "program_event": {
+        "first_school_year": "2025-26",
+        "kind": "operating",
+        "site_ids": [
+          "site_candidate-cd563017e03552e4bf5f6e24c026a1ff"
+        ]
+      },
+      "reference_year": "2025-26",
+      "review_id": "eabae3f3-5a28-4634-b603-89f208f1501d",
+      "reviewer": "ChatGPT (AI-assisted research)",
+      "school_id": "TX-S101905105",
+      "school_name": "CRENSHAW EL",
+      "selected_site_id": "site_candidate-cd563017e03552e4bf5f6e24c026a1ff",
+      "source_locator": "District of Innovation amendment 09/16/2025, p. 3, Bilingual Education",
+      "source_quote": "50-50 model for bilingual instruction from the beginning of their educational experience.",
+      "source_school_year": "2025-26",
+      "supersedes_review_id": null
+    },
+    {
+      "changes": {
+        "delivery_structure": {
+          "site_ids": [
+            "site_candidate-da0f1268fbdf554e928716bc9abf6be5"
+          ],
+          "value": "strand"
+        },
+        "elementary_allocation_model": {
+          "kindergarten_partner_language_pct": 50,
+          "site_ids": [
+            "site_candidate-da0f1268fbdf554e928716bc9abf6be5"
+          ],
+          "value": "50/50"
+        },
+        "instruction_languages": {
+          "site_ids": [
+            "site_candidate-da0f1268fbdf554e928716bc9abf6be5"
+          ],
+          "value": [
+            "Spanish",
+            "English"
+          ]
+        },
+        "population_model": {
+          "site_ids": [
+            "site_candidate-da0f1268fbdf554e928716bc9abf6be5"
+          ],
+          "value": "one_way"
+        }
+      },
+      "coded_at": "2026-12-20T18:08:51.550Z",
+      "coding_method": "researcher_interpretation",
+      "disposition": "coded",
+      "evidence_url": "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/3544/Cvisd/0fe53b8d-c7ba-4f65-91c9-4ed393fb17f1/Amendment_09.16.25_Channelview_ISD_District_of.pdf?disposition=inline#page=3",
+      "grade_scope": "K",
+      "notes": "Dated district policy specifies one-way PK-5 Spanish/English dual language with a 50/50 allocation from school entry. Current multilingual page (https://www.cvisd.org/page/multilingual, Elementary section) specifies program for Spanish-primary emergent bilingual students; not a whole-school model. This campus has an existing one-way candidate and is among all five operating elementary campuses in the 2025-26 TEA roster (https://rptsvr1.tea.texas.gov/cgi/sas/broker?_debug=0&_program=perfrept.perfmast.sas&_service=marykay&ccyy=2026&dds_report=D7&domain=3&id=101905&lev=D&prgopt=reports%2Facct%2Fdistrict-ratings.sas).  ",
+      "program_event": {
+        "first_school_year": "2025-26",
+        "kind": "operating",
+        "site_ids": [
+          "site_candidate-da0f1268fbdf554e928716bc9abf6be5"
+        ]
+      },
+      "reference_year": "2025-26",
+      "review_id": "64be1634-9873-4942-a845-82762eb4b1dd",
+      "reviewer": "ChatGPT (AI-assisted research)",
+      "school_id": "TX-S101905102",
+      "school_name": "DE ZAVALA EL",
+      "selected_site_id": "site_candidate-da0f1268fbdf554e928716bc9abf6be5",
+      "source_locator": "District of Innovation amendment 09/16/2025, p. 3, Bilingual Education",
+      "source_quote": "50-50 model for bilingual instruction from the beginning of their educational experience.",
+      "source_school_year": "2025-26",
+      "supersedes_review_id": null
+    },
+    {
+      "changes": {
+        "delivery_structure": {
+          "site_ids": [
+            "site_candidate-471761ecbeba51b5ba23c12f53c380bd"
+          ],
+          "value": "strand"
+        },
+        "elementary_allocation_model": {
+          "kindergarten_partner_language_pct": 50,
+          "site_ids": [
+            "site_candidate-471761ecbeba51b5ba23c12f53c380bd"
+          ],
+          "value": "50/50"
+        },
+        "instruction_languages": {
+          "site_ids": [
+            "site_candidate-471761ecbeba51b5ba23c12f53c380bd"
+          ],
+          "value": [
+            "Spanish",
+            "English"
+          ]
+        },
+        "population_model": {
+          "site_ids": [
+            "site_candidate-471761ecbeba51b5ba23c12f53c380bd"
+          ],
+          "value": "one_way"
+        }
+      },
+      "coded_at": "2026-12-20T18:08:51.550Z",
+      "coding_method": "researcher_interpretation",
+      "disposition": "coded",
+      "evidence_url": "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/3544/Cvisd/0fe53b8d-c7ba-4f65-91c9-4ed393fb17f1/Amendment_09.16.25_Channelview_ISD_District_of.pdf?disposition=inline#page=3",
+      "grade_scope": "K",
+      "notes": "Dated district policy specifies one-way PK-5 Spanish/English dual language with a 50/50 allocation from school entry. Current multilingual page (https://www.cvisd.org/page/multilingual, Elementary section) specifies program for Spanish-primary emergent bilingual students; not a whole-school model. This campus has an existing one-way candidate and is among all five operating elementary campuses in the 2025-26 TEA roster (https://rptsvr1.tea.texas.gov/cgi/sas/broker?_debug=0&_program=perfrept.perfmast.sas&_service=marykay&ccyy=2026&dds_report=D7&domain=3&id=101905&lev=D&prgopt=reports%2Facct%2Fdistrict-ratings.sas). Continuation inferred from current district-wide policy and the 2026-27 handbook campus roster (https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/3544/Cvisd/b63bc0df-5a3c-4b2d-a17d-a67389da345c/26-27-English-Student-Handbook-FINAL.pdf?disposition=inline#page=3), not a separately dated allocation policy. ",
+      "program_event": {
+        "first_school_year": "2026-27",
+        "kind": "operating",
+        "site_ids": [
+          "site_candidate-471761ecbeba51b5ba23c12f53c380bd"
+        ]
+      },
+      "reference_year": "2026-27",
+      "review_id": "96ed6ff8-b980-495a-8b60-35c2348b6e13",
+      "reviewer": "ChatGPT (AI-assisted research)",
+      "school_id": "TX-S101905106",
+      "school_name": "HARVEY S BROWN EL",
+      "selected_site_id": "site_candidate-471761ecbeba51b5ba23c12f53c380bd",
+      "source_locator": "District of Innovation amendment 09/16/2025, p. 3, Bilingual Education",
+      "source_quote": "50-50 model for bilingual instruction from the beginning of their educational experience.",
+      "source_school_year": "2025-26",
+      "supersedes_review_id": null
+    },
+    {
+      "changes": {
+        "delivery_structure": {
+          "site_ids": [
+            "site_candidate-662289a5e98e5084b0560e03eb9404c1"
+          ],
+          "value": "strand"
+        },
+        "elementary_allocation_model": {
+          "kindergarten_partner_language_pct": 50,
+          "site_ids": [
+            "site_candidate-662289a5e98e5084b0560e03eb9404c1"
+          ],
+          "value": "50/50"
+        },
+        "instruction_languages": {
+          "site_ids": [
+            "site_candidate-662289a5e98e5084b0560e03eb9404c1"
+          ],
+          "value": [
+            "Spanish",
+            "English"
+          ]
+        },
+        "population_model": {
+          "site_ids": [
+            "site_candidate-662289a5e98e5084b0560e03eb9404c1"
+          ],
+          "value": "one_way"
+        }
+      },
+      "coded_at": "2026-12-20T18:08:51.550Z",
+      "coding_method": "researcher_interpretation",
+      "disposition": "coded",
+      "evidence_url": "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/3544/Cvisd/0fe53b8d-c7ba-4f65-91c9-4ed393fb17f1/Amendment_09.16.25_Channelview_ISD_District_of.pdf?disposition=inline#page=3",
+      "grade_scope": "K",
+      "notes": "Dated district policy specifies one-way PK-5 Spanish/English dual language with a 50/50 allocation from school entry. Current multilingual page (https://www.cvisd.org/page/multilingual, Elementary section) specifies program for Spanish-primary emergent bilingual students; not a whole-school model. This campus has an existing one-way candidate and is among all five operating elementary campuses in the 2025-26 TEA roster (https://rptsvr1.tea.texas.gov/cgi/sas/broker?_debug=0&_program=perfrept.perfmast.sas&_service=marykay&ccyy=2026&dds_report=D7&domain=3&id=101905&lev=D&prgopt=reports%2Facct%2Fdistrict-ratings.sas). Continuation inferred from current district-wide policy and the 2026-27 handbook campus roster (https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/3544/Cvisd/b63bc0df-5a3c-4b2d-a17d-a67389da345c/26-27-English-Student-Handbook-FINAL.pdf?disposition=inline#page=3), not a separately dated allocation policy. ",
+      "program_event": {
+        "first_school_year": "2026-27",
+        "kind": "operating",
+        "site_ids": [
+          "site_candidate-662289a5e98e5084b0560e03eb9404c1"
+        ]
+      },
+      "reference_year": "2026-27",
+      "review_id": "b60a018b-6d43-4687-b98e-a091663a88fd",
+      "reviewer": "ChatGPT (AI-assisted research)",
+      "school_id": "TX-S101905103",
+      "school_name": "MCGHEE EL",
+      "selected_site_id": "site_candidate-662289a5e98e5084b0560e03eb9404c1",
+      "source_locator": "District of Innovation amendment 09/16/2025, p. 3, Bilingual Education",
+      "source_quote": "50-50 model for bilingual instruction from the beginning of their educational experience.",
+      "source_school_year": "2025-26",
+      "supersedes_review_id": null
+    },
+    {
+      "changes": {
+        "delivery_structure": {
+          "site_ids": [
+            "site_candidate-a35d230fff98597ba1f6977771bd815a"
+          ],
+          "value": "strand"
+        },
+        "elementary_allocation_model": {
+          "kindergarten_partner_language_pct": 50,
+          "site_ids": [
+            "site_candidate-a35d230fff98597ba1f6977771bd815a"
+          ],
+          "value": "50/50"
+        },
+        "instruction_languages": {
+          "site_ids": [
+            "site_candidate-a35d230fff98597ba1f6977771bd815a"
+          ],
+          "value": [
+            "Spanish",
+            "English"
+          ]
+        },
+        "population_model": {
+          "site_ids": [
+            "site_candidate-a35d230fff98597ba1f6977771bd815a"
+          ],
+          "value": "one_way"
+        }
+      },
+      "coded_at": "2026-12-20T18:08:51.550Z",
+      "coding_method": "researcher_interpretation",
+      "disposition": "coded",
+      "evidence_url": "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/3544/Cvisd/0fe53b8d-c7ba-4f65-91c9-4ed393fb17f1/Amendment_09.16.25_Channelview_ISD_District_of.pdf?disposition=inline#page=3",
+      "grade_scope": "K",
+      "notes": "Dated district policy specifies one-way PK-5 Spanish/English dual language with a 50/50 allocation from school entry. Current multilingual page (https://www.cvisd.org/page/multilingual, Elementary section) specifies program for Spanish-primary emergent bilingual students; not a whole-school model. This campus has an existing one-way candidate and is among all five operating elementary campuses in the 2025-26 TEA roster (https://rptsvr1.tea.texas.gov/cgi/sas/broker?_debug=0&_program=perfrept.perfmast.sas&_service=marykay&ccyy=2026&dds_report=D7&domain=3&id=101905&lev=D&prgopt=reports%2Facct%2Fdistrict-ratings.sas). Continuation inferred from current district-wide policy and the 2026-27 handbook campus roster (https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/3544/Cvisd/b63bc0df-5a3c-4b2d-a17d-a67389da345c/26-27-English-Student-Handbook-FINAL.pdf?disposition=inline#page=3), not a separately dated allocation policy. ",
+      "program_event": {
+        "first_school_year": "2026-27",
+        "kind": "operating",
+        "site_ids": [
+          "site_candidate-a35d230fff98597ba1f6977771bd815a"
+        ]
+      },
+      "reference_year": "2026-27",
+      "review_id": "a7a71367-e4a2-4a87-939b-f12c2195dae2",
+      "reviewer": "ChatGPT (AI-assisted research)",
+      "school_id": "TX-S101905042",
+      "school_name": "B H HAMBLEN EL",
+      "selected_site_id": "site_candidate-a35d230fff98597ba1f6977771bd815a",
+      "source_locator": "District of Innovation amendment 09/16/2025, p. 3, Bilingual Education",
+      "source_quote": "50-50 model for bilingual instruction from the beginning of their educational experience.",
+      "source_school_year": "2025-26",
+      "supersedes_review_id": null
+    }
+  ],
+  "submission": {
+    "github_actor": "bklawrence",
+    "hand_coded": true,
+    "issue_number": 291,
+    "issue_url": "https://github.com/bklawrence/dual-language-outcomes/issues/291",
+    "received_at": "2026-12-20T18:09:45.824409+00:00",
+    "submitted_at": "2026-12-20T18:09:12Z"
+  },
+  "version": 1
+}
