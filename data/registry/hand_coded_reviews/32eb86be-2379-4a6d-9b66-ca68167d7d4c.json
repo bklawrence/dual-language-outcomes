@@ -1,0 +1,429 @@
+{
+  "batch_id": "32eb86be-2379-4a6d-9b66-ca68167d7d4c",
+  "records": [
+    {
+      "changes": {
+        "delivery_structure": {
+          "site_ids": [
+            "site_candidate-0c8d03fdf6565badb8ff2f685f3d6bae"
+          ],
+          "value": "strand"
+        },
+        "population_model": {
+          "site_ids": [
+            "site_candidate-0c8d03fdf6565badb8ff2f685f3d6bae"
+          ],
+          "value": "one_way"
+        }
+      },
+      "coded_at": "2026-12-20T22:33:12.745Z",
+      "coding_method": "researcher_interpretation",
+      "disposition": "coded",
+      "evidence_url": "https://resources.finalsite.net/images/v1756143566/galenaparkisdcom/wohpb0kqrb8q4ncqdejm/15TiceElementarySchool.pdf#page=4",
+      "grade_scope": "elementary",
+      "notes": "Plan identifies one-way bilingual/ESL/Title III dual language from PK through grade 5; only 41% of students are EB on p.6, so strand rather than whole-school. Plan is approved for 2025–26. Exact K allocation not reported; district current page describes Spanish/English but no earlier dated instructional-language source located for this site, so do not backdate that pair.",
+      "program_event": {
+        "first_school_year": "2025-26",
+        "kind": "operating",
+        "site_ids": [
+          "site_candidate-0c8d03fdf6565badb8ff2f685f3d6bae"
+        ]
+      },
+      "reference_year": "2025-26",
+      "review_id": "3284a5df-608f-4a46-8230-8dbad1a39f1b",
+      "reviewer": "ChatGPT (AI-assisted research)",
+      "school_id": "TX-S101910111",
+      "school_name": "TICE EL",
+      "selected_site_id": "site_candidate-0c8d03fdf6565badb8ff2f685f3d6bae",
+      "source_locator": "2025–26 CNA, pp. 1, 3–4, 6; board approved Aug 11 2025",
+      "source_quote": "",
+      "source_school_year": "2025-26",
+      "supersedes_review_id": null
+    },
+    {
+      "changes": {
+        "delivery_structure": {
+          "site_ids": [
+            "site_candidate-c08341f672f857ce8f3aa916d786bbc8"
+          ],
+          "value": "strand"
+        },
+        "instruction_languages": {
+          "site_ids": [
+            "site_candidate-c08341f672f857ce8f3aa916d786bbc8"
+          ],
+          "value": [
+            "Spanish",
+            "English"
+          ]
+        },
+        "population_model": {
+          "site_ids": [
+            "site_candidate-c08341f672f857ce8f3aa916d786bbc8"
+          ],
+          "value": "one_way"
+        }
+      },
+      "coded_at": "2026-12-20T22:33:12.745Z",
+      "coding_method": "researcher_interpretation",
+      "disposition": "coded",
+      "evidence_url": "https://resources.finalsite.net/images/v1756221188/galenaparkisdcom/kujovlila11600qbwor1/12PyburnElementarySchool.pdf#page=6",
+      "grade_scope": "elementary",
+      "notes": "2025–26 plan explicitly describes Spanish and English one-way DL. Although the plan calls it campus-wide, this refers to the availability of the one-way program, not universal enrollment: p.7 reports 51% English learners and the 2023–24 plan specifies the program develops ELLs' bilingual skills (https://resources.finalsite.net/images/v1703783247/galenaparkisdcom/r7dtl5hxizhwismpefby/pyburnelem_2023-2024.pdf#page=6). Code strand, not whole school. Exact K allocation not found.",
+      "program_event": {
+        "first_school_year": "2025-26",
+        "kind": "operating",
+        "site_ids": [
+          "site_candidate-c08341f672f857ce8f3aa916d786bbc8"
+        ]
+      },
+      "reference_year": "2025-26",
+      "review_id": "f511b5bb-a678-4040-9aa0-041bf0c3f54c",
+      "reviewer": "ChatGPT (AI-assisted research)",
+      "school_id": "TX-S101910109",
+      "school_name": "PYBURN EL",
+      "selected_site_id": "site_candidate-c08341f672f857ce8f3aa916d786bbc8",
+      "source_locator": "2025–26 CNA, pp. 1, 6–7; 2023–24 CNA p.6",
+      "source_quote": "",
+      "source_school_year": "2025-26",
+      "supersedes_review_id": null
+    },
+    {
+      "changes": {
+        "delivery_structure": {
+          "site_ids": [
+            "site_candidate-4e3f547cf7ae5d4596be702bdc7e73af"
+          ],
+          "value": "strand"
+        },
+        "population_model": {
+          "site_ids": [
+            "site_candidate-4e3f547cf7ae5d4596be702bdc7e73af"
+          ],
+          "value": "one_way"
+        }
+      },
+      "coded_at": "2026-12-20T22:33:12.745Z",
+      "coding_method": "researcher_interpretation",
+      "disposition": "coded",
+      "evidence_url": "https://resources.finalsite.net/images/v1756224368/galenaparkisdcom/gncx65ingffg2ytjcymc/Campusimprovementplan.pdf#page=5",
+      "grade_scope": "elementary",
+      "notes": "Dated CNA identifies one-way DL as a specific program alongside other campus services, with 50.67% EB students. Strand inference; don't read the percentage as language allocation. The dated campus plan does not name the two languages explicitly; current district policy is not used to backdate pair. Exact K allocation not established.",
+      "program_event": {
+        "first_school_year": "2025-26",
+        "kind": "operating",
+        "site_ids": [
+          "site_candidate-4e3f547cf7ae5d4596be702bdc7e73af"
+        ]
+      },
+      "reference_year": "2025-26",
+      "review_id": "6b1b4851-f588-47a8-918d-65aa83dd60ce",
+      "reviewer": "ChatGPT (AI-assisted research)",
+      "school_id": "TX-S101910101",
+      "school_name": "CIMARRON EL",
+      "selected_site_id": "site_candidate-4e3f547cf7ae5d4596be702bdc7e73af",
+      "source_locator": "2025–26 CNA, pp. 1, 3, 5; board approved Aug 11 2025",
+      "source_quote": "",
+      "source_school_year": "2025-26",
+      "supersedes_review_id": null
+    },
+    {
+      "changes": {
+        "delivery_structure": {
+          "site_ids": [
+            "site_candidate-7e78df2da88f546d970f4ac772871340"
+          ],
+          "value": "strand"
+        },
+        "population_model": {
+          "site_ids": [
+            "site_candidate-7e78df2da88f546d970f4ac772871340"
+          ],
+          "value": "one_way"
+        }
+      },
+      "coded_at": "2026-12-20T22:33:12.745Z",
+      "coding_method": "researcher_interpretation",
+      "disposition": "coded",
+      "evidence_url": "https://resources.finalsite.net/images/v1756137797/galenaparkisdcom/ahhi7gttzw5se8b0vvvm/4GalenaParkElementarySchool.pdf#page=3",
+      "grade_scope": "elementary",
+      "notes": "Board-approved 2025–26 plan repeats K–5 one-way DL for EB students (p.3) and distinguishes DL students from mainstream English students (p.8), supporting strand classification. Some p.3 text is carried over from 2024–25; no independently dated 2025–26 operation event entered. Prior dated 2024–25 CIP confirms same delivery structure (https://www.galenaparkisd.com/cms/lib/TX02217083/Centricity/Domain/3524/Galena%20Park%20Elementary%20School%20-%202024-2025%20Campus%20Improvement%20Plan.pdf#page=3). K allocation unknown; no historical language pair extrapolation.",
+      "reference_year": "2025-26",
+      "review_id": "05c3117f-6496-4950-a2fe-81ee8c7c73ee",
+      "reviewer": "ChatGPT (AI-assisted research)",
+      "school_id": "TX-S101910104",
+      "school_name": "GALENA PARK EL",
+      "selected_site_id": "site_candidate-7e78df2da88f546d970f4ac772871340",
+      "source_locator": "2025–26 CNA pp. 1, 3, 5, 8; 2024–25 CIP p.3",
+      "source_quote": "",
+      "source_school_year": "2025-26",
+      "supersedes_review_id": null
+    },
+    {
+      "changes": {
+        "elementary_allocation_model": {
+          "kindergarten_partner_language_pct": 50,
+          "site_ids": [
+            "site_candidate-8f2ea9df80fa513194d94a9f18b7257b"
+          ],
+          "value": "50/50"
+        },
+        "instruction_languages": {
+          "site_ids": [
+            "site_candidate-8f2ea9df80fa513194d94a9f18b7257b"
+          ],
+          "value": [
+            "Spanish",
+            "English"
+          ]
+        },
+        "population_model": {
+          "site_ids": [
+            "site_candidate-8f2ea9df80fa513194d94a9f18b7257b"
+          ],
+          "value": "one_way"
+        }
+      },
+      "coded_at": "2026-12-20T22:33:12.745Z",
+      "coding_method": "researcher_interpretation",
+      "disposition": "coded",
+      "evidence_url": "https://resources.finalsite.net/images/v1762191688/galenaparkisdcom/ltc0aacsetthjosgnemc/SAMCampusImprovementPlan25-26.pdf#page=5",
+      "grade_scope": "K",
+      "notes": "2025–26 plan identifies the one-way Spanish/English 50/50 model using alternating language weeks for emergent bilingual pupils; primary classroom organization includes K. The campus's program-wide policy is used to infer the K ratio, not to claim measured K minutes. 64.7% bilingual enrollment supports already-entered strand. Add language, K-specific ratio, population and operation only.",
+      "program_event": {
+        "first_school_year": "2025-26",
+        "kind": "operating",
+        "site_ids": [
+          "site_candidate-8f2ea9df80fa513194d94a9f18b7257b"
+        ]
+      },
+      "reference_year": "2025-26",
+      "review_id": "4f796f2e-4019-4e2d-ae4f-630775f86441",
+      "reviewer": "ChatGPT (AI-assisted research)",
+      "school_id": "TX-S101910116",
+      "school_name": "SAM HOUSTON EL",
+      "selected_site_id": "site_candidate-8f2ea9df80fa513194d94a9f18b7257b",
+      "source_locator": "2025–26 campus CNA p.5, PK–2 class organization and EB program description",
+      "source_quote": "",
+      "source_school_year": "2025-26",
+      "supersedes_review_id": null
+    },
+    {
+      "changes": {
+        "delivery_structure": {
+          "site_ids": [
+            "site_candidate-64de8996eeb95d9ea350f1a39d380281"
+          ],
+          "value": "strand"
+        },
+        "population_model": {
+          "site_ids": [
+            "site_candidate-64de8996eeb95d9ea350f1a39d380281"
+          ],
+          "value": "one_way"
+        }
+      },
+      "coded_at": "2026-12-20T22:33:12.745Z",
+      "coding_method": "researcher_interpretation",
+      "disposition": "coded",
+      "evidence_url": "https://resources.finalsite.net/images/v1703783251/galenaparkisdcom/ta6gxhdk7tdvmwjdigfs/woodlandacreselem_2023-2024.pdf#page=2",
+      "grade_scope": "elementary",
+      "notes": "Board-approved CNA explicitly identifies a one-way DL program distinct from two-way immersion and other campus programs. This supports one-way strand; do not assign the two-way 80/20 schedule to one-way or infer historical instructional languages from the two-way schedule.",
+      "program_event": {
+        "first_school_year": "2023-24",
+        "kind": "operating",
+        "site_ids": [
+          "site_candidate-64de8996eeb95d9ea350f1a39d380281"
+        ]
+      },
+      "reference_year": "2023-24",
+      "review_id": "2c5f56ef-5e15-4b21-88b1-1a546400aa53",
+      "reviewer": "ChatGPT (AI-assisted research)",
+      "school_id": "TX-S101910110",
+      "school_name": "WOODLAND ACRES EL",
+      "selected_site_id": "site_candidate-64de8996eeb95d9ea350f1a39d380281",
+      "source_locator": "2023–24 CNA pp.1–2, 4",
+      "source_quote": "",
+      "source_school_year": "2023-24",
+      "supersedes_review_id": null
+    },
+    {
+      "changes": {
+        "delivery_structure": {
+          "site_ids": [
+            "site_candidate-fecd5150bc15505289918d324923fba9"
+          ],
+          "value": "strand"
+        },
+        "elementary_allocation_model": {
+          "kindergarten_partner_language_pct": 80,
+          "site_ids": [
+            "site_candidate-fecd5150bc15505289918d324923fba9"
+          ],
+          "value": "80/20"
+        },
+        "instruction_languages": {
+          "site_ids": [
+            "site_candidate-fecd5150bc15505289918d324923fba9"
+          ],
+          "value": [
+            "Spanish",
+            "English"
+          ]
+        },
+        "population_model": {
+          "site_ids": [
+            "site_candidate-fecd5150bc15505289918d324923fba9"
+          ],
+          "value": "two_way"
+        }
+      },
+      "coded_at": "2026-12-20T22:33:12.745Z",
+      "coding_method": "researcher_interpretation",
+      "disposition": "coded",
+      "evidence_url": "https://resources.finalsite.net/images/v1703783251/galenaparkisdcom/ta6gxhdk7tdvmwjdigfs/woodlandacreselem_2023-2024.pdf#page=4",
+      "grade_scope": "K",
+      "notes": "CNA establishes separate one-way and two-way strands, with the latter at 80/20 kindergarten, 70/30 first, 60/40 second and 50/50 third–fifth. Parent presentation explicitly identifies Spanish/English ordering and change from 2021–22: https://resources.finalsite.net/images/v1700771260/galenaparkisdcom/p0htqijtrtsydumbjsep/updated-22twijuntadepadres-spanish.pdf#page=6. Selective participation and separate programs support strand. K only numeric review.",
+      "program_event": {
+        "first_school_year": "2023-24",
+        "kind": "operating",
+        "site_ids": [
+          "site_candidate-fecd5150bc15505289918d324923fba9"
+        ]
+      },
+      "reference_year": "2023-24",
+      "review_id": "1e138974-61c3-4b8a-a1ec-b4cc7e890d9e",
+      "reviewer": "ChatGPT (AI-assisted research)",
+      "school_id": "TX-S101910110",
+      "school_name": "WOODLAND ACRES EL",
+      "selected_site_id": "site_candidate-fecd5150bc15505289918d324923fba9",
+      "source_locator": "2023–24 CNA pp. 2, 4; TWI parent slides 4, 6–9",
+      "source_quote": "",
+      "source_school_year": "2023-24",
+      "supersedes_review_id": null
+    },
+    {
+      "changes": {
+        "delivery_structure": {
+          "site_ids": [
+            "site_candidate-fecd5150bc15505289918d324923fba9"
+          ],
+          "value": "strand"
+        },
+        "instruction_languages": {
+          "site_ids": [
+            "site_candidate-fecd5150bc15505289918d324923fba9"
+          ],
+          "value": [
+            "Spanish",
+            "English"
+          ]
+        },
+        "population_model": {
+          "site_ids": [
+            "site_candidate-fecd5150bc15505289918d324923fba9"
+          ],
+          "value": "two_way"
+        }
+      },
+      "coded_at": "2026-12-20T22:33:12.745Z",
+      "coding_method": "researcher_interpretation",
+      "disposition": "coded",
+      "evidence_url": "https://resources.finalsite.net/images/v1771513997/galenaparkisdcom/zlnpkziosla9gaq8siy4/WAESTwo-WayImmersionProgram26Flyer.pdf#page=1",
+      "grade_scope": "elementary",
+      "notes": "Flyer published during 2025–26 describes existing two-way program for English and Spanish speakers and a March 2026 recruitment meeting for incoming kindergarteners. Supports operation and selective strand; no numerical allocation directly in this dated flyer, so no new 2025–26 K ratio. Dated 2023–24 CNA separately confirms two programs.",
+      "program_event": {
+        "first_school_year": "2025-26",
+        "kind": "operating",
+        "site_ids": [
+          "site_candidate-fecd5150bc15505289918d324923fba9"
+        ]
+      },
+      "reference_year": "2025-26",
+      "review_id": "088c0f81-9dd1-4127-bf26-a106297c114a",
+      "reviewer": "ChatGPT (AI-assisted research)",
+      "school_id": "TX-S101910110",
+      "school_name": "WOODLAND ACRES EL",
+      "selected_site_id": "site_candidate-fecd5150bc15505289918d324923fba9",
+      "source_locator": "March 4, 2026 kindergarten recruitment flyer; current program described",
+      "source_quote": "",
+      "source_school_year": "2025-26",
+      "supersedes_review_id": null
+    },
+    {
+      "changes": {
+        "population_model": {
+          "site_ids": [
+            "site_candidate-4e3f547cf7ae5d4596be702bdc7e73af"
+          ],
+          "value": "one_way"
+        }
+      },
+      "coded_at": "2026-12-20T22:33:12.745Z",
+      "coding_method": "researcher_interpretation",
+      "disposition": "coded",
+      "evidence_url": "https://cim.galenaparkisd.com/school-information",
+      "grade_scope": "elementary",
+      "notes": "Current campus information explicitly identifies the operating one-way DL program; contemporaneous district bilingual page confirms one-way Spanish/English PK–5 model (https://www.galenaparkisd.com/departments/curriculum-and-instruction/bilingualesl). Previous current structural coding retained. No K ratio confirmed.",
+      "program_event": {
+        "first_school_year": "2026-27",
+        "kind": "operating",
+        "site_ids": [
+          "site_candidate-4e3f547cf7ae5d4596be702bdc7e73af"
+        ]
+      },
+      "reference_year": "2026-27",
+      "review_id": "5a3bbdb3-aa88-490b-8df5-57783ba0c717",
+      "reviewer": "ChatGPT (AI-assisted research)",
+      "school_id": "TX-S101910101",
+      "school_name": "CIMARRON EL",
+      "selected_site_id": "site_candidate-4e3f547cf7ae5d4596be702bdc7e73af",
+      "source_locator": "Current campus information; present-tense programs and 2024–25 historical attendance",
+      "source_quote": "",
+      "source_school_year": null,
+      "supersedes_review_id": null
+    },
+    {
+      "changes": {
+        "population_model": {
+          "site_ids": [
+            "site_candidate-fecd5150bc15505289918d324923fba9"
+          ],
+          "value": "two_way"
+        }
+      },
+      "coded_at": "2026-12-20T22:33:12.745Z",
+      "coding_method": "researcher_interpretation",
+      "disposition": "coded",
+      "evidence_url": "https://waes.galenaparkisd.com/programs/two-way-immersion-program",
+      "grade_scope": "elementary",
+      "notes": "Current school site describes an operating two-way immersion program. Its March 2026 recruitment for incoming K at this campus (https://resources.finalsite.net/images/v1771513997/galenaparkisdcom/zlnpkziosla9gaq8siy4/WAESTwo-WayImmersionProgram26Flyer.pdf#page=1) corroborates continued offering for 2026–27. Prior 2026–27 80/20, language pair, and strand retained; do not apply this event to distinct one-way site.",
+      "program_event": {
+        "first_school_year": "2026-27",
+        "kind": "operating",
+        "site_ids": [
+          "site_candidate-fecd5150bc15505289918d324923fba9"
+        ]
+      },
+      "reference_year": "2026-27",
+      "review_id": "ab728ce1-6cd8-4eda-ad56-f3fe18636d83",
+      "reviewer": "ChatGPT (AI-assisted research)",
+      "school_id": "TX-S101910110",
+      "school_name": "WOODLAND ACRES EL",
+      "selected_site_id": "site_candidate-fecd5150bc15505289918d324923fba9",
+      "source_locator": "Current campus TWI page; dated incoming K recruitment March 4, 2026",
+      "source_quote": "",
+      "source_school_year": null,
+      "supersedes_review_id": null
+    }
+  ],
+  "submission": {
+    "github_actor": "bklawrence",
+    "hand_coded": true,
+    "issue_number": 299,
+    "issue_url": "https://github.com/bklawrence/dual-language-outcomes/issues/299",
+    "received_at": "2026-12-20T22:34:15.213445+00:00",
+    "submitted_at": "2026-12-20T22:33:23Z"
+  },
+  "version": 1
+}
