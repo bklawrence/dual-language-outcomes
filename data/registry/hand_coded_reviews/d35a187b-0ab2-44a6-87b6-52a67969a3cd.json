@@ -1,0 +1,136 @@
+{
+  "batch_id": "d35a187b-0ab2-44a6-87b6-52a67969a3cd",
+  "records": [
+    {
+      "changes": {
+        "delivery_structure": {
+          "site_ids": [
+            "site_candidate-e4ca959538c15340a869e3649dd913a2"
+          ],
+          "value": "strand"
+        },
+        "instruction_languages": {
+          "site_ids": [
+            "site_candidate-e4ca959538c15340a869e3649dd913a2"
+          ],
+          "value": [
+            "Spanish",
+            "English"
+          ]
+        },
+        "population_model": {
+          "site_ids": [
+            "site_candidate-e4ca959538c15340a869e3649dd913a2"
+          ],
+          "value": "two_way"
+        }
+      },
+      "coded_at": "2026-12-20T14:32:33.351Z",
+      "coding_method": "researcher_interpretation",
+      "disposition": "coded",
+      "evidence_url": "https://resources.finalsite.net/images/v1706557043/ccisdnet/vjv0fcfensjstamisw4h/DualLanguageMeetingDates-English.pdf#page=1",
+      "grade_scope": "K-5",
+      "notes": "District's dated 2025-26 enrollment flyer names C D LANDOLT EL and defines the program as two-way Spanish/English immersion. Application-based entry establishes strand. See district entry procedures https://www.ccisd.net/duallanguage. Keep separate one-way candidate. No allocation entered in this dated review.",
+      "program_event": {
+        "first_school_year": "2025-26",
+        "kind": "operating",
+        "site_ids": [
+          "site_candidate-e4ca959538c15340a869e3649dd913a2"
+        ]
+      },
+      "reference_year": "2025-26",
+      "review_id": "b8487a5d-9be0-4cc0-abe3-8e82fbeb6e65",
+      "reviewer": "ChatGPT (AI-assisted research)",
+      "school_id": "TX-S084910112",
+      "school_name": "C D LANDOLT EL",
+      "selected_site_id": "site_candidate-e4ca959538c15340a869e3649dd913a2",
+      "source_locator": "2025-26 dual language enrollment flyer; campus parent meeting roster",
+      "source_quote": "In addition to completing the application, attending a parent meeting is required",
+      "source_school_year": "2025-26",
+      "supersedes_review_id": null
+    },
+    {
+      "changes": {
+        "delivery_structure": {
+          "site_ids": [
+            "site_candidate-e4ca959538c15340a869e3649dd913a2"
+          ],
+          "value": "strand"
+        },
+        "elementary_allocation_model": {
+          "kindergarten_partner_language_pct": 80,
+          "site_ids": [
+            "site_candidate-e4ca959538c15340a869e3649dd913a2"
+          ],
+          "value": "80/20"
+        },
+        "instruction_languages": {
+          "site_ids": [
+            "site_candidate-e4ca959538c15340a869e3649dd913a2"
+          ],
+          "value": [
+            "Spanish",
+            "English"
+          ]
+        },
+        "population_model": {
+          "site_ids": [
+            "site_candidate-e4ca959538c15340a869e3649dd913a2"
+          ],
+          "value": "two_way"
+        }
+      },
+      "coded_at": "2026-12-20T14:32:33.351Z",
+      "coding_method": "researcher_interpretation",
+      "disposition": "coded",
+      "evidence_url": "https://resources.finalsite.net/images/v1706557825/ccisdnet/dypknonglzvppkojjhpx/LandoltDualLanguageBrochure.pdf#page=2",
+      "grade_scope": "K",
+      "notes": "Current district roster (https://www.ccisd.net/multilingual) confirms a distinct two-way Spanish-English strand, and dated 2026-27 recruitment flyer (https://resources.finalsite.net/images/v1765474412/ccisdnet/zawulxsoskjxqjzrbs1j/DualLanguage-English26-27.pdf#page=1) explicitly lists C D LANDOLT EL. Campus brochure is linked from the current program site (https://www.ccisd.net/duallanguage), describes 80/20 in the early elementary grades; interpret as published starting K model, not measured clock time.  Does not establish one-way allocation.",
+      "program_event": {
+        "first_school_year": "2025-26",
+        "kind": "operating",
+        "site_ids": [
+          "site_candidate-e4ca959538c15340a869e3649dd913a2"
+        ]
+      },
+      "reference_year": "2026-27",
+      "review_id": "321b2560-55d7-41e5-a491-390a0b53e4fa",
+      "reviewer": "ChatGPT (AI-assisted research)",
+      "school_id": "TX-S084910112",
+      "school_name": "C D LANDOLT EL",
+      "selected_site_id": "site_candidate-e4ca959538c15340a869e3649dd913a2",
+      "source_locator": "Campus dual language brochure PDF p.2; model and application",
+      "source_quote": "The Dual Language Program follows an 80/20 model",
+      "source_school_year": null,
+      "supersedes_review_id": null
+    },
+    {
+      "changes": {},
+      "coded_at": "2026-12-20T14:32:33.351Z",
+      "coding_method": "researcher_interpretation",
+      "disposition": "needs_review",
+      "evidence_url": "https://www.ccisd.net/multilingual",
+      "grade_scope": "6-8",
+      "notes": "Separate historical one-way candidate at CLEAR CREEK INT. Current district limits one-way to elementary PK-5 and explicitly lists two-way at this intermediate. No separate one-way continuation confirmed. Could be reporting former students or historic services; park without changing status or merging identities.",
+      "reference_year": "2026-27",
+      "review_id": "1d035c83-c2a5-4d4a-841d-01cc187932b4",
+      "reviewer": "ChatGPT (AI-assisted research)",
+      "school_id": "TX-S084910051",
+      "school_name": "CLEAR CREEK INT",
+      "selected_site_id": "site_candidate-ea9ed916aed3587ca2e06d0c6ffc6ae8",
+      "source_locator": "Dual Language > two-way intermediate roster; one-way PK-5",
+      "source_quote": "Clear Creek ISD offers dual language one-way in PK-5 and dual language two-way in K-8.",
+      "source_school_year": null,
+      "supersedes_review_id": null
+    }
+  ],
+  "submission": {
+    "github_actor": "bklawrence",
+    "hand_coded": true,
+    "issue_number": 270,
+    "issue_url": "https://github.com/bklawrence/dual-language-outcomes/issues/270",
+    "received_at": "2026-12-20T14:35:08.669155+00:00",
+    "submitted_at": "2026-12-20T14:33:15Z"
+  },
+  "version": 1
+}

@@ -1,0 +1,472 @@
+{
+  "batch_id": "3ad753aa-a025-4b06-9272-446f79caa164",
+  "records": [
+    {
+      "changes": {},
+      "coded_at": "2026-12-20T14:32:33.351Z",
+      "coding_method": "researcher_interpretation",
+      "disposition": "needs_review",
+      "evidence_url": "https://www.ccisd.net/multilingual",
+      "grade_scope": "6-8",
+      "notes": "Separate historical one-way candidate at BAYSIDE INT. Current district limits one-way to elementary PK-5 and explicitly lists two-way at this intermediate. No separate one-way continuation confirmed. Could be reporting former students or historic services; park without changing status or merging identities.",
+      "reference_year": "2026-27",
+      "review_id": "59ba8d47-9bff-493b-ad48-34e689791685",
+      "reviewer": "ChatGPT (AI-assisted research)",
+      "school_id": "TX-S084910050",
+      "school_name": "BAYSIDE INT",
+      "selected_site_id": "site_candidate-8d3c135ab85b5fa4a2a47560d21a0f19",
+      "source_locator": "Dual Language > two-way intermediate roster; one-way PK-5",
+      "source_quote": "Clear Creek ISD offers dual language one-way in PK-5 and dual language two-way in K-8.",
+      "source_school_year": null,
+      "supersedes_review_id": null
+    },
+    {
+      "changes": {
+        "delivery_structure": {
+          "site_ids": [
+            "site_candidate-c1b1f0fd1a795cd8b5ceccbf00a163f5"
+          ],
+          "value": "strand"
+        },
+        "instruction_languages": {
+          "site_ids": [
+            "site_candidate-c1b1f0fd1a795cd8b5ceccbf00a163f5"
+          ],
+          "value": [
+            "Spanish",
+            "English"
+          ]
+        },
+        "population_model": {
+          "site_ids": [
+            "site_candidate-c1b1f0fd1a795cd8b5ceccbf00a163f5"
+          ],
+          "value": "two_way"
+        }
+      },
+      "coded_at": "2026-12-20T14:32:33.351Z",
+      "coding_method": "researcher_interpretation",
+      "disposition": "coded",
+      "evidence_url": "https://resources.finalsite.net/images/v1706557043/ccisdnet/vjv0fcfensjstamisw4h/DualLanguageMeetingDates-English.pdf#page=1",
+      "grade_scope": "K-5",
+      "notes": "District's dated 2025-26 enrollment flyer names MARGARET S MCWHIRTER EL and defines the program as two-way Spanish/English immersion. Application-based entry establishes strand. See district entry procedures https://www.ccisd.net/duallanguage. Keep separate one-way candidate. No allocation entered in this dated review.",
+      "program_event": {
+        "first_school_year": "2025-26",
+        "kind": "operating",
+        "site_ids": [
+          "site_candidate-c1b1f0fd1a795cd8b5ceccbf00a163f5"
+        ]
+      },
+      "reference_year": "2025-26",
+      "review_id": "f17c39ee-11d3-40a6-a354-e5a3e65b47fc",
+      "reviewer": "ChatGPT (AI-assisted research)",
+      "school_id": "TX-S084910107",
+      "school_name": "MARGARET S MCWHIRTER EL",
+      "selected_site_id": "site_candidate-c1b1f0fd1a795cd8b5ceccbf00a163f5",
+      "source_locator": "2025-26 dual language enrollment flyer; campus parent meeting roster",
+      "source_quote": "In addition to completing the application, attending a parent meeting is required",
+      "source_school_year": "2025-26",
+      "supersedes_review_id": null
+    },
+    {
+      "changes": {
+        "delivery_structure": {
+          "site_ids": [
+            "site_candidate-c1b1f0fd1a795cd8b5ceccbf00a163f5"
+          ],
+          "value": "strand"
+        },
+        "elementary_allocation_model": {
+          "kindergarten_partner_language_pct": 80,
+          "site_ids": [
+            "site_candidate-c1b1f0fd1a795cd8b5ceccbf00a163f5"
+          ],
+          "value": "80/20"
+        },
+        "instruction_languages": {
+          "site_ids": [
+            "site_candidate-c1b1f0fd1a795cd8b5ceccbf00a163f5"
+          ],
+          "value": [
+            "Spanish",
+            "English"
+          ]
+        },
+        "population_model": {
+          "site_ids": [
+            "site_candidate-c1b1f0fd1a795cd8b5ceccbf00a163f5"
+          ],
+          "value": "two_way"
+        }
+      },
+      "coded_at": "2026-12-20T14:32:33.351Z",
+      "coding_method": "researcher_interpretation",
+      "disposition": "coded",
+      "evidence_url": "https://resources.finalsite.net/images/v1738354493/ccisdnet/lpl0v8nbr3akvgueqksz/McWhirterDualLanguageBro.pdf#page=2",
+      "grade_scope": "K",
+      "notes": "Current district roster (https://www.ccisd.net/multilingual) confirms a distinct two-way Spanish-English strand, and dated 2026-27 recruitment flyer (https://resources.finalsite.net/images/v1765474412/ccisdnet/zawulxsoskjxqjzrbs1j/DualLanguage-English26-27.pdf#page=1) explicitly lists MARGARET S MCWHIRTER EL. Campus brochure is linked from the current program site (https://www.ccisd.net/duallanguage), describes 80/20 in the early elementary grades; interpret as published starting K model, not measured clock time. Brochure's old 24-25 application date is retained as a caveat; schedule itself is still publicly linked.  Does not establish one-way allocation.",
+      "program_event": {
+        "first_school_year": "2025-26",
+        "kind": "operating",
+        "site_ids": [
+          "site_candidate-c1b1f0fd1a795cd8b5ceccbf00a163f5"
+        ]
+      },
+      "reference_year": "2026-27",
+      "review_id": "9f5e5fb0-1062-430d-8c6e-1b4a0897b479",
+      "reviewer": "ChatGPT (AI-assisted research)",
+      "school_id": "TX-S084910107",
+      "school_name": "MARGARET S MCWHIRTER EL",
+      "selected_site_id": "site_candidate-c1b1f0fd1a795cd8b5ceccbf00a163f5",
+      "source_locator": "Campus dual language brochure PDF p.2; model and application",
+      "source_quote": "K-2nd 80% Spanish 20% English Instruction",
+      "source_school_year": null,
+      "supersedes_review_id": null
+    },
+    {
+      "changes": {
+        "delivery_structure": {
+          "site_ids": [
+            "site_candidate-c77992db8d2c55d3bcae52cc43280816"
+          ],
+          "value": "strand"
+        },
+        "instruction_languages": {
+          "site_ids": [
+            "site_candidate-c77992db8d2c55d3bcae52cc43280816"
+          ],
+          "value": [
+            "Spanish",
+            "English"
+          ]
+        },
+        "population_model": {
+          "site_ids": [
+            "site_candidate-c77992db8d2c55d3bcae52cc43280816"
+          ],
+          "value": "two_way"
+        }
+      },
+      "coded_at": "2026-12-20T14:32:33.351Z",
+      "coding_method": "researcher_interpretation",
+      "disposition": "coded",
+      "evidence_url": "https://resources.finalsite.net/images/v1706557043/ccisdnet/vjv0fcfensjstamisw4h/DualLanguageMeetingDates-English.pdf#page=1",
+      "grade_scope": "K-5",
+      "notes": "District's dated 2025-26 enrollment flyer names BROOKWOOD EL and defines the program as two-way Spanish/English immersion. Application-based entry establishes strand. See district entry procedures https://www.ccisd.net/duallanguage. Keep separate one-way candidate. No allocation entered in this dated review.",
+      "program_event": {
+        "first_school_year": "2025-26",
+        "kind": "operating",
+        "site_ids": [
+          "site_candidate-c77992db8d2c55d3bcae52cc43280816"
+        ]
+      },
+      "reference_year": "2025-26",
+      "review_id": "4e57893d-35b0-4369-abc7-4898a0c2296e",
+      "reviewer": "ChatGPT (AI-assisted research)",
+      "school_id": "TX-S084910118",
+      "school_name": "BROOKWOOD EL",
+      "selected_site_id": "site_candidate-c77992db8d2c55d3bcae52cc43280816",
+      "source_locator": "2025-26 dual language enrollment flyer; campus parent meeting roster",
+      "source_quote": "In addition to completing the application, attending a parent meeting is required",
+      "source_school_year": "2025-26",
+      "supersedes_review_id": null
+    },
+    {
+      "changes": {
+        "delivery_structure": {
+          "site_ids": [
+            "site_candidate-c77992db8d2c55d3bcae52cc43280816"
+          ],
+          "value": "strand"
+        },
+        "instruction_languages": {
+          "site_ids": [
+            "site_candidate-c77992db8d2c55d3bcae52cc43280816"
+          ],
+          "value": [
+            "Spanish",
+            "English"
+          ]
+        },
+        "population_model": {
+          "site_ids": [
+            "site_candidate-c77992db8d2c55d3bcae52cc43280816"
+          ],
+          "value": "two_way"
+        }
+      },
+      "coded_at": "2026-12-20T14:32:33.351Z",
+      "coding_method": "researcher_interpretation",
+      "disposition": "coded",
+      "evidence_url": "https://resources.finalsite.net/images/v1765474412/ccisdnet/zawulxsoskjxqjzrbs1j/DualLanguage-English26-27.pdf#page=1",
+      "grade_scope": "K-5",
+      "notes": "Current district roster (https://www.ccisd.net/multilingual) confirms a distinct two-way Spanish-English strand, and dated 2026-27 recruitment flyer (https://resources.finalsite.net/images/v1765474412/ccisdnet/zawulxsoskjxqjzrbs1j/DualLanguage-English26-27.pdf#page=1) explicitly lists BROOKWOOD EL. Campus brochure describes subjects but not exact K language percentages; no numerical model inferred. Does not establish one-way allocation.",
+      "program_event": {
+        "first_school_year": "2025-26",
+        "kind": "operating",
+        "site_ids": [
+          "site_candidate-c77992db8d2c55d3bcae52cc43280816"
+        ]
+      },
+      "reference_year": "2026-27",
+      "review_id": "569092e5-83b7-456b-9b8f-f8162fba3111",
+      "reviewer": "ChatGPT (AI-assisted research)",
+      "school_id": "TX-S084910118",
+      "school_name": "BROOKWOOD EL",
+      "selected_site_id": "site_candidate-c77992db8d2c55d3bcae52cc43280816",
+      "source_locator": "2026-27 Dual Language Program; parent meeting campus roster",
+      "source_quote": "In addition to completing the application, attending a parent meeting is required",
+      "source_school_year": "2026-27",
+      "supersedes_review_id": null
+    },
+    {
+      "changes": {
+        "delivery_structure": {
+          "site_ids": [
+            "site_candidate-c92fe67548e2589b91bfe56d103bbccc"
+          ],
+          "value": "strand"
+        },
+        "instruction_languages": {
+          "site_ids": [
+            "site_candidate-c92fe67548e2589b91bfe56d103bbccc"
+          ],
+          "value": [
+            "Spanish",
+            "English"
+          ]
+        },
+        "population_model": {
+          "site_ids": [
+            "site_candidate-c92fe67548e2589b91bfe56d103bbccc"
+          ],
+          "value": "one_way"
+        }
+      },
+      "coded_at": "2026-12-20T14:32:33.351Z",
+      "coding_method": "researcher_interpretation",
+      "disposition": "coded",
+      "evidence_url": "https://www.ccisd.net/multilingual",
+      "grade_scope": "PK-5",
+      "notes": "Current official roster specifically identifies LEAGUE CITY EL as a host of both PK-5 one-way and K-8 two-way; one-way restricted to Spanish-speaking EB students and is therefore strand. Retain separate identity. Undated current page reviewed for 2026-27; no numerical K allocation for one-way, and two-way brochure ratios must not be transferred.",
+      "program_event": {
+        "first_school_year": "2026-27",
+        "kind": "operating",
+        "site_ids": [
+          "site_candidate-c92fe67548e2589b91bfe56d103bbccc"
+        ]
+      },
+      "reference_year": "2026-27",
+      "review_id": "07113c14-dc2a-4cb1-8f3f-42d5be78f69d",
+      "reviewer": "ChatGPT (AI-assisted research)",
+      "school_id": "TX-S084910103",
+      "school_name": "LEAGUE CITY EL",
+      "selected_site_id": "site_candidate-c92fe67548e2589b91bfe56d103bbccc",
+      "source_locator": "Dual Language > Dual language one-way and two-way are available at five elementary schools",
+      "source_quote": "All students in the one-way model are Spanish-speaking emergent bilinguals",
+      "source_school_year": null,
+      "supersedes_review_id": null
+    },
+    {
+      "changes": {
+        "delivery_structure": {
+          "site_ids": [
+            "site_candidate-ccfb89e787b95a9ba71851d090b45694"
+          ],
+          "value": "strand"
+        },
+        "instruction_languages": {
+          "site_ids": [
+            "site_candidate-ccfb89e787b95a9ba71851d090b45694"
+          ],
+          "value": [
+            "Spanish",
+            "English"
+          ]
+        },
+        "population_model": {
+          "site_ids": [
+            "site_candidate-ccfb89e787b95a9ba71851d090b45694"
+          ],
+          "value": "two_way"
+        }
+      },
+      "coded_at": "2026-12-20T14:32:33.351Z",
+      "coding_method": "researcher_interpretation",
+      "disposition": "coded",
+      "evidence_url": "https://resources.finalsite.net/images/v1706557660/ccisdnet/owpevgmc8depjvtd452i/InformationpacketforDualLanguage24-25ENG-SP.pdf#page=2",
+      "grade_scope": "6-8",
+      "notes": "District's 2024-25 two-way information packet explicitly lists CLEAR CREEK INT in grades 6-8. It is a continuation of application-based elementary dual language; code strand. No allocation for secondary.",
+      "program_event": {
+        "first_school_year": "2024-25",
+        "kind": "operating",
+        "site_ids": [
+          "site_candidate-ccfb89e787b95a9ba71851d090b45694"
+        ]
+      },
+      "reference_year": "2024-25",
+      "review_id": "3a982458-2683-4393-b197-8130f7b88d5a",
+      "reviewer": "ChatGPT (AI-assisted research)",
+      "school_id": "TX-S084910051",
+      "school_name": "CLEAR CREEK INT",
+      "selected_site_id": "site_candidate-ccfb89e787b95a9ba71851d090b45694",
+      "source_locator": "2024-25 information packet p.2 > Grade Levels Included in the Program",
+      "source_quote": "Grade Levels Included in the Program",
+      "source_school_year": "2024-25",
+      "supersedes_review_id": null
+    },
+    {
+      "changes": {
+        "delivery_structure": {
+          "site_ids": [
+            "site_candidate-ccfb89e787b95a9ba71851d090b45694"
+          ],
+          "value": "strand"
+        },
+        "instruction_languages": {
+          "site_ids": [
+            "site_candidate-ccfb89e787b95a9ba71851d090b45694"
+          ],
+          "value": [
+            "Spanish",
+            "English"
+          ]
+        },
+        "population_model": {
+          "site_ids": [
+            "site_candidate-ccfb89e787b95a9ba71851d090b45694"
+          ],
+          "value": "two_way"
+        }
+      },
+      "coded_at": "2026-12-20T14:32:33.351Z",
+      "coding_method": "researcher_interpretation",
+      "disposition": "coded",
+      "evidence_url": "https://www.ccisd.net/multilingual",
+      "grade_scope": "6-8",
+      "notes": "Current district multilingual and dedicated two-way pages (https://www.ccisd.net/duallanguage) explicitly list CLEAR CREEK INT; continuation of application-based pathway, strand. 2024-25 information packet (https://resources.finalsite.net/images/v1706557660/ccisdnet/owpevgmc8depjvtd452i/InformationpacketforDualLanguage24-25ENG-SP.pdf#page=2) also listed all three. General handbook (https://resources.finalsite.net/images/v1711978447/ccisdnet/kdubd04miwesifawnzvs/CCISDStudentHandbook.pdf#page=73) refers to one intermediate campus for EB linguistic services, so do not use this for an exact intervening year or to infer one-way operation. No secondary allocation.",
+      "program_event": {
+        "first_school_year": "2026-27",
+        "kind": "operating",
+        "site_ids": [
+          "site_candidate-ccfb89e787b95a9ba71851d090b45694"
+        ]
+      },
+      "reference_year": "2026-27",
+      "review_id": "d31b39ee-d8b0-435a-861c-626729db909c",
+      "reviewer": "ChatGPT (AI-assisted research)",
+      "school_id": "TX-S084910051",
+      "school_name": "CLEAR CREEK INT",
+      "selected_site_id": "site_candidate-ccfb89e787b95a9ba71851d090b45694",
+      "source_locator": "Dual language two-way is available at three intermediate schools",
+      "source_quote": "Dual language two-way is available at three intermediate schools",
+      "source_school_year": null,
+      "supersedes_review_id": null
+    },
+    {
+      "changes": {
+        "delivery_structure": {
+          "site_ids": [
+            "site_candidate-d76a8abebe575d54b7723902147d8659"
+          ],
+          "value": "strand"
+        },
+        "instruction_languages": {
+          "site_ids": [
+            "site_candidate-d76a8abebe575d54b7723902147d8659"
+          ],
+          "value": [
+            "Spanish",
+            "English"
+          ]
+        },
+        "population_model": {
+          "site_ids": [
+            "site_candidate-d76a8abebe575d54b7723902147d8659"
+          ],
+          "value": "one_way"
+        }
+      },
+      "coded_at": "2026-12-20T14:32:33.351Z",
+      "coding_method": "researcher_interpretation",
+      "disposition": "coded",
+      "evidence_url": "https://www.ccisd.net/multilingual",
+      "grade_scope": "PK-5",
+      "notes": "Current official roster specifically identifies LAVACE STEWART EL as a host of both PK-5 one-way and K-8 two-way; one-way restricted to Spanish-speaking EB students and is therefore strand. Retain separate identity. Undated current page reviewed for 2026-27; no numerical K allocation for one-way, and two-way brochure ratios must not be transferred.",
+      "program_event": {
+        "first_school_year": "2026-27",
+        "kind": "operating",
+        "site_ids": [
+          "site_candidate-d76a8abebe575d54b7723902147d8659"
+        ]
+      },
+      "reference_year": "2026-27",
+      "review_id": "ca7c220b-8095-4190-9848-87dcfac83eea",
+      "reviewer": "ChatGPT (AI-assisted research)",
+      "school_id": "TX-S084910106",
+      "school_name": "LAVACE STEWART EL",
+      "selected_site_id": "site_candidate-d76a8abebe575d54b7723902147d8659",
+      "source_locator": "Dual Language > Dual language one-way and two-way are available at five elementary schools",
+      "source_quote": "All students in the one-way model are Spanish-speaking emergent bilinguals",
+      "source_school_year": null,
+      "supersedes_review_id": null
+    },
+    {
+      "changes": {
+        "delivery_structure": {
+          "site_ids": [
+            "site_candidate-de25fee02d555a39bccdd64c02859cd9"
+          ],
+          "value": "strand"
+        },
+        "instruction_languages": {
+          "site_ids": [
+            "site_candidate-de25fee02d555a39bccdd64c02859cd9"
+          ],
+          "value": [
+            "Spanish",
+            "English"
+          ]
+        },
+        "population_model": {
+          "site_ids": [
+            "site_candidate-de25fee02d555a39bccdd64c02859cd9"
+          ],
+          "value": "one_way"
+        }
+      },
+      "coded_at": "2026-12-20T14:32:33.351Z",
+      "coding_method": "researcher_interpretation",
+      "disposition": "coded",
+      "evidence_url": "https://www.ccisd.net/multilingual",
+      "grade_scope": "PK-5",
+      "notes": "Current official roster specifically identifies MARGARET S MCWHIRTER EL as a host of both PK-5 one-way and K-8 two-way; one-way restricted to Spanish-speaking EB students and is therefore strand. Retain separate identity. Undated current page reviewed for 2026-27; no numerical K allocation for one-way, and two-way brochure ratios must not be transferred.",
+      "program_event": {
+        "first_school_year": "2026-27",
+        "kind": "operating",
+        "site_ids": [
+          "site_candidate-de25fee02d555a39bccdd64c02859cd9"
+        ]
+      },
+      "reference_year": "2026-27",
+      "review_id": "da8bf007-100c-45ed-b7a8-eb0d3ef3bb7a",
+      "reviewer": "ChatGPT (AI-assisted research)",
+      "school_id": "TX-S084910107",
+      "school_name": "MARGARET S MCWHIRTER EL",
+      "selected_site_id": "site_candidate-de25fee02d555a39bccdd64c02859cd9",
+      "source_locator": "Dual Language > Dual language one-way and two-way are available at five elementary schools",
+      "source_quote": "All students in the one-way model are Spanish-speaking emergent bilinguals",
+      "source_school_year": null,
+      "supersedes_review_id": null
+    }
+  ],
+  "submission": {
+    "github_actor": "bklawrence",
+    "hand_coded": true,
+    "issue_number": 268,
+    "issue_url": "https://github.com/bklawrence/dual-language-outcomes/issues/268",
+    "received_at": "2026-12-20T14:35:10.970401+00:00",
+    "submitted_at": "2026-12-20T14:33:06Z"
+  },
+  "version": 1
+}
