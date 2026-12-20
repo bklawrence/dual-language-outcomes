@@ -1,0 +1,473 @@
+{
+  "batch_id": "9465bac4-10ec-413a-91c2-3dca8ac0372e",
+  "records": [
+    {
+      "changes": {
+        "delivery_structure": {
+          "site_ids": [
+            "site_candidate-176f6cb25a8250a5a2e0c905840ef271"
+          ],
+          "value": "strand"
+        },
+        "elementary_allocation_model": {
+          "kindergarten_partner_language_pct": 90,
+          "site_ids": [
+            "site_candidate-176f6cb25a8250a5a2e0c905840ef271"
+          ],
+          "value": "90/10"
+        },
+        "instruction_languages": {
+          "site_ids": [
+            "site_candidate-176f6cb25a8250a5a2e0c905840ef271"
+          ],
+          "value": [
+            "Spanish",
+            "English"
+          ]
+        },
+        "population_model": {
+          "site_ids": [
+            "site_candidate-176f6cb25a8250a5a2e0c905840ef271"
+          ],
+          "value": "one_way"
+        }
+      },
+      "coded_at": "2026-12-20T17:02:40.130Z",
+      "coding_method": "researcher_interpretation",
+      "disposition": "coded",
+      "evidence_url": "https://swagit-attachments.granicus.com/uploads/video/agenda_file/412751/ROUND_ROCK_INDEPENDENT_SCHOOL_DISTRICT_BOARD_OF_TRUSTEES_REGULAR_BOARD_MEETING_-_Dec_15_2026_-_Agenda.pdf#page=14",
+      "grade_scope": "K",
+      "notes": "Dated board table names campus and both models, with EB/Bil and Non-EB/Bil program enrollment by grade. Existing one_way candidate matches board's program label; labels do not imply distinct classrooms. District bilingual education page (https://hopewell.roundrockisd.org/o/rrisd/page/bilingual-education) states districtwide 90:10 early-grade Spanish immersion, transitioning to 50/50 by grade 3; selective DL application and lottery, EB feeder patterns, and limited DL enrollment support strand. Corroborating dated district teacher recruitment July 16 2026: https://careercenter.tasanet.org/job_listing.php?id=164988. Only 2026-27 operation is assigned.",
+      "program_event": {
+        "first_school_year": "2026-27",
+        "kind": "operating",
+        "site_ids": [
+          "site_candidate-176f6cb25a8250a5a2e0c905840ef271"
+        ]
+      },
+      "reference_year": "2026-27",
+      "review_id": "47281cfc-7095-4b53-a319-1d26825f8f35",
+      "reviewer": "ChatGPT (AI-assisted research)",
+      "school_id": "TX-S246909118",
+      "school_name": "BLUEBONNET EL",
+      "selected_site_id": "site_candidate-176f6cb25a8250a5a2e0c905840ef271",
+      "source_locator": "December 15, 2026 board meeting, F4: 2026-27 EB, ESL and DL Totals by Campus, PDF p. 14; district Bilingual Education (linked in notes).",
+      "source_quote": "One - Way: Pk - 5th; Two - Way: K - 5th",
+      "source_school_year": "2026-27",
+      "supersedes_review_id": null
+    },
+    {
+      "changes": {
+        "delivery_structure": {
+          "site_ids": [
+            "site_candidate-18767b8ac068534bbd7cd005cad7f750"
+          ],
+          "value": "strand"
+        },
+        "elementary_allocation_model": {
+          "kindergarten_partner_language_pct": 90,
+          "site_ids": [
+            "site_candidate-18767b8ac068534bbd7cd005cad7f750"
+          ],
+          "value": "90/10"
+        },
+        "instruction_languages": {
+          "site_ids": [
+            "site_candidate-18767b8ac068534bbd7cd005cad7f750"
+          ],
+          "value": [
+            "Spanish",
+            "English"
+          ]
+        },
+        "population_model": {
+          "site_ids": [
+            "site_candidate-18767b8ac068534bbd7cd005cad7f750"
+          ],
+          "value": "two_way"
+        }
+      },
+      "coded_at": "2026-12-20T17:02:40.131Z",
+      "coding_method": "researcher_interpretation",
+      "disposition": "coded",
+      "evidence_url": "https://swagit-attachments.granicus.com/uploads/video/agenda_file/412751/ROUND_ROCK_INDEPENDENT_SCHOOL_DISTRICT_BOARD_OF_TRUSTEES_REGULAR_BOARD_MEETING_-_Dec_15_2026_-_Agenda.pdf#page=15",
+      "grade_scope": "K",
+      "notes": "Dated board table names campus and both models, with EB/Bil and Non-EB/Bil program enrollment by grade. Existing two_way candidate matches board's program label; labels do not imply distinct classrooms. District bilingual education page (https://hopewell.roundrockisd.org/o/rrisd/page/bilingual-education) states districtwide 90:10 early-grade Spanish immersion, transitioning to 50/50 by grade 3; selective DL application and lottery, EB feeder patterns, and limited DL enrollment support strand. Corroborating dated district teacher recruitment July 16 2026: https://careercenter.tasanet.org/job_listing.php?id=164988. Only 2026-27 operation is assigned.",
+      "program_event": {
+        "first_school_year": "2026-27",
+        "kind": "operating",
+        "site_ids": [
+          "site_candidate-18767b8ac068534bbd7cd005cad7f750"
+        ]
+      },
+      "reference_year": "2026-27",
+      "review_id": "8df29e15-54c6-4ea9-bbca-3d246cc1ed92",
+      "reviewer": "ChatGPT (AI-assisted research)",
+      "school_id": "TX-S246909137",
+      "school_name": "UNION HILL EL",
+      "selected_site_id": "site_candidate-18767b8ac068534bbd7cd005cad7f750",
+      "source_locator": "December 15, 2026 board meeting, F4: 2026-27 EB, ESL and DL Totals by Campus, PDF p. 15; district Bilingual Education (linked in notes).",
+      "source_quote": "One - Way: Pk - 5th; Two - Way: K - 5th",
+      "source_school_year": "2026-27",
+      "supersedes_review_id": null
+    },
+    {
+      "changes": {
+        "delivery_structure": {
+          "site_ids": [
+            "site_candidate-2c0fd24e3fa05575958cef2bc1e00fa2"
+          ],
+          "value": "strand"
+        },
+        "elementary_allocation_model": {
+          "kindergarten_partner_language_pct": 90,
+          "site_ids": [
+            "site_candidate-2c0fd24e3fa05575958cef2bc1e00fa2"
+          ],
+          "value": "90/10"
+        },
+        "instruction_languages": {
+          "site_ids": [
+            "site_candidate-2c0fd24e3fa05575958cef2bc1e00fa2"
+          ],
+          "value": [
+            "Spanish",
+            "English"
+          ]
+        },
+        "population_model": {
+          "site_ids": [
+            "site_candidate-2c0fd24e3fa05575958cef2bc1e00fa2"
+          ],
+          "value": "two_way"
+        }
+      },
+      "coded_at": "2026-12-20T17:02:40.131Z",
+      "coding_method": "researcher_interpretation",
+      "disposition": "coded",
+      "evidence_url": "https://swagit-attachments.granicus.com/uploads/video/agenda_file/412751/ROUND_ROCK_INDEPENDENT_SCHOOL_DISTRICT_BOARD_OF_TRUSTEES_REGULAR_BOARD_MEETING_-_Dec_15_2026_-_Agenda.pdf#page=15",
+      "grade_scope": "K",
+      "notes": "Dated board table names campus and both models, with EB/Bil and Non-EB/Bil program enrollment by grade. Existing two_way candidate matches board's program label; labels do not imply distinct classrooms. District bilingual education page (https://hopewell.roundrockisd.org/o/rrisd/page/bilingual-education) states districtwide 90:10 early-grade Spanish immersion, transitioning to 50/50 by grade 3; selective DL application and lottery, EB feeder patterns, and limited DL enrollment support strand. Corroborating dated district teacher recruitment July 16 2026: https://careercenter.tasanet.org/job_listing.php?id=164988. Only 2026-27 operation is assigned.",
+      "program_event": {
+        "first_school_year": "2026-27",
+        "kind": "operating",
+        "site_ids": [
+          "site_candidate-2c0fd24e3fa05575958cef2bc1e00fa2"
+        ]
+      },
+      "reference_year": "2026-27",
+      "review_id": "a2fdad73-6eca-47e4-8be4-3661cf67b8da",
+      "reviewer": "ChatGPT (AI-assisted research)",
+      "school_id": "TX-S246909115",
+      "school_name": "WELLS BRANCH EL",
+      "selected_site_id": "site_candidate-2c0fd24e3fa05575958cef2bc1e00fa2",
+      "source_locator": "December 15, 2026 board meeting, F4: 2026-27 EB, ESL and DL Totals by Campus, PDF p. 15; district Bilingual Education (linked in notes).",
+      "source_quote": "One - Way: Pk - 5th; Two - Way: K - 5th",
+      "source_school_year": "2026-27",
+      "supersedes_review_id": null
+    },
+    {
+      "changes": {
+        "delivery_structure": {
+          "site_ids": [
+            "site_candidate-3a8568eceb9c5f25938ca37fe87c586e"
+          ],
+          "value": "strand"
+        },
+        "elementary_allocation_model": {
+          "kindergarten_partner_language_pct": 90,
+          "site_ids": [
+            "site_candidate-3a8568eceb9c5f25938ca37fe87c586e"
+          ],
+          "value": "90/10"
+        },
+        "instruction_languages": {
+          "site_ids": [
+            "site_candidate-3a8568eceb9c5f25938ca37fe87c586e"
+          ],
+          "value": [
+            "Spanish",
+            "English"
+          ]
+        },
+        "population_model": {
+          "site_ids": [
+            "site_candidate-3a8568eceb9c5f25938ca37fe87c586e"
+          ],
+          "value": "two_way"
+        }
+      },
+      "coded_at": "2026-12-20T17:02:40.131Z",
+      "coding_method": "researcher_interpretation",
+      "disposition": "coded",
+      "evidence_url": "https://swagit-attachments.granicus.com/uploads/video/agenda_file/412751/ROUND_ROCK_INDEPENDENT_SCHOOL_DISTRICT_BOARD_OF_TRUSTEES_REGULAR_BOARD_MEETING_-_Dec_15_2026_-_Agenda.pdf#page=14",
+      "grade_scope": "K",
+      "notes": "Dated board table names campus and both models, with EB/Bil and Non-EB/Bil program enrollment by grade. Existing two_way candidate matches board's program label; labels do not imply distinct classrooms. District bilingual education page (https://hopewell.roundrockisd.org/o/rrisd/page/bilingual-education) states districtwide 90:10 early-grade Spanish immersion, transitioning to 50/50 by grade 3; selective DL application and lottery, EB feeder patterns, and limited DL enrollment support strand. Corroborating dated district teacher recruitment July 16 2026: https://careercenter.tasanet.org/job_listing.php?id=164988. Only 2026-27 operation is assigned.",
+      "program_event": {
+        "first_school_year": "2026-27",
+        "kind": "operating",
+        "site_ids": [
+          "site_candidate-3a8568eceb9c5f25938ca37fe87c586e"
+        ]
+      },
+      "reference_year": "2026-27",
+      "review_id": "71efc97c-c384-473f-9596-813b4af11a41",
+      "reviewer": "ChatGPT (AI-assisted research)",
+      "school_id": "TX-S246909101",
+      "school_name": "CLAUDE BERKMAN EL",
+      "selected_site_id": "site_candidate-3a8568eceb9c5f25938ca37fe87c586e",
+      "source_locator": "December 15, 2026 board meeting, F4: 2026-27 EB, ESL and DL Totals by Campus, PDF p. 14; district Bilingual Education (linked in notes).",
+      "source_quote": "One - Way: Pk - 5th; Two - Way: K - 5th",
+      "source_school_year": "2026-27",
+      "supersedes_review_id": null
+    },
+    {
+      "changes": {
+        "delivery_structure": {
+          "site_ids": [
+            "site_candidate-4190f9ce65ca53819617677724d992ff"
+          ],
+          "value": "strand"
+        },
+        "elementary_allocation_model": {
+          "kindergarten_partner_language_pct": 90,
+          "site_ids": [
+            "site_candidate-4190f9ce65ca53819617677724d992ff"
+          ],
+          "value": "90/10"
+        },
+        "instruction_languages": {
+          "site_ids": [
+            "site_candidate-4190f9ce65ca53819617677724d992ff"
+          ],
+          "value": [
+            "Spanish",
+            "English"
+          ]
+        },
+        "population_model": {
+          "site_ids": [
+            "site_candidate-4190f9ce65ca53819617677724d992ff"
+          ],
+          "value": "one_way"
+        }
+      },
+      "coded_at": "2026-12-20T17:02:40.131Z",
+      "coding_method": "researcher_interpretation",
+      "disposition": "coded",
+      "evidence_url": "https://swagit-attachments.granicus.com/uploads/video/agenda_file/412751/ROUND_ROCK_INDEPENDENT_SCHOOL_DISTRICT_BOARD_OF_TRUSTEES_REGULAR_BOARD_MEETING_-_Dec_15_2026_-_Agenda.pdf#page=15",
+      "grade_scope": "K",
+      "notes": "Dated board table names campus and both models, with EB/Bil and Non-EB/Bil program enrollment by grade. Existing one_way candidate matches board's program label; labels do not imply distinct classrooms. District bilingual education page (https://hopewell.roundrockisd.org/o/rrisd/page/bilingual-education) states districtwide 90:10 early-grade Spanish immersion, transitioning to 50/50 by grade 3; selective DL application and lottery, EB feeder patterns, and limited DL enrollment support strand. Corroborating dated district teacher recruitment July 16 2026: https://careercenter.tasanet.org/job_listing.php?id=164988. Only 2026-27 operation is assigned.",
+      "program_event": {
+        "first_school_year": "2026-27",
+        "kind": "operating",
+        "site_ids": [
+          "site_candidate-4190f9ce65ca53819617677724d992ff"
+        ]
+      },
+      "reference_year": "2026-27",
+      "review_id": "d21f4a21-c0b2-4e43-b971-afbd5a77fd8b",
+      "reviewer": "ChatGPT (AI-assisted research)",
+      "school_id": "TX-S246909115",
+      "school_name": "WELLS BRANCH EL",
+      "selected_site_id": "site_candidate-4190f9ce65ca53819617677724d992ff",
+      "source_locator": "December 15, 2026 board meeting, F4: 2026-27 EB, ESL and DL Totals by Campus, PDF p. 15; district Bilingual Education (linked in notes).",
+      "source_quote": "One - Way: Pk - 5th; Two - Way: K - 5th",
+      "source_school_year": "2026-27",
+      "supersedes_review_id": null
+    },
+    {
+      "changes": {
+        "delivery_structure": {
+          "site_ids": [
+            "site_candidate-670553c287795ee0bf5159c897ba4b67"
+          ],
+          "value": "strand"
+        },
+        "elementary_allocation_model": {
+          "kindergarten_partner_language_pct": 90,
+          "site_ids": [
+            "site_candidate-670553c287795ee0bf5159c897ba4b67"
+          ],
+          "value": "90/10"
+        },
+        "instruction_languages": {
+          "site_ids": [
+            "site_candidate-670553c287795ee0bf5159c897ba4b67"
+          ],
+          "value": [
+            "Spanish",
+            "English"
+          ]
+        },
+        "population_model": {
+          "site_ids": [
+            "site_candidate-670553c287795ee0bf5159c897ba4b67"
+          ],
+          "value": "two_way"
+        }
+      },
+      "coded_at": "2026-12-20T17:02:40.131Z",
+      "coding_method": "researcher_interpretation",
+      "disposition": "coded",
+      "evidence_url": "https://swagit-attachments.granicus.com/uploads/video/agenda_file/412751/ROUND_ROCK_INDEPENDENT_SCHOOL_DISTRICT_BOARD_OF_TRUSTEES_REGULAR_BOARD_MEETING_-_Dec_15_2026_-_Agenda.pdf#page=15",
+      "grade_scope": "K",
+      "notes": "Dated board table names campus and both models, with EB/Bil and Non-EB/Bil program enrollment by grade. Existing two_way candidate matches board's program label; labels do not imply distinct classrooms. District bilingual education page (https://hopewell.roundrockisd.org/o/rrisd/page/bilingual-education) states districtwide 90:10 early-grade Spanish immersion, transitioning to 50/50 by grade 3; selective DL application and lottery, EB feeder patterns, and limited DL enrollment support strand. Corroborating dated district teacher recruitment July 16 2026: https://careercenter.tasanet.org/job_listing.php?id=164988. Only 2026-27 operation is assigned.",
+      "program_event": {
+        "first_school_year": "2026-27",
+        "kind": "operating",
+        "site_ids": [
+          "site_candidate-670553c287795ee0bf5159c897ba4b67"
+        ]
+      },
+      "reference_year": "2026-27",
+      "review_id": "7b3a9774-d20c-4c16-8703-ddeac925e9a5",
+      "reviewer": "ChatGPT (AI-assisted research)",
+      "school_id": "TX-S246909111",
+      "school_name": "VIC ROBERTSON EL",
+      "selected_site_id": "site_candidate-670553c287795ee0bf5159c897ba4b67",
+      "source_locator": "December 15, 2026 board meeting, F4: 2026-27 EB, ESL and DL Totals by Campus, PDF p. 15; district Bilingual Education (linked in notes).",
+      "source_quote": "One - Way: Pk - 5th; Two - Way: K - 5th",
+      "source_school_year": "2026-27",
+      "supersedes_review_id": null
+    },
+    {
+      "changes": {
+        "delivery_structure": {
+          "site_ids": [
+            "site_candidate-7387f8250d345e0ea3cfff810b214681"
+          ],
+          "value": "strand"
+        },
+        "elementary_allocation_model": {
+          "kindergarten_partner_language_pct": 90,
+          "site_ids": [
+            "site_candidate-7387f8250d345e0ea3cfff810b214681"
+          ],
+          "value": "90/10"
+        },
+        "instruction_languages": {
+          "site_ids": [
+            "site_candidate-7387f8250d345e0ea3cfff810b214681"
+          ],
+          "value": [
+            "Spanish",
+            "English"
+          ]
+        },
+        "population_model": {
+          "site_ids": [
+            "site_candidate-7387f8250d345e0ea3cfff810b214681"
+          ],
+          "value": "two_way"
+        }
+      },
+      "coded_at": "2026-12-20T17:02:40.131Z",
+      "coding_method": "researcher_interpretation",
+      "disposition": "coded",
+      "evidence_url": "https://swagit-attachments.granicus.com/uploads/video/agenda_file/412751/ROUND_ROCK_INDEPENDENT_SCHOOL_DISTRICT_BOARD_OF_TRUSTEES_REGULAR_BOARD_MEETING_-_Dec_15_2026_-_Agenda.pdf#page=14",
+      "grade_scope": "K",
+      "notes": "Dated board table names campus and both models, with EB/Bil and Non-EB/Bil program enrollment by grade. Existing two_way candidate matches board's program label; labels do not imply distinct classrooms. District bilingual education page (https://hopewell.roundrockisd.org/o/rrisd/page/bilingual-education) states districtwide 90:10 early-grade Spanish immersion, transitioning to 50/50 by grade 3; selective DL application and lottery, EB feeder patterns, and limited DL enrollment support strand. Corroborating dated district teacher recruitment July 16 2026: https://careercenter.tasanet.org/job_listing.php?id=164988. Only 2026-27 operation is assigned.",
+      "program_event": {
+        "first_school_year": "2026-27",
+        "kind": "operating",
+        "site_ids": [
+          "site_candidate-7387f8250d345e0ea3cfff810b214681"
+        ]
+      },
+      "reference_year": "2026-27",
+      "review_id": "a031bf86-4623-4a64-9dc2-cb3a0547990a",
+      "reviewer": "ChatGPT (AI-assisted research)",
+      "school_id": "TX-S246909118",
+      "school_name": "BLUEBONNET EL",
+      "selected_site_id": "site_candidate-7387f8250d345e0ea3cfff810b214681",
+      "source_locator": "December 15, 2026 board meeting, F4: 2026-27 EB, ESL and DL Totals by Campus, PDF p. 14; district Bilingual Education (linked in notes).",
+      "source_quote": "One - Way: Pk - 5th; Two - Way: K - 5th",
+      "source_school_year": "2026-27",
+      "supersedes_review_id": null
+    },
+    {
+      "changes": {},
+      "coded_at": "2026-12-20T17:02:40.131Z",
+      "coding_method": "researcher_interpretation",
+      "disposition": "needs_review",
+      "evidence_url": "https://swagit-attachments.granicus.com/uploads/video/agenda_file/412751/ROUND_ROCK_INDEPENDENT_SCHOOL_DISTRICT_BOARD_OF_TRUSTEES_REGULAR_BOARD_MEETING_-_Dec_15_2026_-_Agenda.pdf#page=15",
+      "grade_scope": "K",
+      "notes": "Purple Sage is omitted from the twelve-campus 2026-27 board roster despite inclusion in the district Why Round Rock page (https://www.roundrockisd.org/page/why-round-rock-isd/). The dated 2025-26 pre-K feeder chart sends Purple Sage's DL preschoolers to Anderson Mill (https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/5378/Rrisd/e9bcbbcd-3427-4576-a30f-1974443e51c7/2025-2026_Prekindergarten_Feeder_Pattern.pdf?disposition=inline#page=5). Do not assume ended year or current K operation without further confirmation.",
+      "reference_year": "2026-27",
+      "review_id": "244a6a71-cbbf-41f8-95eb-247489a42aac",
+      "reviewer": "ChatGPT (AI-assisted research)",
+      "school_id": "TX-S246909113",
+      "school_name": "PURPLE SAGE EL",
+      "selected_site_id": "site_candidate-81274848b1de59dcbf572df660456a4e",
+      "source_locator": "December 15, 2026 Board meeting, F4 program evaluation follow-up, PDF pp. 14–15",
+      "source_quote": "",
+      "source_school_year": "2026-27",
+      "supersedes_review_id": null
+    },
+    {
+      "changes": {
+        "delivery_structure": {
+          "site_ids": [
+            "site_candidate-8ee9358750dc5ea682dd27441f33226a"
+          ],
+          "value": "strand"
+        },
+        "elementary_allocation_model": {
+          "kindergarten_partner_language_pct": 90,
+          "site_ids": [
+            "site_candidate-8ee9358750dc5ea682dd27441f33226a"
+          ],
+          "value": "90/10"
+        },
+        "instruction_languages": {
+          "site_ids": [
+            "site_candidate-8ee9358750dc5ea682dd27441f33226a"
+          ],
+          "value": [
+            "Spanish",
+            "English"
+          ]
+        },
+        "population_model": {
+          "site_ids": [
+            "site_candidate-8ee9358750dc5ea682dd27441f33226a"
+          ],
+          "value": "two_way"
+        }
+      },
+      "coded_at": "2026-12-20T17:02:40.131Z",
+      "coding_method": "researcher_interpretation",
+      "disposition": "coded",
+      "evidence_url": "https://swagit-attachments.granicus.com/uploads/video/agenda_file/412751/ROUND_ROCK_INDEPENDENT_SCHOOL_DISTRICT_BOARD_OF_TRUSTEES_REGULAR_BOARD_MEETING_-_Dec_15_2026_-_Agenda.pdf#page=14",
+      "grade_scope": "K",
+      "notes": "Dated board table names campus and both models, with EB/Bil and Non-EB/Bil program enrollment by grade. Existing two_way candidate matches board's program label; labels do not imply distinct classrooms. District bilingual education page (https://hopewell.roundrockisd.org/o/rrisd/page/bilingual-education) states districtwide 90:10 early-grade Spanish immersion, transitioning to 50/50 by grade 3; selective DL application and lottery, EB feeder patterns, and limited DL enrollment support strand. Corroborating dated district teacher recruitment July 16 2026: https://careercenter.tasanet.org/job_listing.php?id=164988. Only 2026-27 operation is assigned.",
+      "program_event": {
+        "first_school_year": "2026-27",
+        "kind": "operating",
+        "site_ids": [
+          "site_candidate-8ee9358750dc5ea682dd27441f33226a"
+        ]
+      },
+      "reference_year": "2026-27",
+      "review_id": "da9b8b7c-6a77-485a-b031-0e730ce70078",
+      "reviewer": "ChatGPT (AI-assisted research)",
+      "school_id": "TX-S246909121",
+      "school_name": "GATTIS EL",
+      "selected_site_id": "site_candidate-8ee9358750dc5ea682dd27441f33226a",
+      "source_locator": "December 15, 2026 board meeting, F4: 2026-27 EB, ESL and DL Totals by Campus, PDF p. 14; district Bilingual Education (linked in notes).",
+      "source_quote": "One - Way: Pk - 5th; Two - Way: K - 5th",
+      "source_school_year": "2026-27",
+      "supersedes_review_id": null
+    }
+  ],
+  "submission": {
+    "github_actor": "bklawrence",
+    "hand_coded": true,
+    "issue_number": 284,
+    "issue_url": "https://github.com/bklawrence/dual-language-outcomes/issues/284",
+    "received_at": "2026-12-20T17:03:52.389637+00:00",
+    "submitted_at": "2026-12-20T17:02:51Z"
+  },
+  "version": 1
+}
