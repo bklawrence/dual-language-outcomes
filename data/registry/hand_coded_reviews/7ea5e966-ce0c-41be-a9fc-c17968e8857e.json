@@ -1,0 +1,71 @@
+{
+  "batch_id": "7ea5e966-ce0c-41be-a9fc-c17968e8857e",
+  "records": [
+    {
+      "changes": {},
+      "coded_at": "2026-12-20T13:14:02.037Z",
+      "coding_method": "researcher_interpretation",
+      "disposition": "needs_review",
+      "evidence_url": "https://garlandisd.net/media/19501/download?inline=#page=82",
+      "grade_scope": "6-8",
+      "notes": "District explicitly indicates no middle-school bilingual program in 2025–26; students transition to ESL in sixth grade. Historical one-way candidate requires identity/source review, not a confirmed operating DL site. Do not assume historic operation or end year.",
+      "reference_year": "2025-26",
+      "review_id": "de9c83b3-5eb2-4c9e-b8e6-1610043a0b95",
+      "reviewer": "ChatGPT (AI-assisted research)",
+      "school_id": "TX-S057909041",
+      "school_name": "AUSTIN ACAD FOR EXCELL",
+      "selected_site_id": "site_candidate-67d31ed594445e038d0bf4743e4f7c27",
+      "source_locator": "December 2025 Kinkeade status report, Dual Language Program and School of Choice, p. 82–83",
+      "source_quote": "middle schools do not offer a bilingual program",
+      "source_school_year": "2025-26",
+      "supersedes_review_id": null
+    },
+    {
+      "changes": {},
+      "coded_at": "2026-12-20T13:14:02.037Z",
+      "coding_method": "researcher_interpretation",
+      "disposition": "needs_review",
+      "evidence_url": "https://www.garlandisd.net/programs-services/emergent-bilingual-eb/elementary-emergent-bilingual-programs",
+      "grade_scope": "K-5",
+      "notes": "Campus absent from current one-way Spanish roster; no operation confirmation. Investigate history and whether legacy state code is distinct or ended. Do not infer cessation date from absence.",
+      "reference_year": "2026-27",
+      "review_id": "4bfe2573-6907-4e28-9f6f-a0bebc1c33d9",
+      "reviewer": "ChatGPT (AI-assisted research)",
+      "school_id": "TX-S057909156",
+      "school_name": "NITA PEARSON EL",
+      "selected_site_id": "site_candidate-68f41c9457ec54d99fd10654fecb00ca",
+      "source_locator": "One-Way Dual Language Spanish participating-campus table, 2026–27",
+      "source_quote": "2026-27 school year",
+      "source_school_year": "2026-27",
+      "supersedes_review_id": null
+    },
+    {
+      "changes": {},
+      "coded_at": "2026-12-20T13:14:02.037Z",
+      "coding_method": "researcher_interpretation",
+      "disposition": "needs_review",
+      "evidence_url": "https://www.garlandisd.net/programs-services/emergent-bilingual-eb/elementary-emergent-bilingual-programs",
+      "grade_scope": "K-5",
+      "notes": "Vial is omitted from one-way roster; district compliance lists it as two-way Spanish magnet only. Existing two-way site remains distinct; reassess whether the legacy one-way record denotes a separate program.",
+      "reference_year": "2026-27",
+      "review_id": "c2d9298c-1134-404f-9ed8-2c405b276a57",
+      "reviewer": "ChatGPT (AI-assisted research)",
+      "school_id": "TX-S057909129",
+      "school_name": "CLASSICAL CENTER AT VIAL EL",
+      "selected_site_id": "site_candidate-9b67c2e249e557a8afe82ebe74a6c45d",
+      "source_locator": "One-Way Dual Language Spanish participating-campus table, 2026–27",
+      "source_quote": "2026-27 school year",
+      "source_school_year": "2026-27",
+      "supersedes_review_id": null
+    }
+  ],
+  "submission": {
+    "github_actor": "bklawrence",
+    "hand_coded": true,
+    "issue_number": 256,
+    "issue_url": "https://github.com/bklawrence/dual-language-outcomes/issues/256",
+    "received_at": "2026-12-20T13:15:22.103072+00:00",
+    "submitted_at": "2026-12-20T13:14:47Z"
+  },
+  "version": 1
+}
