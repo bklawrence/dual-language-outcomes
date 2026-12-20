@@ -1,0 +1,454 @@
+{
+  "batch_id": "47359341-2568-47d4-9045-87251a644f97",
+  "records": [
+    {
+      "changes": {
+        "delivery_structure": {
+          "site_ids": [
+            "site_candidate-1cfcc11e581e5693a1415354531f53d2"
+          ],
+          "value": "strand"
+        },
+        "elementary_allocation_model": {
+          "kindergarten_partner_language_pct": 50,
+          "site_ids": [
+            "site_candidate-1cfcc11e581e5693a1415354531f53d2"
+          ],
+          "value": "50/50"
+        },
+        "instruction_languages": {
+          "site_ids": [
+            "site_candidate-1cfcc11e581e5693a1415354531f53d2"
+          ],
+          "value": [
+            "Spanish",
+            "English"
+          ]
+        },
+        "population_model": {
+          "site_ids": [
+            "site_candidate-1cfcc11e581e5693a1415354531f53d2"
+          ],
+          "value": "two_way"
+        }
+      },
+      "coded_at": "2026-12-20T14:40:05.025Z",
+      "coding_method": "researcher_interpretation",
+      "disposition": "coded",
+      "evidence_url": "https://chooseklein.net/directory/program/dual-language-two-way/",
+      "grade_scope": "K",
+      "notes": "District program directory explicitly lists KLENK EL under Spanish/English two-way; its K-5 description gives equal Spanish/English instructional allocation from kindergarten. Incoming kindergarten enrollment requires application, selection and partnership agreement, so this is a strand rather than a whole-campus model. Enrollment section explicitly dates the intake to 2025-26; no later-year campus-level continuity inferred.",
+      "program_event": {
+        "first_school_year": "2025-26",
+        "kind": "operating",
+        "site_ids": [
+          "site_candidate-1cfcc11e581e5693a1415354531f53d2"
+        ]
+      },
+      "reference_year": "2025-26",
+      "review_id": "bf6b2003-a421-4a30-8b95-3b43eb9bc4e5",
+      "reviewer": "ChatGPT (AI-assisted research)",
+      "school_id": "TX-S101915117",
+      "school_name": "KLENK EL",
+      "selected_site_id": "site_candidate-1cfcc11e581e5693a1415354531f53d2",
+      "source_locator": "Program at a Glance; Qualification Criteria; Where will you find this program?",
+      "source_quote": "core subjects are taught 50% in Spanish and 50% in English.",
+      "source_school_year": "2025-26",
+      "supersedes_review_id": null
+    },
+    {
+      "changes": {
+        "delivery_structure": {
+          "site_ids": [
+            "site_candidate-26aea1fd1387544ca934b56122bd66fe"
+          ],
+          "value": "strand"
+        },
+        "elementary_allocation_model": {
+          "kindergarten_partner_language_pct": 50,
+          "site_ids": [
+            "site_candidate-26aea1fd1387544ca934b56122bd66fe"
+          ],
+          "value": "50/50"
+        },
+        "instruction_languages": {
+          "site_ids": [
+            "site_candidate-26aea1fd1387544ca934b56122bd66fe"
+          ],
+          "value": [
+            "Spanish",
+            "English"
+          ]
+        },
+        "population_model": {
+          "site_ids": [
+            "site_candidate-26aea1fd1387544ca934b56122bd66fe"
+          ],
+          "value": "two_way"
+        }
+      },
+      "coded_at": "2026-12-20T14:40:05.025Z",
+      "coding_method": "researcher_interpretation",
+      "disposition": "coded",
+      "evidence_url": "https://chooseklein.net/directory/program/dual-language-two-way/",
+      "grade_scope": "K",
+      "notes": "District program directory explicitly lists NORTHAMPTON EL under Spanish/English two-way; its K-5 description gives equal Spanish/English instructional allocation from kindergarten. Incoming kindergarten enrollment requires application, selection and partnership agreement, so this is a strand rather than a whole-campus model. Enrollment section explicitly dates the intake to 2025-26; no later-year campus-level continuity inferred.",
+      "program_event": {
+        "first_school_year": "2025-26",
+        "kind": "operating",
+        "site_ids": [
+          "site_candidate-26aea1fd1387544ca934b56122bd66fe"
+        ]
+      },
+      "reference_year": "2025-26",
+      "review_id": "efb1f4d9-1f23-4780-a104-fd3f4ac35e78",
+      "reviewer": "ChatGPT (AI-assisted research)",
+      "school_id": "TX-S101915102",
+      "school_name": "NORTHAMPTON EL",
+      "selected_site_id": "site_candidate-26aea1fd1387544ca934b56122bd66fe",
+      "source_locator": "Program at a Glance; Qualification Criteria; Where will you find this program?",
+      "source_quote": "core subjects are taught 50% in Spanish and 50% in English.",
+      "source_school_year": "2025-26",
+      "supersedes_review_id": null
+    },
+    {
+      "changes": {
+        "delivery_structure": {
+          "site_ids": [
+            "site_candidate-3c42559d6de75b249b01e8a1e967ee2c"
+          ],
+          "value": "strand"
+        },
+        "elementary_allocation_model": {
+          "kindergarten_partner_language_pct": 50,
+          "site_ids": [
+            "site_candidate-3c42559d6de75b249b01e8a1e967ee2c"
+          ],
+          "value": "50/50"
+        },
+        "instruction_languages": {
+          "site_ids": [
+            "site_candidate-3c42559d6de75b249b01e8a1e967ee2c"
+          ],
+          "value": [
+            "Spanish",
+            "English"
+          ]
+        },
+        "population_model": {
+          "site_ids": [
+            "site_candidate-3c42559d6de75b249b01e8a1e967ee2c"
+          ],
+          "value": "one_way"
+        }
+      },
+      "coded_at": "2026-12-20T14:40:05.025Z",
+      "coding_method": "researcher_interpretation",
+      "disposition": "coded",
+      "evidence_url": "https://chooseklein.net/directory/program/dual-language-one-way/",
+      "grade_scope": "K",
+      "notes": "District program directory explicitly lists KAISER EL under one-way Spanish dual language, covering PK-5 and describing a 50/50 instructional model; K is within the stated program scope. Eligibility is restricted to Spanish-speaking emergent bilingual students, establishing a strand. Undated directory is used for the current 2026-27 review only; not backdated.",
+      "program_event": {
+        "first_school_year": "2026-27",
+        "kind": "operating",
+        "site_ids": [
+          "site_candidate-3c42559d6de75b249b01e8a1e967ee2c"
+        ]
+      },
+      "reference_year": "2026-27",
+      "review_id": "c6dea347-60c6-443e-bce8-1f05412469c1",
+      "reviewer": "ChatGPT (AI-assisted research)",
+      "school_id": "TX-S101915108",
+      "school_name": "KAISER EL",
+      "selected_site_id": "site_candidate-3c42559d6de75b249b01e8a1e967ee2c",
+      "source_locator": "Program at a Glance; Qualification Criteria; Where will you find this program?",
+      "source_quote": "within a 50/50 instructional model",
+      "source_school_year": null,
+      "supersedes_review_id": null
+    },
+    {
+      "changes": {
+        "delivery_structure": {
+          "site_ids": [
+            "site_candidate-4962bb4084c957b7857337c079341d6e"
+          ],
+          "value": "strand"
+        },
+        "elementary_allocation_model": {
+          "kindergarten_partner_language_pct": 50,
+          "site_ids": [
+            "site_candidate-4962bb4084c957b7857337c079341d6e"
+          ],
+          "value": "50/50"
+        },
+        "instruction_languages": {
+          "site_ids": [
+            "site_candidate-4962bb4084c957b7857337c079341d6e"
+          ],
+          "value": [
+            "Spanish",
+            "English"
+          ]
+        },
+        "population_model": {
+          "site_ids": [
+            "site_candidate-4962bb4084c957b7857337c079341d6e"
+          ],
+          "value": "one_way"
+        }
+      },
+      "coded_at": "2026-12-20T14:40:05.025Z",
+      "coding_method": "researcher_interpretation",
+      "disposition": "coded",
+      "evidence_url": "https://chooseklein.net/directory/program/dual-language-one-way/",
+      "grade_scope": "K",
+      "notes": "District program directory explicitly lists NORTHAMPTON EL under one-way Spanish dual language, covering PK-5 and describing a 50/50 instructional model; K is within the stated program scope. Eligibility is restricted to Spanish-speaking emergent bilingual students, establishing a strand. Undated directory is used for the current 2026-27 review only; not backdated.",
+      "program_event": {
+        "first_school_year": "2026-27",
+        "kind": "operating",
+        "site_ids": [
+          "site_candidate-4962bb4084c957b7857337c079341d6e"
+        ]
+      },
+      "reference_year": "2026-27",
+      "review_id": "aba3868e-fa7d-4800-9031-6a306e63c287",
+      "reviewer": "ChatGPT (AI-assisted research)",
+      "school_id": "TX-S101915102",
+      "school_name": "NORTHAMPTON EL",
+      "selected_site_id": "site_candidate-4962bb4084c957b7857337c079341d6e",
+      "source_locator": "Program at a Glance; Qualification Criteria; Where will you find this program?",
+      "source_quote": "within a 50/50 instructional model",
+      "source_school_year": null,
+      "supersedes_review_id": null
+    },
+    {
+      "changes": {
+        "delivery_structure": {
+          "site_ids": [
+            "site_candidate-5f967899e1195d27abfb960f68688ffd"
+          ],
+          "value": "strand"
+        },
+        "elementary_allocation_model": {
+          "kindergarten_partner_language_pct": 50,
+          "site_ids": [
+            "site_candidate-5f967899e1195d27abfb960f68688ffd"
+          ],
+          "value": "50/50"
+        },
+        "instruction_languages": {
+          "site_ids": [
+            "site_candidate-5f967899e1195d27abfb960f68688ffd"
+          ],
+          "value": [
+            "Spanish",
+            "English"
+          ]
+        },
+        "population_model": {
+          "site_ids": [
+            "site_candidate-5f967899e1195d27abfb960f68688ffd"
+          ],
+          "value": "two_way"
+        }
+      },
+      "coded_at": "2026-12-20T14:40:05.025Z",
+      "coding_method": "researcher_interpretation",
+      "disposition": "coded",
+      "evidence_url": "https://chooseklein.net/directory/program/dual-language-two-way/",
+      "grade_scope": "K",
+      "notes": "District program directory explicitly lists ZWINK EL under Spanish/English two-way; its K-5 description gives equal Spanish/English instructional allocation from kindergarten. Incoming kindergarten enrollment requires application, selection and partnership agreement, so this is a strand rather than a whole-campus model. Enrollment section explicitly dates the intake to 2025-26; no later-year campus-level continuity inferred.",
+      "program_event": {
+        "first_school_year": "2025-26",
+        "kind": "operating",
+        "site_ids": [
+          "site_candidate-5f967899e1195d27abfb960f68688ffd"
+        ]
+      },
+      "reference_year": "2025-26",
+      "review_id": "f46ba197-c4aa-420b-b644-05396e8d187f",
+      "reviewer": "ChatGPT (AI-assisted research)",
+      "school_id": "TX-S101915128",
+      "school_name": "ZWINK EL",
+      "selected_site_id": "site_candidate-5f967899e1195d27abfb960f68688ffd",
+      "source_locator": "Program at a Glance; Qualification Criteria; Where will you find this program?",
+      "source_quote": "core subjects are taught 50% in Spanish and 50% in English.",
+      "source_school_year": "2025-26",
+      "supersedes_review_id": null
+    },
+    {
+      "changes": {
+        "delivery_structure": {
+          "site_ids": [
+            "site_candidate-69f98540e19f5acb973bd3e898259d8b"
+          ],
+          "value": "strand"
+        },
+        "elementary_allocation_model": {
+          "kindergarten_partner_language_pct": 50,
+          "site_ids": [
+            "site_candidate-69f98540e19f5acb973bd3e898259d8b"
+          ],
+          "value": "50/50"
+        },
+        "instruction_languages": {
+          "site_ids": [
+            "site_candidate-69f98540e19f5acb973bd3e898259d8b"
+          ],
+          "value": [
+            "Spanish",
+            "English"
+          ]
+        },
+        "population_model": {
+          "site_ids": [
+            "site_candidate-69f98540e19f5acb973bd3e898259d8b"
+          ],
+          "value": "one_way"
+        }
+      },
+      "coded_at": "2026-12-20T14:40:05.025Z",
+      "coding_method": "researcher_interpretation",
+      "disposition": "coded",
+      "evidence_url": "https://chooseklein.net/directory/program/dual-language-one-way/",
+      "grade_scope": "K",
+      "notes": "District program directory explicitly lists BERNSHAUSEN EL under one-way Spanish dual language, covering PK-5 and describing a 50/50 instructional model; K is within the stated program scope. Eligibility is restricted to Spanish-speaking emergent bilingual students, establishing a strand. Undated directory is used for the current 2026-27 review only; not backdated.",
+      "program_event": {
+        "first_school_year": "2026-27",
+        "kind": "operating",
+        "site_ids": [
+          "site_candidate-69f98540e19f5acb973bd3e898259d8b"
+        ]
+      },
+      "reference_year": "2026-27",
+      "review_id": "c1516945-5500-4f1a-b7f2-0de0246f37c3",
+      "reviewer": "ChatGPT (AI-assisted research)",
+      "school_id": "TX-S101915129",
+      "school_name": "BERNSHAUSEN EL",
+      "selected_site_id": "site_candidate-69f98540e19f5acb973bd3e898259d8b",
+      "source_locator": "Program at a Glance; Qualification Criteria; Where will you find this program?",
+      "source_quote": "within a 50/50 instructional model",
+      "source_school_year": null,
+      "supersedes_review_id": null
+    },
+    {
+      "changes": {
+        "delivery_structure": {
+          "site_ids": [
+            "site_candidate-8741caa90d9c55a28295a5575d751d35"
+          ],
+          "value": "strand"
+        },
+        "elementary_allocation_model": {
+          "kindergarten_partner_language_pct": 50,
+          "site_ids": [
+            "site_candidate-8741caa90d9c55a28295a5575d751d35"
+          ],
+          "value": "50/50"
+        },
+        "instruction_languages": {
+          "site_ids": [
+            "site_candidate-8741caa90d9c55a28295a5575d751d35"
+          ],
+          "value": [
+            "Spanish",
+            "English"
+          ]
+        },
+        "population_model": {
+          "site_ids": [
+            "site_candidate-8741caa90d9c55a28295a5575d751d35"
+          ],
+          "value": "two_way"
+        }
+      },
+      "coded_at": "2026-12-20T14:40:05.025Z",
+      "coding_method": "researcher_interpretation",
+      "disposition": "coded",
+      "evidence_url": "https://chooseklein.net/directory/program/dual-language-two-way/",
+      "grade_scope": "K",
+      "notes": "District program directory explicitly lists BRILL EL under Spanish/English two-way; its K-5 description gives equal Spanish/English instructional allocation from kindergarten. Incoming kindergarten enrollment requires application, selection and partnership agreement, so this is a strand rather than a whole-campus model. Enrollment section explicitly dates the intake to 2025-26; no later-year campus-level continuity inferred.",
+      "program_event": {
+        "first_school_year": "2025-26",
+        "kind": "operating",
+        "site_ids": [
+          "site_candidate-8741caa90d9c55a28295a5575d751d35"
+        ]
+      },
+      "reference_year": "2025-26",
+      "review_id": "fe1c1d21-59ca-4cdf-b872-029bb4af2129",
+      "reviewer": "ChatGPT (AI-assisted research)",
+      "school_id": "TX-S101915109",
+      "school_name": "BRILL EL",
+      "selected_site_id": "site_candidate-8741caa90d9c55a28295a5575d751d35",
+      "source_locator": "Program at a Glance; Qualification Criteria; Where will you find this program?",
+      "source_quote": "core subjects are taught 50% in Spanish and 50% in English.",
+      "source_school_year": "2025-26",
+      "supersedes_review_id": null
+    },
+    {
+      "changes": {
+        "delivery_structure": {
+          "site_ids": [
+            "site_candidate-b146c959522255419c81603ded91f366"
+          ],
+          "value": "strand"
+        },
+        "elementary_allocation_model": {
+          "kindergarten_partner_language_pct": 50,
+          "site_ids": [
+            "site_candidate-b146c959522255419c81603ded91f366"
+          ],
+          "value": "50/50"
+        },
+        "instruction_languages": {
+          "site_ids": [
+            "site_candidate-b146c959522255419c81603ded91f366"
+          ],
+          "value": [
+            "Spanish",
+            "English"
+          ]
+        },
+        "population_model": {
+          "site_ids": [
+            "site_candidate-b146c959522255419c81603ded91f366"
+          ],
+          "value": "two_way"
+        }
+      },
+      "coded_at": "2026-12-20T14:40:05.025Z",
+      "coding_method": "researcher_interpretation",
+      "disposition": "coded",
+      "evidence_url": "https://chooseklein.net/directory/program/dual-language-two-way/",
+      "grade_scope": "K",
+      "notes": "District program directory explicitly lists FOX EL under Spanish/English two-way; its K-5 description gives equal Spanish/English instructional allocation from kindergarten. Incoming kindergarten enrollment requires application, selection and partnership agreement, so this is a strand rather than a whole-campus model. Enrollment section explicitly dates the intake to 2025-26; no later-year campus-level continuity inferred.",
+      "program_event": {
+        "first_school_year": "2025-26",
+        "kind": "operating",
+        "site_ids": [
+          "site_candidate-b146c959522255419c81603ded91f366"
+        ]
+      },
+      "reference_year": "2025-26",
+      "review_id": "c0b2d100-df9c-44ea-abf9-2a16c4a3ccda",
+      "reviewer": "ChatGPT (AI-assisted research)",
+      "school_id": "TX-S101915133",
+      "school_name": "FOX EL",
+      "selected_site_id": "site_candidate-b146c959522255419c81603ded91f366",
+      "source_locator": "Program at a Glance; Qualification Criteria; Where will you find this program?",
+      "source_quote": "core subjects are taught 50% in Spanish and 50% in English.",
+      "source_school_year": "2025-26",
+      "supersedes_review_id": null
+    }
+  ],
+  "submission": {
+    "github_actor": "bklawrence",
+    "hand_coded": true,
+    "issue_number": 271,
+    "issue_url": "https://github.com/bklawrence/dual-language-outcomes/issues/271",
+    "received_at": "2026-12-20T14:41:09.889492+00:00",
+    "submitted_at": "2026-12-20T14:40:24Z"
+  },
+  "version": 1
+}
