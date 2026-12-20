@@ -1,0 +1,263 @@
+{
+  "batch_id": "abf9ea62-01cc-4e2e-9984-af51e76500b8",
+  "records": [
+    {
+      "changes": {
+        "delivery_structure": {
+          "site_ids": [
+            "site_candidate-9cbbf5c2b1b9576daca733e1fec67e3f"
+          ],
+          "value": "strand"
+        },
+        "instruction_languages": {
+          "site_ids": [
+            "site_candidate-9cbbf5c2b1b9576daca733e1fec67e3f"
+          ],
+          "value": [
+            "Spanish",
+            "English"
+          ]
+        },
+        "population_model": {
+          "site_ids": [
+            "site_candidate-9cbbf5c2b1b9576daca733e1fec67e3f"
+          ],
+          "value": "two_way"
+        }
+      },
+      "coded_at": "2026-12-20T14:29:23.736Z",
+      "coding_method": "researcher_interpretation",
+      "disposition": "coded",
+      "evidence_url": "https://resources.finalsite.net/images/v1761919373/crowleyk12txus/bjbojhwg0ratjqjzhhmy/DCE2025-26CIP.pdf#page=5",
+      "grade_scope": "PK-5",
+      "notes": "2025-26 campus plan directly identifies two-way Spanish-English program. District application page https://www.crowleyisdtx.org/parents-students/academic-support/academic-excellence/two-way-education documents optional application entry in K/1 for 2024-25; campus is neighborhood-assigned and serves other populations. Code strand, not whole school. No precise numeric kindergarten time split located.",
+      "program_event": {
+        "first_school_year": "2025-26",
+        "kind": "operating",
+        "site_ids": [
+          "site_candidate-9cbbf5c2b1b9576daca733e1fec67e3f"
+        ]
+      },
+      "reference_year": "2025-26",
+      "review_id": "cde9f99e-2d91-480e-8c91-172321af14b2",
+      "reviewer": "ChatGPT (AI-assisted research)",
+      "school_id": "TX-S220912103",
+      "school_name": "DEER CREEK EL",
+      "selected_site_id": "site_candidate-9cbbf5c2b1b9576daca733e1fec67e3f",
+      "source_locator": "2025-26 campus improvement plan, Demographics, PDF p.5",
+      "source_quote": "Deer Creek houses a Two-Way Dual Language Program where students can receive instruction in both English and Spanish.",
+      "source_school_year": "2025-26",
+      "supersedes_review_id": null
+    },
+    {
+      "changes": {
+        "delivery_structure": {
+          "site_ids": [
+            "site_candidate-9cbbf5c2b1b9576daca733e1fec67e3f"
+          ],
+          "value": "strand"
+        },
+        "instruction_languages": {
+          "site_ids": [
+            "site_candidate-9cbbf5c2b1b9576daca733e1fec67e3f"
+          ],
+          "value": [
+            "Spanish",
+            "English"
+          ]
+        },
+        "population_model": {
+          "site_ids": [
+            "site_candidate-9cbbf5c2b1b9576daca733e1fec67e3f"
+          ],
+          "value": "two_way"
+        }
+      },
+      "coded_at": "2026-12-20T14:29:23.736Z",
+      "coding_method": "researcher_interpretation",
+      "disposition": "coded",
+      "evidence_url": "https://www.crowleyisdtx.org/departments/bilingual-esl-program",
+      "grade_scope": "PK-5",
+      "notes": "Current district roster and 2026-27 admissions page (https://www.crowleyisdtx.org/parents-students/enrollment-student-registration/prekindergarten-programs) corroborate continued bilingual programming at Deer Creek; 2025-26 CIP (https://resources.finalsite.net/images/v1761919373/crowleyk12txus/bjbojhwg0ratjqjzhhmy/DCE2025-26CIP.pdf#page=5) specifically confirms two-way program and separate services. Application-based strand. No precise K instructional time split.",
+      "program_event": {
+        "first_school_year": "2026-27",
+        "kind": "operating",
+        "site_ids": [
+          "site_candidate-9cbbf5c2b1b9576daca733e1fec67e3f"
+        ]
+      },
+      "reference_year": "2026-27",
+      "review_id": "9fe76ebe-f866-4ceb-8fb4-3efce20eb4d8",
+      "reviewer": "ChatGPT (AI-assisted research)",
+      "school_id": "TX-S220912103",
+      "school_name": "DEER CREEK EL",
+      "selected_site_id": "site_candidate-9cbbf5c2b1b9576daca733e1fec67e3f",
+      "source_locator": "Bilingual > Crowley ISD Bilingual Program Locations > Spanish Bilingual Dual Language Two-Way Program",
+      "source_quote": "Campuses: Deer Creek Elementary and Oakmont Elementary",
+      "source_school_year": null,
+      "supersedes_review_id": null
+    },
+    {
+      "changes": {},
+      "coded_at": "2026-12-20T14:29:23.736Z",
+      "coding_method": "researcher_interpretation",
+      "disposition": "needs_review",
+      "evidence_url": "https://www.crowleyisdtx.org/parents-students/enrollment-student-registration/prekindergarten-programs",
+      "grade_scope": "PK-5",
+      "notes": "2023 district pre-K presentation listed Montessori under bilingual placement subject to district approval. Current 2026-27 Pre-K bilingual host lists omit it; current website confirms general Montessori PK, not K-5 DL. Verify actual DL instruction and continuation; omission alone is not closure.",
+      "reference_year": "2026-27",
+      "review_id": "414638d3-2444-4b7a-b675-9a63c5ca9815",
+      "reviewer": "ChatGPT (AI-assisted research)",
+      "school_id": "TX-S220912116",
+      "school_name": "CROWLEY MONTESSORI ACADEMY",
+      "selected_site_id": "site_candidate-ad38927974285ab28e832c874fc2846a",
+      "source_locator": "Prekindergarten FAQs; bilingual placement",
+      "source_quote": "",
+      "source_school_year": null,
+      "supersedes_review_id": null
+    },
+    {
+      "changes": {
+        "delivery_structure": {
+          "site_ids": [
+            "site_candidate-ceb7af4e14e15cc5bac1da0a86660ffd"
+          ],
+          "value": "strand"
+        },
+        "instruction_languages": {
+          "site_ids": [
+            "site_candidate-ceb7af4e14e15cc5bac1da0a86660ffd"
+          ],
+          "value": [
+            "Spanish",
+            "English"
+          ]
+        },
+        "population_model": {
+          "site_ids": [
+            "site_candidate-ceb7af4e14e15cc5bac1da0a86660ffd"
+          ],
+          "value": "one_way"
+        }
+      },
+      "coded_at": "2026-12-20T14:29:23.736Z",
+      "coding_method": "researcher_interpretation",
+      "disposition": "coded",
+      "evidence_url": "https://www.crowleyisdtx.org/departments/bilingual-esl-program",
+      "grade_scope": "PK-5",
+      "notes": "Undated current district roster explicitly names SYCAMORE EL among six one-way Spanish DL campuses. Corroborated by 2026-27 enrollment page's bilingual PK4 campus placement roster (https://www.crowleyisdtx.org/parents-students/enrollment-student-registration/prekindergarten-programs); Spanish-speaking pupil eligibility per district two-way education page (https://www.crowleyisdtx.org/parents-students/academic-support/academic-excellence/two-way-education) establishes strand. District uses Gómez & Gómez subject-based instruction; no explicit numeric kindergarten time split, so do not infer 50/50. No backfill to earlier selection years on undated roster alone.",
+      "program_event": {
+        "first_school_year": "2026-27",
+        "kind": "operating",
+        "site_ids": [
+          "site_candidate-ceb7af4e14e15cc5bac1da0a86660ffd"
+        ]
+      },
+      "reference_year": "2026-27",
+      "review_id": "f78c9d44-bc3d-411d-973d-ebf6f740be7b",
+      "reviewer": "ChatGPT (AI-assisted research)",
+      "school_id": "TX-S220912102",
+      "school_name": "SYCAMORE EL",
+      "selected_site_id": "site_candidate-ceb7af4e14e15cc5bac1da0a86660ffd",
+      "source_locator": "Bilingual > Crowley ISD Bilingual Program Locations > Spanish Bilingual Dual Language One-Way Program",
+      "source_quote": "Spanish Bilingual Dual Language One-Way Program",
+      "source_school_year": null,
+      "supersedes_review_id": null
+    },
+    {
+      "changes": {},
+      "coded_at": "2026-12-20T14:29:23.736Z",
+      "coding_method": "researcher_interpretation",
+      "disposition": "needs_review",
+      "evidence_url": "https://www.crowleyisdtx.org/departments/bilingual-esl-program",
+      "grade_scope": "PK-5",
+      "notes": "Only the two-way site is explicit on the current district roster and 2025-26 CIP. Separate historical one-way state candidate might coexist or be legacy coding; don't assume ended.",
+      "reference_year": "2026-27",
+      "review_id": "ed126d31-b4b7-4c2f-a78c-e7c68bb424f2",
+      "reviewer": "ChatGPT (AI-assisted research)",
+      "school_id": "TX-S220912103",
+      "school_name": "DEER CREEK EL",
+      "selected_site_id": "site_candidate-d22e566bb49e52099978ba1e97bdf392",
+      "source_locator": "Bilingual > Crowley ISD Bilingual Program Locations",
+      "source_quote": "",
+      "source_school_year": null,
+      "supersedes_review_id": null
+    },
+    {
+      "changes": {
+        "delivery_structure": {
+          "site_ids": [
+            "site_candidate-d2e423c755415a1ead57916f37a3f664"
+          ],
+          "value": "strand"
+        },
+        "instruction_languages": {
+          "site_ids": [
+            "site_candidate-d2e423c755415a1ead57916f37a3f664"
+          ],
+          "value": [
+            "Spanish",
+            "English"
+          ]
+        },
+        "population_model": {
+          "site_ids": [
+            "site_candidate-d2e423c755415a1ead57916f37a3f664"
+          ],
+          "value": "one_way"
+        }
+      },
+      "coded_at": "2026-12-20T14:29:23.736Z",
+      "coding_method": "researcher_interpretation",
+      "disposition": "coded",
+      "evidence_url": "https://www.crowleyisdtx.org/departments/bilingual-esl-program",
+      "grade_scope": "PK-5",
+      "notes": "Undated current district roster explicitly names J A HARGRAVE EL among six one-way Spanish DL campuses. Corroborated by 2026-27 enrollment page's bilingual PK4 campus placement roster (https://www.crowleyisdtx.org/parents-students/enrollment-student-registration/prekindergarten-programs); Spanish-speaking pupil eligibility per district two-way education page (https://www.crowleyisdtx.org/parents-students/academic-support/academic-excellence/two-way-education) establishes strand. District uses Gómez & Gómez subject-based instruction; no explicit numeric kindergarten time split, so do not infer 50/50. No backfill to earlier selection years on undated roster alone.",
+      "program_event": {
+        "first_school_year": "2026-27",
+        "kind": "operating",
+        "site_ids": [
+          "site_candidate-d2e423c755415a1ead57916f37a3f664"
+        ]
+      },
+      "reference_year": "2026-27",
+      "review_id": "a3ad581f-0f2f-4a57-8b43-5ca7278a97b7",
+      "reviewer": "ChatGPT (AI-assisted research)",
+      "school_id": "TX-S220912109",
+      "school_name": "J A HARGRAVE EL",
+      "selected_site_id": "site_candidate-d2e423c755415a1ead57916f37a3f664",
+      "source_locator": "Bilingual > Crowley ISD Bilingual Program Locations > Spanish Bilingual Dual Language One-Way Program",
+      "source_quote": "Spanish Bilingual Dual Language One-Way Program",
+      "source_school_year": null,
+      "supersedes_review_id": null
+    },
+    {
+      "changes": {},
+      "coded_at": "2026-12-20T14:29:23.736Z",
+      "coding_method": "researcher_interpretation",
+      "disposition": "needs_review",
+      "evidence_url": "https://www.crowleyisdtx.org/departments/bilingual-esl-program",
+      "grade_scope": "PK-5",
+      "notes": "District roster identifies Hargrave as one-way, but existing candidate also reports two-way. No campus-specific corroboration of two-way found; don't assume ended or merge.",
+      "reference_year": "2026-27",
+      "review_id": "16793460-ceae-4d05-9b52-f7e50c6c5741",
+      "reviewer": "ChatGPT (AI-assisted research)",
+      "school_id": "TX-S220912109",
+      "school_name": "J A HARGRAVE EL",
+      "selected_site_id": "site_candidate-d7716134ad1056e29e404aefd2f13651",
+      "source_locator": "Bilingual > Crowley ISD Bilingual Program Locations",
+      "source_quote": "",
+      "source_school_year": null,
+      "supersedes_review_id": null
+    }
+  ],
+  "submission": {
+    "github_actor": "bklawrence",
+    "hand_coded": true,
+    "issue_number": 265,
+    "issue_url": "https://github.com/bklawrence/dual-language-outcomes/issues/265",
+    "received_at": "2026-12-20T14:30:24.609622+00:00",
+    "submitted_at": "2026-12-20T14:29:49Z"
+  },
+  "version": 1
+}

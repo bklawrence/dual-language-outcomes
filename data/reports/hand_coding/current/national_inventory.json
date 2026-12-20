@@ -1,6 +1,6 @@
 {
   "migration_date": "2026-11-05",
-  "build_id": "build-d8b68d91bc8a569895259ee8634d177e",
+  "build_id": "build-d2ea297e36b45e1cbd6fa63f4324647d",
   "schema_version": "1.5.0",
   "collection_phase": "structural_inventory",
   "proficiency_collection": "deferred_until_50_state_structural_inventories_finished",
@@ -70,8 +70,8 @@
   "statewide_completeness": "not_established",
   "view_interpretation": "Source-period unions for review, not a current operating census or assumed historically stable configurations. The earlier nine-state integration report is a preserved milestone; this is the current inventory view.",
   "reports": {
-    "data/reports/hand_coding/current/national_inventory_program_view.csv": "4663b9916b4fc403741604f3e33ec6b1949c9830ebeb33ba5f9b2ed3da5119a4",
-    "data/reports/hand_coding/current/national_inventory_by_state.csv": "f62fc153c4bba2800c683c6bea3fa14bd8e5d30092fddeca282f43bf52a4623d",
+    "data/reports/hand_coding/current/national_inventory_program_view.csv": "6e21ddd536b078c100acf5b87c04f50fd897c26439d96e1d3ebdc8e0f1bedd8c",
+    "data/reports/hand_coding/current/national_inventory_by_state.csv": "a90dd2ff0a224fabe0be3fb09bb2d50f1edb1e6d5acf57282418bedf65121640",
     "data/reports/delivery_scope_cleanup_2026_11_06/revised/kindergarten_allocation_coverage_2026_11_06_new_england_by_program.csv": "5e453ff262b72a8e6ec9dd0f9762eb5b127d92e3479392d2cab4b6559c7d2148",
     "data/reports/delivery_scope_cleanup_2026_11_06/revised/kindergarten_allocation_coverage_2026_11_06_new_england_by_school.csv": "997dfddc4c097632a722aa6a8787a5c16e2a3187d5f29da129776ab78da55f15",
     "data/reports/delivery_scope_cleanup_2026_11_06/revised/kindergarten_allocation_coverage_2026_11_06_new_england_by_state.csv": "3d9f87fa0d63ed980a0b66dd6cb4a3eacb395afc4cf264f2ab66390084f7b9e8",
@@ -292,9 +292,9 @@
     "data/reports/hand_coding/current/revised/delivery_scope_cleanup_2026_11_06_remaining_queue.csv": "66a675f6c761b2a40bb973d914a592f10b71f234b24325611bfcec75d6135569",
     "data/reports/delivery_scope_cleanup_2026_11_06_review_cases.csv": "2305c95313ed86e4da13b8ba0bd7a32ff9a4d581ce27e0d8eab2784441b1e523",
     "data/reports/delivery_scope_cleanup_2026_11_06_sources.csv": "fd90490983e0e7232ccaa0364eeff7a79ffe2e1a2a9c0261959e5bb6ac1ca2ea",
-    "data/reports/hand_coding/current/reviews.csv": "cf2ae3c4b208dd38350d80e234f43bbc415d2e8b1f7bd48ee8e70a7d3901951b",
-    "data/reports/hand_coding/current/program_events.csv": "492bfb8c548675e05a8158363af8e62dfbb8771e003edb6077a28482bbd0991b",
-    "data/reports/hand_coding/current/programs.csv": "8dad0ea7ec5cdf28f0c5e4c45b1c0122a9f42e313fbbae4d8c9b80ca91b5fece",
+    "data/reports/hand_coding/current/reviews.csv": "cfc6bfd4d181b0de5003aa5e7ad4fe0d373793008f55296d14cff5a9e63e4a09",
+    "data/reports/hand_coding/current/program_events.csv": "5a66849198ae8dd0ed8d454951710537a2c153056b5a4c58512c600b98be6835",
+    "data/reports/hand_coding/current/programs.csv": "15595cc69156609bbb4028f0803ec8714f7f18649696bbd4bbe3ade92ab7d6bb",
     "data/reports/hand_coding/current/README.md": "22c85a2213950d3563560e9e19c31e0bb73ab2d7a2977acfab7912dfc34a3455",
     "data/reports/hand_coding/current/study_scope_exclusions.csv": "104856eac89ec203ee6ef2d9ad7a98c8fdeaa98d25711a6ccfe421de9536aaf5"
   },

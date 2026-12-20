@@ -1,0 +1,320 @@
+{
+  "batch_id": "d1c9793c-0c7a-4e64-8e43-0e5f00607428",
+  "records": [
+    {
+      "changes": {},
+      "coded_at": "2026-12-20T14:29:23.735Z",
+      "coding_method": "researcher_interpretation",
+      "disposition": "needs_review",
+      "evidence_url": "https://www.crowleyisdtx.org/departments/bilingual-esl-program",
+      "grade_scope": "secondary",
+      "notes": "Existing secondary DL state-code candidate. Current public district bilingual roster is elementary-only, and secondary world language courses or former DL student codes are not proof of content instruction in another language. No campus-specific secondary DL pathway identified; do not mark ended or operating on this evidence.",
+      "reference_year": "2026-27",
+      "review_id": "df0f1266-a3a6-4915-a969-f22706c9ebe0",
+      "reviewer": "ChatGPT (AI-assisted research)",
+      "school_id": "TX-S220912001",
+      "school_name": "CROWLEY H S",
+      "selected_site_id": "site_candidate-107098c763d25db787cc8c53f4e8e946",
+      "source_locator": "Bilingual and World Languages and Languages Other Than English",
+      "source_quote": "",
+      "source_school_year": null,
+      "supersedes_review_id": null
+    },
+    {
+      "changes": {},
+      "coded_at": "2026-12-20T14:29:23.736Z",
+      "coding_method": "researcher_interpretation",
+      "disposition": "needs_review",
+      "evidence_url": "https://www.crowleyisdtx.org/departments/bilingual-esl-program",
+      "grade_scope": "secondary",
+      "notes": "Existing secondary DL state-code candidate. Current public district bilingual roster is elementary-only, and secondary world language courses or former DL student codes are not proof of content instruction in another language. No campus-specific secondary DL pathway identified; do not mark ended or operating on this evidence.",
+      "reference_year": "2026-27",
+      "review_id": "610afef4-3c7a-4a2e-abc9-a46925b443d4",
+      "reviewer": "ChatGPT (AI-assisted research)",
+      "school_id": "TX-S220912042",
+      "school_name": "CROWLEY MIDDLE",
+      "selected_site_id": "site_candidate-28920ffc3c3855448b0d81eb41f5895b",
+      "source_locator": "Bilingual and World Languages and Languages Other Than English",
+      "source_quote": "",
+      "source_school_year": null,
+      "supersedes_review_id": null
+    },
+    {
+      "changes": {
+        "delivery_structure": {
+          "site_ids": [
+            "site_candidate-5ecf538be5f95741be3c1cd25cd1bb6a"
+          ],
+          "value": "strand"
+        },
+        "instruction_languages": {
+          "site_ids": [
+            "site_candidate-5ecf538be5f95741be3c1cd25cd1bb6a"
+          ],
+          "value": [
+            "Spanish",
+            "English"
+          ]
+        },
+        "population_model": {
+          "site_ids": [
+            "site_candidate-5ecf538be5f95741be3c1cd25cd1bb6a"
+          ],
+          "value": "one_way"
+        }
+      },
+      "coded_at": "2026-12-20T14:29:23.736Z",
+      "coding_method": "researcher_interpretation",
+      "disposition": "coded",
+      "evidence_url": "https://www.crowleyisdtx.org/departments/bilingual-esl-program",
+      "grade_scope": "PK-5",
+      "notes": "Undated current district roster explicitly names DAVID L WALKER ELT among six one-way Spanish DL campuses. Corroborated by 2026-27 enrollment page's bilingual PK4 campus placement roster (https://www.crowleyisdtx.org/parents-students/enrollment-student-registration/prekindergarten-programs); Spanish-speaking pupil eligibility per district two-way education page (https://www.crowleyisdtx.org/parents-students/academic-support/academic-excellence/two-way-education) establishes strand. District uses Gómez & Gómez subject-based instruction; no explicit numeric kindergarten time split, so do not infer 50/50. No backfill to earlier selection years on undated roster alone.",
+      "program_event": {
+        "first_school_year": "2026-27",
+        "kind": "operating",
+        "site_ids": [
+          "site_candidate-5ecf538be5f95741be3c1cd25cd1bb6a"
+        ]
+      },
+      "reference_year": "2026-27",
+      "review_id": "50890f9a-4219-4b78-a2a3-9a5bdbd7f383",
+      "reviewer": "ChatGPT (AI-assisted research)",
+      "school_id": "TX-S220912113",
+      "school_name": "DAVID L WALKER ELT",
+      "selected_site_id": "site_candidate-5ecf538be5f95741be3c1cd25cd1bb6a",
+      "source_locator": "Bilingual > Crowley ISD Bilingual Program Locations > Spanish Bilingual Dual Language One-Way Program",
+      "source_quote": "Spanish Bilingual Dual Language One-Way Program",
+      "source_school_year": null,
+      "supersedes_review_id": null
+    },
+    {
+      "changes": {
+        "delivery_structure": {
+          "site_ids": [
+            "site_candidate-61ecd5eb8d685bf3b4d2615248a5d907"
+          ],
+          "value": "strand"
+        },
+        "instruction_languages": {
+          "site_ids": [
+            "site_candidate-61ecd5eb8d685bf3b4d2615248a5d907"
+          ],
+          "value": [
+            "Spanish",
+            "English"
+          ]
+        },
+        "population_model": {
+          "site_ids": [
+            "site_candidate-61ecd5eb8d685bf3b4d2615248a5d907"
+          ],
+          "value": "one_way"
+        }
+      },
+      "coded_at": "2026-12-20T14:29:23.736Z",
+      "coding_method": "researcher_interpretation",
+      "disposition": "coded",
+      "evidence_url": "https://txschools.gov/?id=220912107&lng=en&tab=overview&view=school",
+      "grade_scope": "PK-5",
+      "notes": "State campus profile updated 10/05/2026 explicitly reports a one-way program for 2025-26. One-way is targeted to language-eligible pupils, hence strand. District lists Spanish bilingual PK4 at Oakmont in current enrollment materials and its only Vietnamese site as Jackie Carden. However undated district roster lists Oakmont as two-way; do not collapse or overwrite distinct identities or infer the later population model. No exact K allocation.",
+      "program_event": {
+        "first_school_year": "2025-26",
+        "kind": "operating",
+        "site_ids": [
+          "site_candidate-61ecd5eb8d685bf3b4d2615248a5d907"
+        ]
+      },
+      "reference_year": "2025-26",
+      "review_id": "77e5b07b-0c1e-43c9-b9f9-1ab50b38851c",
+      "reviewer": "ChatGPT (AI-assisted research)",
+      "school_id": "TX-S220912107",
+      "school_name": "OAKMONT EL",
+      "selected_site_id": "site_candidate-61ecd5eb8d685bf3b4d2615248a5d907",
+      "source_locator": "2025-26 Texas School Report Card Profile > Academic Programs",
+      "source_quote": "One-Way Dual Language Immersion Program",
+      "source_school_year": "2025-26",
+      "supersedes_review_id": null
+    },
+    {
+      "changes": {},
+      "coded_at": "2026-12-20T14:29:23.736Z",
+      "coding_method": "researcher_interpretation",
+      "disposition": "needs_review",
+      "evidence_url": "https://www.crowleyisdtx.org/departments/bilingual-esl-program",
+      "grade_scope": "PK-5",
+      "notes": "District roster lists two-way at Oakmont but 2025-26 TEA campus profile https://txschools.gov/?id=220912107&lng=en&tab=overview&view=school lists one-way. Current 2026-27 bilingual Pre-K page https://www.crowleyisdtx.org/parents-students/enrollment-student-registration/prekindergarten-programs identifies Spanish bilingual at Oakmont but does not clarify population model or K–5 continuation. Check whether both models coexist, changed, or district list is stale. Do not overwrite existing one-way site as two-way.",
+      "reference_year": "2026-27",
+      "review_id": "f8fd5538-cd22-4af3-949a-e37249f06329",
+      "reviewer": "ChatGPT (AI-assisted research)",
+      "school_id": "TX-S220912107",
+      "school_name": "OAKMONT EL",
+      "selected_site_id": "site_candidate-61ecd5eb8d685bf3b4d2615248a5d907",
+      "source_locator": "Bilingual > Spanish Bilingual Dual Language Two-Way Program",
+      "source_quote": "",
+      "source_school_year": null,
+      "supersedes_review_id": null
+    },
+    {
+      "changes": {
+        "delivery_structure": {
+          "site_ids": [
+            "site_candidate-7b0c5f14bcbb5f7fa2e9434fa3f6f2c9"
+          ],
+          "value": "strand"
+        },
+        "instruction_languages": {
+          "site_ids": [
+            "site_candidate-7b0c5f14bcbb5f7fa2e9434fa3f6f2c9"
+          ],
+          "value": [
+            "Spanish",
+            "English"
+          ]
+        },
+        "population_model": {
+          "site_ids": [
+            "site_candidate-7b0c5f14bcbb5f7fa2e9434fa3f6f2c9"
+          ],
+          "value": "one_way"
+        }
+      },
+      "coded_at": "2026-12-20T14:29:23.736Z",
+      "coding_method": "researcher_interpretation",
+      "disposition": "coded",
+      "evidence_url": "https://www.crowleyisdtx.org/departments/bilingual-esl-program",
+      "grade_scope": "PK-5",
+      "notes": "Undated current district roster explicitly names PARKWAY EL among six one-way Spanish DL campuses. Corroborated by 2026-27 enrollment page's bilingual PK4 campus placement roster (https://www.crowleyisdtx.org/parents-students/enrollment-student-registration/prekindergarten-programs); Spanish-speaking pupil eligibility per district two-way education page (https://www.crowleyisdtx.org/parents-students/academic-support/academic-excellence/two-way-education) establishes strand. District uses Gómez & Gómez subject-based instruction; no explicit numeric kindergarten time split, so do not infer 50/50. No backfill to earlier selection years on undated roster alone.",
+      "program_event": {
+        "first_school_year": "2026-27",
+        "kind": "operating",
+        "site_ids": [
+          "site_candidate-7b0c5f14bcbb5f7fa2e9434fa3f6f2c9"
+        ]
+      },
+      "reference_year": "2026-27",
+      "review_id": "5d938e59-a857-4a59-b070-3705c1981c17",
+      "reviewer": "ChatGPT (AI-assisted research)",
+      "school_id": "TX-S220912106",
+      "school_name": "PARKWAY EL",
+      "selected_site_id": "site_candidate-7b0c5f14bcbb5f7fa2e9434fa3f6f2c9",
+      "source_locator": "Bilingual > Crowley ISD Bilingual Program Locations > Spanish Bilingual Dual Language One-Way Program",
+      "source_quote": "Spanish Bilingual Dual Language One-Way Program",
+      "source_school_year": null,
+      "supersedes_review_id": null
+    },
+    {
+      "changes": {
+        "delivery_structure": {
+          "site_ids": [
+            "site_candidate-7d0b974b368b5f54a6a62cd7f3e11720"
+          ],
+          "value": "strand"
+        },
+        "instruction_languages": {
+          "site_ids": [
+            "site_candidate-7d0b974b368b5f54a6a62cd7f3e11720"
+          ],
+          "value": [
+            "Spanish",
+            "English"
+          ]
+        },
+        "population_model": {
+          "site_ids": [
+            "site_candidate-7d0b974b368b5f54a6a62cd7f3e11720"
+          ],
+          "value": "one_way"
+        }
+      },
+      "coded_at": "2026-12-20T14:29:23.736Z",
+      "coding_method": "researcher_interpretation",
+      "disposition": "coded",
+      "evidence_url": "https://www.crowleyisdtx.org/departments/bilingual-esl-program",
+      "grade_scope": "PK-5",
+      "notes": "Undated current district roster explicitly names MEADOWCREEK EL among six one-way Spanish DL campuses. Corroborated by 2026-27 enrollment page's bilingual PK4 campus placement roster (https://www.crowleyisdtx.org/parents-students/enrollment-student-registration/prekindergarten-programs); Spanish-speaking pupil eligibility per district two-way education page (https://www.crowleyisdtx.org/parents-students/academic-support/academic-excellence/two-way-education) establishes strand. District uses Gómez & Gómez subject-based instruction; no explicit numeric kindergarten time split, so do not infer 50/50. No backfill to earlier selection years on undated roster alone.",
+      "program_event": {
+        "first_school_year": "2026-27",
+        "kind": "operating",
+        "site_ids": [
+          "site_candidate-7d0b974b368b5f54a6a62cd7f3e11720"
+        ]
+      },
+      "reference_year": "2026-27",
+      "review_id": "83a89491-d4b2-4c0c-96be-be706082a445",
+      "reviewer": "ChatGPT (AI-assisted research)",
+      "school_id": "TX-S220912104",
+      "school_name": "MEADOWCREEK EL",
+      "selected_site_id": "site_candidate-7d0b974b368b5f54a6a62cd7f3e11720",
+      "source_locator": "Bilingual > Crowley ISD Bilingual Program Locations > Spanish Bilingual Dual Language One-Way Program",
+      "source_quote": "Spanish Bilingual Dual Language One-Way Program",
+      "source_school_year": null,
+      "supersedes_review_id": null
+    },
+    {
+      "changes": {},
+      "coded_at": "2026-12-20T14:29:23.736Z",
+      "coding_method": "researcher_interpretation",
+      "disposition": "needs_review",
+      "evidence_url": "https://www.crowleyisdtx.org/departments/bilingual-esl-program",
+      "grade_scope": "secondary",
+      "notes": "Existing secondary DL state-code candidate. Current public district bilingual roster is elementary-only, and secondary world language courses or former DL student codes are not proof of content instruction in another language. No campus-specific secondary DL pathway identified; do not mark ended or operating on this evidence.",
+      "reference_year": "2026-27",
+      "review_id": "0c04d0ca-eeee-47a6-96c5-2b4433478c36",
+      "reviewer": "ChatGPT (AI-assisted research)",
+      "school_id": "TX-S220912043",
+      "school_name": "SUMMER CREEK MIDDLE",
+      "selected_site_id": "site_candidate-82f13d9c7594530d85c33209d92d46e0",
+      "source_locator": "Bilingual and World Languages and Languages Other Than English",
+      "source_quote": "",
+      "source_school_year": null,
+      "supersedes_review_id": null
+    },
+    {
+      "changes": {},
+      "coded_at": "2026-12-20T14:29:23.736Z",
+      "coding_method": "researcher_interpretation",
+      "disposition": "needs_review",
+      "evidence_url": "https://www.crowleyisdtx.org/departments/bilingual-esl-program",
+      "grade_scope": "secondary",
+      "notes": "Existing secondary DL state-code candidate. Current public district bilingual roster is elementary-only, and secondary world language courses or former DL student codes are not proof of content instruction in another language. No campus-specific secondary DL pathway identified; do not mark ended or operating on this evidence.",
+      "reference_year": "2026-27",
+      "review_id": "f0a55258-7a00-4337-94a9-4e88b0e8903e",
+      "reviewer": "ChatGPT (AI-assisted research)",
+      "school_id": "TX-S220912042",
+      "school_name": "CROWLEY MIDDLE",
+      "selected_site_id": "site_candidate-9172f570f8aa5ca2a927aa929f294b23",
+      "source_locator": "Bilingual and World Languages and Languages Other Than English",
+      "source_quote": "",
+      "source_school_year": null,
+      "supersedes_review_id": null
+    },
+    {
+      "changes": {},
+      "coded_at": "2026-12-20T14:29:23.736Z",
+      "coding_method": "researcher_interpretation",
+      "disposition": "needs_review",
+      "evidence_url": "https://www.crowleyisdtx.org/departments/bilingual-esl-program",
+      "grade_scope": "secondary",
+      "notes": "Existing secondary DL state-code candidate. Current public district bilingual roster is elementary-only, and secondary world language courses or former DL student codes are not proof of content instruction in another language. No campus-specific secondary DL pathway identified; do not mark ended or operating on this evidence.",
+      "reference_year": "2026-27",
+      "review_id": "a3a7de3b-4d8e-472e-bfa2-ec8fcecd3d8c",
+      "reviewer": "ChatGPT (AI-assisted research)",
+      "school_id": "TX-S220912044",
+      "school_name": "RICHARD ALLIE MIDDLE",
+      "selected_site_id": "site_candidate-96fbad2ff79a555dbddf3ce2375f3712",
+      "source_locator": "Bilingual and World Languages and Languages Other Than English",
+      "source_quote": "",
+      "source_school_year": null,
+      "supersedes_review_id": null
+    }
+  ],
+  "submission": {
+    "github_actor": "bklawrence",
+    "hand_coded": true,
+    "issue_number": 264,
+    "issue_url": "https://github.com/bklawrence/dual-language-outcomes/issues/264",
+    "received_at": "2026-12-20T14:30:26.458540+00:00",
+    "submitted_at": "2026-12-20T14:29:45Z"
+  },
+  "version": 1
+}
