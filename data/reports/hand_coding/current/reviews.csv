@@ -17680,6 +17680,14 @@ e6a28a77-688d-49a1-a615-60852d508373,TX-S068901102,2026-27,True,ChatGPT (AI-assi
   ]
 }
 ",coded
+57475797-8afe-4062-b5d3-f46900607609,TX-S015905113,2025-26,True,ChatGPT (AI-assisted research),bklawrence,2026-12-20T15:48:56Z,researcher_interpretation,https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/4254/Eisd/84d9910f-f5b9-4ec7-9e01-006d52949ddc/Annual-Comprehensive-Financial-Report-2025-%28Board-Approved-1.15.26%29-fully-executed.pdf?disposition=inline#page=152,"District financial report Table 20 as of June 30, 2025 distinguishes this legacy campus ID from the newer Roosevelt Dual Language Academy (015905145). Legacy ROOSEVELT EL serves grades 4–5 in that report, with younger grades under newer ID. No K allocation or modern program identity should be transferred across IDs; investigate cohort continuity and eventual sunset, without assuming closure.",Building is shared with other grades and programs,"{}
+",,needs_review
+d7a88a30-e5ec-405f-90d0-53b15f7aa241,TX-S015905104,2026-27,True,ChatGPT (AI-assisted research),bklawrence,2026-12-20T15:48:56Z,researcher_interpretation,https://www.eisd.net/page/leadership-zone,"Oct. 27 2025 campus improvement plan (https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/4254/Eisd/ba503c64-69a4-4b38-b92e-e66bd69636f2/Roy_Cisneros_Elementary_School_-_Plan.pdf?disposition=inline#page=11) documents DL among special population services (strand), but district's undated Leadership Zone directory expressly calls this two-way, conflicting with the legacy one-way candidate. Jan 2026 district program overview omits Roy Cisneros; possible stale or changed program. Reconcile distinct cohort/population identity before confirming the one-way candidate or creating a two-way one.",Dual Language program (Two-way),"{}
+",,needs_review
+7b6b87d4-6251-4666-87e3-3e0205a90b20,TX-S015905112,2025-26,True,ChatGPT (AI-assisted research),bklawrence,2026-12-20T15:48:56Z,researcher_interpretation,https://schooldiscoverynetwork.org/school/loma-park-elementary/,"Current School Discovery Network description explicitly calls Loma Park one-way, and Jan 2026 district overview (https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/4254/Eisd/0356d248-68f8-4c69-83d7-75b84158a9a7/1.0-G2G-January-2026-%281%29.pdf?disposition=inline#page=22) highlights two-way at RDLA. This legacy two-way candidate cannot safely be confirmed as distinct; no closure inferred from omission.","one-way, dual language program","{}
+",,needs_review
+27e13903-833a-4381-a258-61c9d41c8d7f,TX-S015905114,2025-26,True,ChatGPT (AI-assisted research),bklawrence,2026-12-20T15:48:56Z,researcher_interpretation,https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/4254/Eisd/84d9910f-f5b9-4ec7-9e01-006d52949ddc/Annual-Comprehensive-Financial-Report-2025-%28Board-Approved-1.15.26%29-fully-executed.pdf?disposition=inline#page=152,"District financial report Table 20 as of June 30, 2025 distinguishes this legacy campus ID from the newer Stafford Visual & Performing Arts (015905144). Legacy STAFFORD EL serves grade 5 only in that report, with younger grades under newer ID. No K allocation or modern program identity should be transferred across IDs; investigate cohort continuity and eventual sunset, without assuming closure.",Building is shared with other grades and programs,"{}
+",,needs_review
 eba6eaf5-9a7f-4dd3-95f8-297e9095941c,TX-S214901104,2022-23,True,ChatGPT (AI-assisted research),bklawrence,2026-12-19T17:51:13Z,researcher_interpretation,https://core-docs.s3.amazonaws.com/documents/asset/uploaded_file/3116/JOHES/2478808/RIO_GRANDE_CITY_GRULLA_ISD_District_Improvement_Plan_22-23__1_.pdf#page=52,"Districtwide published program targets emergent bilinguals through grade five; campus is among the nine PK–5 elementary campuses enumerated in this plan and has a preexisting one-way DL evidence group in the inventory. Code the one-way program as a strand (restricted to eligible students) and Spanish/English, with dated historical provenance. The district student handbook also identifies one-way immersion and a separate early-exit model; do not treat the entire campus as dual language. Exact K language shares and continued 2026–27 site operation are not established.",One-Way Dual Language Program for Emergent Bilinguals ... in two languages (Spanish/English),"{
   ""delivery_structure"": {
     ""site_ids"": [
@@ -19604,6 +19612,130 @@ f3222878-4a89-4b9a-8eb5-318ff26bac70,WP-UT-S-e66767b62818,2025-26,True,bklawrenc
   }
 }
 ",,coded
+1dae3b45-46b3-48cb-af6f-12d4000dc959,TX-S015905112,2025-26,True,ChatGPT (AI-assisted research),bklawrence,2026-12-20T15:49:00Z,researcher_interpretation,https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/4254/Eisd/0356d248-68f8-4c69-83d7-75b84158a9a7/1.0-G2G-January-2026-%281%29.pdf?disposition=inline#page=22,"Jan. 2026 district board program overview lists LOMA PARK EL among DL campuses, with daily Spanish and English instruction and two-way identified at Roosevelt DLA. School Discovery Network campus listing explicitly identifies one-way (https://schooldiscoverynetwork.org/school/loma-park-elementary/); campus May 2025 plan confirms DL literacy interventions in K-2. One-way program serves selected emergent bilinguals, not a schoolwide model. No exact K allocation verified; no 2026-27 operation inferred.",Spanish & English instruction daily,"{
+  ""delivery_structure"": {
+    ""site_ids"": [
+      ""site_candidate-055e8cb8562b58af82fe8feee1dcf09c""
+    ],
+    ""value"": ""strand""
+  },
+  ""instruction_languages"": {
+    ""site_ids"": [
+      ""site_candidate-055e8cb8562b58af82fe8feee1dcf09c""
+    ],
+    ""value"": [
+      ""Spanish"",
+      ""English""
+    ]
+  },
+  ""population_model"": {
+    ""site_ids"": [
+      ""site_candidate-055e8cb8562b58af82fe8feee1dcf09c""
+    ],
+    ""value"": ""one_way""
+  }
+}
+","{
+  ""first_school_year"": ""2025-26"",
+  ""kind"": ""operating"",
+  ""site_ids"": [
+    ""site_candidate-055e8cb8562b58af82fe8feee1dcf09c""
+  ]
+}
+",coded
+b7eb5dce-4d89-4ea2-9543-e9ee51ffd17a,TX-S015905144,2025-26,True,ChatGPT (AI-assisted research),bklawrence,2026-12-20T15:49:00Z,researcher_interpretation,https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/4254/Eisd/0356d248-68f8-4c69-83d7-75b84158a9a7/1.0-G2G-January-2026-%281%29.pdf?disposition=inline#page=22,"Jan. 2026 district board program overview lists STAFFORD EL VISUAL AND PERFORMING ARTS among DL campuses, with daily Spanish and English instruction and two-way identified at Roosevelt DLA. Official Fine Arts Zone directory (https://www.eisd.net/page/fine-arts-zone) confirms one-way K-5 at Stafford Visual & Performing Arts, a different state ID from legacy Stafford Elementary. One-way program serves selected emergent bilinguals, not a schoolwide model. No exact K allocation verified; no 2026-27 operation inferred.",Spanish & English instruction daily,"{
+  ""delivery_structure"": {
+    ""site_ids"": [
+      ""site_candidate-2ca9cda968b856d79e5560b8a189373f""
+    ],
+    ""value"": ""strand""
+  },
+  ""instruction_languages"": {
+    ""site_ids"": [
+      ""site_candidate-2ca9cda968b856d79e5560b8a189373f""
+    ],
+    ""value"": [
+      ""Spanish"",
+      ""English""
+    ]
+  },
+  ""population_model"": {
+    ""site_ids"": [
+      ""site_candidate-2ca9cda968b856d79e5560b8a189373f""
+    ],
+    ""value"": ""one_way""
+  }
+}
+","{
+  ""first_school_year"": ""2025-26"",
+  ""kind"": ""operating"",
+  ""site_ids"": [
+    ""site_candidate-2ca9cda968b856d79e5560b8a189373f""
+  ]
+}
+",coded
+e283b696-9fed-4188-93d1-b44c5c948e82,TX-S015905117,2025-26,True,ChatGPT (AI-assisted research),bklawrence,2026-12-20T15:49:00Z,researcher_interpretation,https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/4254/Eisd/0356d248-68f8-4c69-83d7-75b84158a9a7/1.0-G2G-January-2026-%281%29.pdf?disposition=inline#page=22,"Jan. 2026 district board program overview lists H B GONZALEZ EL among DL campuses, with daily Spanish and English instruction and two-way identified at Roosevelt DLA. Existing one-way candidate consistent with board's school roster and RDLA-specific two-way designation; district early childhood directory (https://www.eisd.net/o/eisd/page/pre-k-headstart) confirms DL at H.B. Gonzalez PK-5. Jan 2026 board meeting describes bilingual and monolingual classes at HB Gonzalez. One-way program serves selected emergent bilinguals, not a schoolwide model. No exact K allocation verified; no 2026-27 operation inferred.",Spanish & English instruction daily,"{
+  ""delivery_structure"": {
+    ""site_ids"": [
+      ""site_candidate-2e05e6050dec566a9756eca7acceba1e""
+    ],
+    ""value"": ""strand""
+  },
+  ""instruction_languages"": {
+    ""site_ids"": [
+      ""site_candidate-2e05e6050dec566a9756eca7acceba1e""
+    ],
+    ""value"": [
+      ""Spanish"",
+      ""English""
+    ]
+  },
+  ""population_model"": {
+    ""site_ids"": [
+      ""site_candidate-2e05e6050dec566a9756eca7acceba1e""
+    ],
+    ""value"": ""one_way""
+  }
+}
+","{
+  ""first_school_year"": ""2025-26"",
+  ""kind"": ""operating"",
+  ""site_ids"": [
+    ""site_candidate-2e05e6050dec566a9756eca7acceba1e""
+  ]
+}
+",coded
+be0822c4-568e-4378-85fe-cddf03796731,TX-S015905142,2026-27,True,ChatGPT (AI-assisted research),bklawrence,2026-12-20T15:49:00Z,researcher_interpretation,https://www.eisd.net/page/leadership-zone,"District's undated current Leadership Zone directory expressly lists two-way DL for Las Palmas K-8. Campus plan dated October 27, 2025 (https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/4254/Eisd/e54868f2-3cab-485b-8bca-b4b71810a55f/Las_Palmas_Leadership_for_Girls_-_Plan.pdf?disposition=inline#page=20) describes bilingual/DL among special-population services, supporting strand rather than universal schoolwide immersion. January 2026 board slide (https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/4254/Eisd/0356d248-68f8-4c69-83d7-75b84158a9a7/1.0-G2G-January-2026-%281%29.pdf?disposition=inline#page=22) lists campus among DL sites but highlights 2Way at Roosevelt DLA, so do not backdate two-way confirmation; use current 2026-27 review, with undated source. No exact kindergarten allocation located.",Dual Language program (Two-way),"{
+  ""delivery_structure"": {
+    ""site_ids"": [
+      ""site_candidate-52da8891b1e153eb91dd9b207caf2d75""
+    ],
+    ""value"": ""strand""
+  },
+  ""instruction_languages"": {
+    ""site_ids"": [
+      ""site_candidate-52da8891b1e153eb91dd9b207caf2d75""
+    ],
+    ""value"": [
+      ""Spanish"",
+      ""English""
+    ]
+  },
+  ""population_model"": {
+    ""site_ids"": [
+      ""site_candidate-52da8891b1e153eb91dd9b207caf2d75""
+    ],
+    ""value"": ""two_way""
+  }
+}
+","{
+  ""first_school_year"": ""2026-27"",
+  ""kind"": ""operating"",
+  ""site_ids"": [
+    ""site_candidate-52da8891b1e153eb91dd9b207caf2d75""
+  ]
+}
+",coded
 1250f058-198e-440d-9b08-2865e8901ee2,TX-S101911108,2026-27,True,ChatGPT (AI-assisted research),bklawrence,2026-12-20T13:21:17Z,researcher_interpretation,https://highlands.gccisd.net/about-us,"The school serves grades 1–5 and has a separate DL subset. Kindergarten is instead at paired Hopper Primary campus (A117); do not assign Highlands a K model. Current site evidence is not backdated. District documents Spanish–English model (https://www.gccisd.net/academics/multilingual-migrant-education/migrant-education-programs); older one-way Hopper campus plan confirms Spanish/English instruction (https://www.gccisd.net/page/open/25382/0/Hopper%20Primary%202022-2023%20CIP.pdf#page=7). Language inferred from district model, not an independent campus schedule. 2025–26 district plan supports one-way operation (https://resources.finalsite.net/images/v1768373458/gccisdnet5/lhxblfq8tiunybpomnp4/GCCISD2025-2026DistrictImprovementPlan.pdf). The current allocation chart (https://resources.finalsite.net/images/v1782147721/gccisdnet5/uxtfx6yzrcv2mlajnkn2/AllocationPlan.pdf) lists Spanish foundational skills/ELA, mathematics and science, English ELD/social studies in K but no time shares; leave allocation blank.",Dual Language Program from 1st-3rd Grade,"{
   ""delivery_structure"": {
     ""site_ids"": [
