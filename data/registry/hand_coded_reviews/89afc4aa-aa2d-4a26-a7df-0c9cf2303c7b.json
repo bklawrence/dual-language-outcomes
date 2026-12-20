@@ -1,0 +1,33 @@
+{
+  "batch_id": "89afc4aa-aa2d-4a26-a7df-0c9cf2303c7b",
+  "records": [
+    {
+      "changes": {},
+      "coded_at": "2026-12-20T13:27:19.308Z",
+      "coding_method": "researcher_interpretation",
+      "disposition": "needs_review",
+      "evidence_url": "https://docs.google.com/forms/d/e/1FAIpQLSdokac5ZS_Fu-ZlE-RSLQataJ8yuXCQfZoTcFv03FvD0cBCmQ/viewform",
+      "grade_scope": "K-5",
+      "notes": "School appears in district two-way recruitment roster; legacy separate one-way site is not independently established. District TPRS 2025–26 indicates some one-way reporting districtwide, so do not merge or retire this candidate solely on the basis of two-way roster. Determine whether separate one-way classrooms existed, and if so which years and allocation.",
+      "reference_year": "2025-26",
+      "review_id": "608a1803-2580-4969-8713-cce1a7aff5ea",
+      "reviewer": "ChatGPT (AI-assisted research)",
+      "school_id": "TX-S015904108",
+      "school_name": "H W SCHULZE EL",
+      "selected_site_id": "site_candidate-cc30b90b1f9a51c6b01a79c78ba2f933",
+      "source_locator": "2025–26 district dual-language application describes two-way offering at Schulze",
+      "source_quote": "The goal of a two-way dual language program",
+      "source_school_year": "2025-26",
+      "supersedes_review_id": null
+    }
+  ],
+  "submission": {
+    "github_actor": "bklawrence",
+    "hand_coded": true,
+    "issue_number": 261,
+    "issue_url": "https://github.com/bklawrence/dual-language-outcomes/issues/261",
+    "received_at": "2026-12-20T13:28:36.036770+00:00",
+    "submitted_at": "2026-12-20T13:27:43Z"
+  },
+  "version": 1
+}
