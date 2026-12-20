@@ -1,0 +1,398 @@
+{
+  "batch_id": "807a2c86-8215-4719-a303-3baad5f8ff21",
+  "records": [
+    {
+      "changes": {
+        "delivery_structure": {
+          "site_ids": [
+            "site_candidate-577663288daa5d2aa43c28370a11706c"
+          ],
+          "value": "strand"
+        },
+        "elementary_allocation_model": {
+          "kindergarten_partner_language_pct": 50,
+          "site_ids": [
+            "site_candidate-577663288daa5d2aa43c28370a11706c"
+          ],
+          "value": "50/50"
+        },
+        "instruction_languages": {
+          "site_ids": [
+            "site_candidate-577663288daa5d2aa43c28370a11706c"
+          ],
+          "value": [
+            "Spanish",
+            "English"
+          ]
+        },
+        "population_model": {
+          "site_ids": [
+            "site_candidate-577663288daa5d2aa43c28370a11706c"
+          ],
+          "value": "one_way"
+        }
+      },
+      "coded_at": "2026-12-20T18:18:19.094Z",
+      "coding_method": "researcher_interpretation",
+      "disposition": "coded",
+      "evidence_url": "https://resources.finalsite.net/images/v1720183984/wacoisdorg/gm4d19bdzosbtdinok8x/finalenglishlearnersdepartmentgraphic-2023asoffall.pdf#page=1",
+      "grade_scope": "K",
+      "notes": "Official fall-2023 placement chart names campus and grade range PK-5; the 2023-24 DIP (https://resources.finalsite.net/images/v1724325990/wacoisdorg/tzamsz7wshdpe8lurytg/2023-2024DistrictImprovementPlans.pdf#page=62) corroborates eight named one-way sites (planned scale to PK-5). District 2022-23 design (https://resources.finalsite.net/images/v1720176372/wacoisdorg/tayqnde0qcev2w1ljjyo/Development_of_Biliteracy_Plan_Waco_ISD_2022-2023-gomez.pdf#page=2) labels K-1 as 50:50; district brochure (https://resources.finalsite.net/images/v1720176374/wacoisdorg/b8nbfrnuyrbepkcin6wn/One_Way_Dual_Language_Brochure_WISD_Final.pdf#page=2) specifies LPAC-identified EB-only participation. Thus strand, Spanish-English, nominal 50/50 model (not measured classroom minutes). Use chart's then-current grade scope rather than full intended rollout.",
+      "reference_year": "2023-24",
+      "review_id": "176eb274-90ca-466e-a5d6-a85c95ec8047",
+      "reviewer": "ChatGPT (AI-assisted research)",
+      "school_id": "TX-S161914112",
+      "school_name": "KENDRICK EL",
+      "selected_site_id": "site_candidate-577663288daa5d2aa43c28370a11706c",
+      "source_locator": "Fall 2023 district Emergent Bilingual Department program placement chart; one-way elementary campuses",
+      "source_quote": "One-Way Dual Language Immersion Program",
+      "source_school_year": "2023-24",
+      "supersedes_review_id": null
+    },
+    {
+      "changes": {
+        "delivery_structure": {
+          "site_ids": [
+            "site_candidate-600fc1bd64535bf690c73a1217bf5957"
+          ],
+          "value": "strand"
+        },
+        "elementary_allocation_model": {
+          "kindergarten_partner_language_pct": 50,
+          "site_ids": [
+            "site_candidate-600fc1bd64535bf690c73a1217bf5957"
+          ],
+          "value": "50/50"
+        },
+        "instruction_languages": {
+          "site_ids": [
+            "site_candidate-600fc1bd64535bf690c73a1217bf5957"
+          ],
+          "value": [
+            "Spanish",
+            "English"
+          ]
+        },
+        "population_model": {
+          "site_ids": [
+            "site_candidate-600fc1bd64535bf690c73a1217bf5957"
+          ],
+          "value": "one_way"
+        }
+      },
+      "coded_at": "2026-12-20T18:18:19.095Z",
+      "coding_method": "researcher_interpretation",
+      "disposition": "coded",
+      "evidence_url": "https://resources.finalsite.net/images/v1720183984/wacoisdorg/gm4d19bdzosbtdinok8x/finalenglishlearnersdepartmentgraphic-2023asoffall.pdf#page=1",
+      "grade_scope": "K",
+      "notes": "Official fall-2023 placement chart names campus and grade range PK-5; the 2023-24 DIP (https://resources.finalsite.net/images/v1724325990/wacoisdorg/tzamsz7wshdpe8lurytg/2023-2024DistrictImprovementPlans.pdf#page=62) corroborates eight named one-way sites (planned scale to PK-5). District 2022-23 design (https://resources.finalsite.net/images/v1720176372/wacoisdorg/tayqnde0qcev2w1ljjyo/Development_of_Biliteracy_Plan_Waco_ISD_2022-2023-gomez.pdf#page=2) labels K-1 as 50:50; district brochure (https://resources.finalsite.net/images/v1720176374/wacoisdorg/b8nbfrnuyrbepkcin6wn/One_Way_Dual_Language_Brochure_WISD_Final.pdf#page=2) specifies LPAC-identified EB-only participation. Thus strand, Spanish-English, nominal 50/50 model (not measured classroom minutes). Use chart's then-current grade scope rather than full intended rollout.",
+      "reference_year": "2023-24",
+      "review_id": "8c6f2fd7-38b8-4c6c-a12e-3db88e702e20",
+      "reviewer": "ChatGPT (AI-assisted research)",
+      "school_id": "TX-S161914105",
+      "school_name": "CEDAR RIDGE EL",
+      "selected_site_id": "site_candidate-600fc1bd64535bf690c73a1217bf5957",
+      "source_locator": "Fall 2023 district Emergent Bilingual Department program placement chart; one-way elementary campuses",
+      "source_quote": "One-Way Dual Language Immersion Program",
+      "source_school_year": "2023-24",
+      "supersedes_review_id": null
+    },
+    {
+      "changes": {
+        "delivery_structure": {
+          "site_ids": [
+            "site_candidate-631dac85d2555c9aa8b3a0e417e32341"
+          ],
+          "value": "strand"
+        },
+        "elementary_allocation_model": {
+          "kindergarten_partner_language_pct": 50,
+          "site_ids": [
+            "site_candidate-631dac85d2555c9aa8b3a0e417e32341"
+          ],
+          "value": "50/50"
+        },
+        "instruction_languages": {
+          "site_ids": [
+            "site_candidate-631dac85d2555c9aa8b3a0e417e32341"
+          ],
+          "value": [
+            "Spanish",
+            "English"
+          ]
+        },
+        "population_model": {
+          "site_ids": [
+            "site_candidate-631dac85d2555c9aa8b3a0e417e32341"
+          ],
+          "value": "one_way"
+        }
+      },
+      "coded_at": "2026-12-20T18:18:19.095Z",
+      "coding_method": "researcher_interpretation",
+      "disposition": "coded",
+      "evidence_url": "https://resources.finalsite.net/images/v1720183984/wacoisdorg/gm4d19bdzosbtdinok8x/finalenglishlearnersdepartmentgraphic-2023asoffall.pdf#page=1",
+      "grade_scope": "K",
+      "notes": "Official fall-2023 placement chart names campus and grade range PK3-4; the 2023-24 DIP (https://resources.finalsite.net/images/v1724325990/wacoisdorg/tzamsz7wshdpe8lurytg/2023-2024DistrictImprovementPlans.pdf#page=62) corroborates eight named one-way sites (planned scale to PK-5). District 2022-23 design (https://resources.finalsite.net/images/v1720176372/wacoisdorg/tayqnde0qcev2w1ljjyo/Development_of_Biliteracy_Plan_Waco_ISD_2022-2023-gomez.pdf#page=2) labels K-1 as 50:50; district brochure (https://resources.finalsite.net/images/v1720176374/wacoisdorg/b8nbfrnuyrbepkcin6wn/One_Way_Dual_Language_Brochure_WISD_Final.pdf#page=2) specifies LPAC-identified EB-only participation. Thus strand, Spanish-English, nominal 50/50 model (not measured classroom minutes). Use chart's then-current grade scope rather than full intended rollout.",
+      "reference_year": "2023-24",
+      "review_id": "c0fb1522-647c-48fc-b534-6fb723c26e19",
+      "reviewer": "ChatGPT (AI-assisted research)",
+      "school_id": "TX-S161914127",
+      "school_name": "LAKE AIR MONTESSORI SCHOOL",
+      "selected_site_id": "site_candidate-631dac85d2555c9aa8b3a0e417e32341",
+      "source_locator": "Fall 2023 district Emergent Bilingual Department program placement chart; one-way elementary campuses",
+      "source_quote": "One-Way Dual Language Immersion Program",
+      "source_school_year": "2023-24",
+      "supersedes_review_id": null
+    },
+    {
+      "changes": {
+        "delivery_structure": {
+          "site_ids": [
+            "site_candidate-723d88316c1f5c4cabfcf788c445ca3a"
+          ],
+          "value": "strand"
+        },
+        "elementary_allocation_model": {
+          "kindergarten_partner_language_pct": 50,
+          "site_ids": [
+            "site_candidate-723d88316c1f5c4cabfcf788c445ca3a"
+          ],
+          "value": "50/50"
+        },
+        "instruction_languages": {
+          "site_ids": [
+            "site_candidate-723d88316c1f5c4cabfcf788c445ca3a"
+          ],
+          "value": [
+            "Spanish",
+            "English"
+          ]
+        },
+        "population_model": {
+          "site_ids": [
+            "site_candidate-723d88316c1f5c4cabfcf788c445ca3a"
+          ],
+          "value": "one_way"
+        }
+      },
+      "coded_at": "2026-12-20T18:18:19.095Z",
+      "coding_method": "researcher_interpretation",
+      "disposition": "coded",
+      "evidence_url": "https://resources.finalsite.net/images/v1720183984/wacoisdorg/gm4d19bdzosbtdinok8x/finalenglishlearnersdepartmentgraphic-2023asoffall.pdf#page=1",
+      "grade_scope": "K",
+      "notes": "Official fall-2023 placement chart names campus and grade range PK-5; the 2023-24 DIP (https://resources.finalsite.net/images/v1724325990/wacoisdorg/tzamsz7wshdpe8lurytg/2023-2024DistrictImprovementPlans.pdf#page=62) corroborates eight named one-way sites (planned scale to PK-5). District 2022-23 design (https://resources.finalsite.net/images/v1720176372/wacoisdorg/tayqnde0qcev2w1ljjyo/Development_of_Biliteracy_Plan_Waco_ISD_2022-2023-gomez.pdf#page=2) labels K-1 as 50:50; district brochure (https://resources.finalsite.net/images/v1720176374/wacoisdorg/b8nbfrnuyrbepkcin6wn/One_Way_Dual_Language_Brochure_WISD_Final.pdf#page=2) specifies LPAC-identified EB-only participation. Thus strand, Spanish-English, nominal 50/50 model (not measured classroom minutes). Use chart's then-current grade scope rather than full intended rollout.",
+      "reference_year": "2023-24",
+      "review_id": "ce57f60c-afbf-48f9-946d-33dc480a6d2e",
+      "reviewer": "ChatGPT (AI-assisted research)",
+      "school_id": "TX-S161914103",
+      "school_name": "BELL'S HILL EL",
+      "selected_site_id": "site_candidate-723d88316c1f5c4cabfcf788c445ca3a",
+      "source_locator": "Fall 2023 district Emergent Bilingual Department program placement chart; one-way elementary campuses",
+      "source_quote": "One-Way Dual Language Immersion Program",
+      "source_school_year": "2023-24",
+      "supersedes_review_id": null
+    },
+    {
+      "changes": {
+        "delivery_structure": {
+          "site_ids": [
+            "site_candidate-8658904c20ae59a1a7df40186df9ccb9"
+          ],
+          "value": "strand"
+        },
+        "elementary_allocation_model": {
+          "kindergarten_partner_language_pct": 50,
+          "site_ids": [
+            "site_candidate-8658904c20ae59a1a7df40186df9ccb9"
+          ],
+          "value": "50/50"
+        },
+        "instruction_languages": {
+          "site_ids": [
+            "site_candidate-8658904c20ae59a1a7df40186df9ccb9"
+          ],
+          "value": [
+            "Spanish",
+            "English"
+          ]
+        },
+        "population_model": {
+          "site_ids": [
+            "site_candidate-8658904c20ae59a1a7df40186df9ccb9"
+          ],
+          "value": "one_way"
+        }
+      },
+      "coded_at": "2026-12-20T18:18:19.095Z",
+      "coding_method": "researcher_interpretation",
+      "disposition": "coded",
+      "evidence_url": "https://resources.finalsite.net/images/v1720183984/wacoisdorg/gm4d19bdzosbtdinok8x/finalenglishlearnersdepartmentgraphic-2023asoffall.pdf#page=1",
+      "grade_scope": "K",
+      "notes": "Official fall-2023 placement chart names campus and grade range PK-5; the 2023-24 DIP (https://resources.finalsite.net/images/v1724325990/wacoisdorg/tzamsz7wshdpe8lurytg/2023-2024DistrictImprovementPlans.pdf#page=62) corroborates eight named one-way sites (planned scale to PK-5). District 2022-23 design (https://resources.finalsite.net/images/v1720176372/wacoisdorg/tayqnde0qcev2w1ljjyo/Development_of_Biliteracy_Plan_Waco_ISD_2022-2023-gomez.pdf#page=2) labels K-1 as 50:50; district brochure (https://resources.finalsite.net/images/v1720176374/wacoisdorg/b8nbfrnuyrbepkcin6wn/One_Way_Dual_Language_Brochure_WISD_Final.pdf#page=2) specifies LPAC-identified EB-only participation. Thus strand, Spanish-English, nominal 50/50 model (not measured classroom minutes). Use chart's then-current grade scope rather than full intended rollout.",
+      "reference_year": "2023-24",
+      "review_id": "69c5970d-5d02-413f-8336-dff0d6d49b1e",
+      "reviewer": "ChatGPT (AI-assisted research)",
+      "school_id": "TX-S161914107",
+      "school_name": "DEAN HIGHLAND EL",
+      "selected_site_id": "site_candidate-8658904c20ae59a1a7df40186df9ccb9",
+      "source_locator": "Fall 2023 district Emergent Bilingual Department program placement chart; one-way elementary campuses",
+      "source_quote": "One-Way Dual Language Immersion Program",
+      "source_school_year": "2023-24",
+      "supersedes_review_id": null
+    },
+    {
+      "changes": {
+        "delivery_structure": {
+          "site_ids": [
+            "site_candidate-e182ca74bd6156b2bc0b1036897a7f6d"
+          ],
+          "value": "strand"
+        },
+        "elementary_allocation_model": {
+          "kindergarten_partner_language_pct": 50,
+          "site_ids": [
+            "site_candidate-e182ca74bd6156b2bc0b1036897a7f6d"
+          ],
+          "value": "50/50"
+        },
+        "instruction_languages": {
+          "site_ids": [
+            "site_candidate-e182ca74bd6156b2bc0b1036897a7f6d"
+          ],
+          "value": [
+            "Spanish",
+            "English"
+          ]
+        },
+        "population_model": {
+          "site_ids": [
+            "site_candidate-e182ca74bd6156b2bc0b1036897a7f6d"
+          ],
+          "value": "one_way"
+        }
+      },
+      "coded_at": "2026-12-20T18:18:19.095Z",
+      "coding_method": "researcher_interpretation",
+      "disposition": "coded",
+      "evidence_url": "https://resources.finalsite.net/images/v1720183984/wacoisdorg/gm4d19bdzosbtdinok8x/finalenglishlearnersdepartmentgraphic-2023asoffall.pdf#page=1",
+      "grade_scope": "K",
+      "notes": "Official fall-2023 placement chart names campus and grade range PK-4; the 2023-24 DIP (https://resources.finalsite.net/images/v1724325990/wacoisdorg/tzamsz7wshdpe8lurytg/2023-2024DistrictImprovementPlans.pdf#page=62) corroborates eight named one-way sites (planned scale to PK-5). District 2022-23 design (https://resources.finalsite.net/images/v1720176372/wacoisdorg/tayqnde0qcev2w1ljjyo/Development_of_Biliteracy_Plan_Waco_ISD_2022-2023-gomez.pdf#page=2) labels K-1 as 50:50; district brochure (https://resources.finalsite.net/images/v1720176374/wacoisdorg/b8nbfrnuyrbepkcin6wn/One_Way_Dual_Language_Brochure_WISD_Final.pdf#page=2) specifies LPAC-identified EB-only participation. Thus strand, Spanish-English, nominal 50/50 model (not measured classroom minutes). Use chart's then-current grade scope rather than full intended rollout.",
+      "reference_year": "2023-24",
+      "review_id": "a1db6823-ed1d-4d18-8499-34c389ea3d09",
+      "reviewer": "ChatGPT (AI-assisted research)",
+      "school_id": "TX-S161914106",
+      "school_name": "CRESTVIEW EL",
+      "selected_site_id": "site_candidate-e182ca74bd6156b2bc0b1036897a7f6d",
+      "source_locator": "Fall 2023 district Emergent Bilingual Department program placement chart; one-way elementary campuses",
+      "source_quote": "One-Way Dual Language Immersion Program",
+      "source_school_year": "2023-24",
+      "supersedes_review_id": null
+    },
+    {
+      "changes": {
+        "delivery_structure": {
+          "site_ids": [
+            "site_candidate-fb4bfd18d0d15316baa9dcf8869f4050"
+          ],
+          "value": "strand"
+        },
+        "elementary_allocation_model": {
+          "kindergarten_partner_language_pct": 50,
+          "site_ids": [
+            "site_candidate-fb4bfd18d0d15316baa9dcf8869f4050"
+          ],
+          "value": "50/50"
+        },
+        "instruction_languages": {
+          "site_ids": [
+            "site_candidate-fb4bfd18d0d15316baa9dcf8869f4050"
+          ],
+          "value": [
+            "Spanish",
+            "English"
+          ]
+        },
+        "population_model": {
+          "site_ids": [
+            "site_candidate-fb4bfd18d0d15316baa9dcf8869f4050"
+          ],
+          "value": "one_way"
+        }
+      },
+      "coded_at": "2026-12-20T18:18:19.095Z",
+      "coding_method": "researcher_interpretation",
+      "disposition": "coded",
+      "evidence_url": "https://resources.finalsite.net/images/v1720183984/wacoisdorg/gm4d19bdzosbtdinok8x/finalenglishlearnersdepartmentgraphic-2023asoffall.pdf#page=1",
+      "grade_scope": "K",
+      "notes": "Official fall-2023 placement chart names campus and grade range PK-5; the 2023-24 DIP (https://resources.finalsite.net/images/v1724325990/wacoisdorg/tzamsz7wshdpe8lurytg/2023-2024DistrictImprovementPlans.pdf#page=62) corroborates eight named one-way sites (planned scale to PK-5). District 2022-23 design (https://resources.finalsite.net/images/v1720176372/wacoisdorg/tayqnde0qcev2w1ljjyo/Development_of_Biliteracy_Plan_Waco_ISD_2022-2023-gomez.pdf#page=2) labels K-1 as 50:50; district brochure (https://resources.finalsite.net/images/v1720176374/wacoisdorg/b8nbfrnuyrbepkcin6wn/One_Way_Dual_Language_Brochure_WISD_Final.pdf#page=2) specifies LPAC-identified EB-only participation. Thus strand, Spanish-English, nominal 50/50 model (not measured classroom minutes). Use chart's then-current grade scope rather than full intended rollout.",
+      "reference_year": "2023-24",
+      "review_id": "9371a5ff-a572-4fad-a66a-ab3bce780d4f",
+      "reviewer": "ChatGPT (AI-assisted research)",
+      "school_id": "TX-S161914121",
+      "school_name": "PROVIDENT HEIGHTS EL",
+      "selected_site_id": "site_candidate-fb4bfd18d0d15316baa9dcf8869f4050",
+      "source_locator": "Fall 2023 district Emergent Bilingual Department program placement chart; one-way elementary campuses",
+      "source_quote": "One-Way Dual Language Immersion Program",
+      "source_school_year": "2023-24",
+      "supersedes_review_id": null
+    },
+    {
+      "changes": {
+        "delivery_structure": {
+          "site_ids": [
+            "site_candidate-577663288daa5d2aa43c28370a11706c"
+          ],
+          "value": "strand"
+        },
+        "elementary_allocation_model": {
+          "kindergarten_partner_language_pct": 50,
+          "site_ids": [
+            "site_candidate-577663288daa5d2aa43c28370a11706c"
+          ],
+          "value": "50/50"
+        },
+        "instruction_languages": {
+          "site_ids": [
+            "site_candidate-577663288daa5d2aa43c28370a11706c"
+          ],
+          "value": [
+            "Spanish",
+            "English"
+          ]
+        },
+        "population_model": {
+          "site_ids": [
+            "site_candidate-577663288daa5d2aa43c28370a11706c"
+          ],
+          "value": "one_way"
+        }
+      },
+      "coded_at": "2026-12-20T18:18:19.095Z",
+      "coding_method": "researcher_interpretation",
+      "disposition": "coded",
+      "evidence_url": "https://resources.finalsite.net/images/v1730477830/wacoisdorg/jbhjtdikra3zhtawab8g/KendrickElementarySchool-Goals_PerformanceObjectives_Strategies.pdf#page=14",
+      "grade_scope": "K",
+      "notes": "Direct 2024-25 campus evidence of ongoing dual language, in conjunction with the fall 2023 placement chart (https://resources.finalsite.net/images/v1720183984/wacoisdorg/gm4d19bdzosbtdinok8x/finalenglishlearnersdepartmentgraphic-2023asoffall.pdf#page=1) specifying PK-5 one-way, 2024-25 district plan (https://resources.finalsite.net/images/v1730743004/wacoisdorg/qixhalk159pwsuf5rpfj/2024_2025_WacoIndependentSchoolDistrict_DIP.pdf#page=14) continuing designated-campus one-way PK-5, and published nominal district 50:50 K-1 design (https://resources.finalsite.net/images/v1720176372/wacoisdorg/tayqnde0qcev2w1ljjyo/Development_of_Biliteracy_Plan_Waco_ISD_2022-2023-gomez.pdf#page=2). No evidence of model change; ratio and grade scope carried forward as policy inference, not a separately measured time split.",
+      "reference_year": "2024-25",
+      "review_id": "dfcf08da-fdc1-45bb-ad4e-3336ad8a4421",
+      "reviewer": "ChatGPT (AI-assisted research)",
+      "school_id": "TX-S161914112",
+      "school_name": "KENDRICK EL",
+      "selected_site_id": "site_candidate-577663288daa5d2aa43c28370a11706c",
+      "source_locator": "2024–25 campus improvement plan, bilingual classrooms strategy",
+      "source_quote": "",
+      "source_school_year": "2024-25",
+      "supersedes_review_id": null
+    }
+  ],
+  "submission": {
+    "github_actor": "bklawrence",
+    "hand_coded": true,
+    "issue_number": 294,
+    "issue_url": "https://github.com/bklawrence/dual-language-outcomes/issues/294",
+    "received_at": "2026-12-20T18:19:20.501800+00:00",
+    "submitted_at": "2026-12-20T18:18:48Z"
+  },
+  "version": 1
+}

@@ -1,0 +1,225 @@
+{
+  "batch_id": "d43cbbfa-dded-4eb4-905f-0c8a32fa4cf7",
+  "records": [
+    {
+      "changes": {
+        "delivery_structure": {
+          "site_ids": [
+            "site_candidate-fb4bfd18d0d15316baa9dcf8869f4050"
+          ],
+          "value": "strand"
+        },
+        "elementary_allocation_model": {
+          "kindergarten_partner_language_pct": 50,
+          "site_ids": [
+            "site_candidate-fb4bfd18d0d15316baa9dcf8869f4050"
+          ],
+          "value": "50/50"
+        },
+        "instruction_languages": {
+          "site_ids": [
+            "site_candidate-fb4bfd18d0d15316baa9dcf8869f4050"
+          ],
+          "value": [
+            "Spanish",
+            "English"
+          ]
+        },
+        "population_model": {
+          "site_ids": [
+            "site_candidate-fb4bfd18d0d15316baa9dcf8869f4050"
+          ],
+          "value": "one_way"
+        }
+      },
+      "coded_at": "2026-12-20T18:18:19.095Z",
+      "coding_method": "researcher_interpretation",
+      "disposition": "coded",
+      "evidence_url": "https://www.kxxv.com/news/local-news/in-your-neighborhood/mclennan-county/waco-isd-students-celebrate-dia-de-los-muertos-with-ofrenda",
+      "grade_scope": "K",
+      "notes": "Direct 2024-25 campus evidence of ongoing dual language, in conjunction with the fall 2023 placement chart (https://resources.finalsite.net/images/v1720183984/wacoisdorg/gm4d19bdzosbtdinok8x/finalenglishlearnersdepartmentgraphic-2023asoffall.pdf#page=1) specifying PK-5 one-way, 2024-25 district plan (https://resources.finalsite.net/images/v1730743004/wacoisdorg/qixhalk159pwsuf5rpfj/2024_2025_WacoIndependentSchoolDistrict_DIP.pdf#page=14) continuing designated-campus one-way PK-5, and published nominal district 50:50 K-1 design (https://resources.finalsite.net/images/v1720176372/wacoisdorg/tayqnde0qcev2w1ljjyo/Development_of_Biliteracy_Plan_Waco_ISD_2022-2023-gomez.pdf#page=2). No evidence of model change; ratio and grade scope carried forward as policy inference, not a separately measured time split.",
+      "reference_year": "2024-25",
+      "review_id": "812d94dd-767f-40f4-9e84-bcc24aa5aa5c",
+      "reviewer": "ChatGPT (AI-assisted research)",
+      "school_id": "TX-S161914121",
+      "school_name": "PROVIDENT HEIGHTS EL",
+      "selected_site_id": "site_candidate-fb4bfd18d0d15316baa9dcf8869f4050",
+      "source_locator": "November 2024 campus reporting; dual language classroom",
+      "source_quote": "",
+      "source_school_year": "2024-25",
+      "supersedes_review_id": null
+    },
+    {
+      "changes": {},
+      "coded_at": "2026-12-20T18:18:19.095Z",
+      "coding_method": "researcher_interpretation",
+      "disposition": "coded",
+      "evidence_url": "https://meetings.boardbook.org/Public/DownloadAgenda/1965?meeting=701794#page=61",
+      "grade_scope": "elementary",
+      "notes": "TEA reassigned former Alta Vista campus code 161914101 to consolidated Kendrick, ending the former Kendrick identifier 161914112 as a separate program host from 2025-26. District board memo (https://meetings.boardbook.org/Public/DownloadAgenda/1965?meeting=700300#page=190) confirms specialized bilingual programming at both prior campuses and consolidation; current TEA record (https://rptsvr1.tea.texas.gov/cgi/sas/broker?_debug=0&_program=perfrept.perfmast.sas&_service=marykay&ccyy=2026&id=161914101&lev=C&prgopt=reports%2Facct%2Fsummary.sas) confirms new ID. The physical school/program did not cease; record only termination of the legacy ID as separately counted host. No destination candidate exists in current site extract, so a separate inventory issue requests addition of new ID with program continuity.",
+      "program_event": {
+        "first_school_year": "2025-26",
+        "kind": "ended",
+        "site_ids": [
+          "site_candidate-577663288daa5d2aa43c28370a11706c"
+        ]
+      },
+      "reference_year": "2025-26",
+      "review_id": "fd80fc71-7ecc-4026-86ad-b9eb196b0783",
+      "reviewer": "ChatGPT (AI-assisted research)",
+      "school_id": "TX-S161914112",
+      "school_name": "KENDRICK EL",
+      "selected_site_id": "site_candidate-577663288daa5d2aa43c28370a11706c",
+      "source_locator": "August 28, 2025 board minutes, pp. 61–62; closure and renaming",
+      "source_quote": "",
+      "source_school_year": "2025-26",
+      "supersedes_review_id": null
+    },
+    {
+      "changes": {
+        "delivery_structure": {
+          "site_ids": [
+            "site_candidate-631dac85d2555c9aa8b3a0e417e32341"
+          ],
+          "value": "strand"
+        },
+        "instruction_languages": {
+          "site_ids": [
+            "site_candidate-631dac85d2555c9aa8b3a0e417e32341"
+          ],
+          "value": [
+            "Spanish",
+            "English"
+          ]
+        }
+      },
+      "coded_at": "2026-12-20T18:18:19.095Z",
+      "coding_method": "researcher_interpretation",
+      "disposition": "coded",
+      "evidence_url": "https://lamms.wacoisd.org/programs-services/dual-language",
+      "grade_scope": "elementary",
+      "notes": "Campus explicitly describes separate dual language classrooms and Spanish/English content allocation. October 2026 district news (https://phe.wacoisd.org/district-news/~board/waco-independent-school-district-news/post/culture-community-waco-isd-celebrates-hispanic-heritage-month) directly names Lake Air second-grade dual language teacher and exhibit. 2023 placement chart (https://resources.finalsite.net/images/v1720183984/wacoisdorg/gm4d19bdzosbtdinok8x/finalenglishlearnersdepartmentgraphic-2023asoffall.pdf#page=1) documents earlier PK3-4 one-way; operating currently, but exact 2026-27 K enrollment, population mix and K percentage not explicitly re-confirmed. The current campus page's subject distribution broadly resembles older nominal one-way model, but do not assume minutes or current K ratio. No inference that entire Montessori magnet is DL.",
+      "program_event": {
+        "first_school_year": "2026-27",
+        "kind": "operating",
+        "site_ids": [
+          "site_candidate-631dac85d2555c9aa8b3a0e417e32341"
+        ]
+      },
+      "reference_year": "2026-27",
+      "review_id": "34ea8c88-4931-4a05-a56f-3824f233869b",
+      "reviewer": "ChatGPT (AI-assisted research)",
+      "school_id": "TX-S161914127",
+      "school_name": "LAKE AIR MONTESSORI SCHOOL",
+      "selected_site_id": "site_candidate-631dac85d2555c9aa8b3a0e417e32341",
+      "source_locator": "Lake Air Montessori current Dual Language program page; Oct 21, 2026 district report",
+      "source_quote": "",
+      "source_school_year": null,
+      "supersedes_review_id": null
+    },
+    {
+      "changes": {},
+      "coded_at": "2026-12-20T18:18:19.095Z",
+      "coding_method": "researcher_interpretation",
+      "disposition": "needs_review",
+      "evidence_url": "https://meetings.boardbook.org/Documents/WebViewer/1965?file=14591524",
+      "grade_scope": "elementary",
+      "notes": "District confirms ongoing one-way DLI and secondary pilot; current campus-specific elementary operation and allocation not disaggregated in the report. Historical one-way campus and 50/50 nominal policy established by https://resources.finalsite.net/images/v1720183984/wacoisdorg/gm4d19bdzosbtdinok8x/finalenglishlearnersdepartmentgraphic-2023asoffall.pdf#page=1 and https://resources.finalsite.net/images/v1720176372/wacoisdorg/tayqnde0qcev2w1ljjyo/Development_of_Biliteracy_Plan_Waco_ISD_2022-2023-gomez.pdf#page=2.  No closure inferred or unverified current K ratio coded.",
+      "reference_year": "2026-27",
+      "review_id": "d9325e96-1a62-4800-9567-19388a8d9ba8",
+      "reviewer": "ChatGPT (AI-assisted research)",
+      "school_id": "TX-S161914105",
+      "school_name": "CEDAR RIDGE EL",
+      "selected_site_id": "site_candidate-600fc1bd64535bf690c73a1217bf5957",
+      "source_locator": "October 29, 2026 annual bilingual evaluation, slides 4–8; district placement chart fall 2023",
+      "source_quote": "",
+      "source_school_year": null,
+      "supersedes_review_id": null
+    },
+    {
+      "changes": {},
+      "coded_at": "2026-12-20T18:18:19.095Z",
+      "coding_method": "researcher_interpretation",
+      "disposition": "needs_review",
+      "evidence_url": "https://meetings.boardbook.org/Documents/WebViewer/1965?file=14591524",
+      "grade_scope": "elementary",
+      "notes": "District confirms ongoing one-way DLI and secondary pilot; current campus-specific elementary operation and allocation not disaggregated in the report. Historical one-way campus and 50/50 nominal policy established by https://resources.finalsite.net/images/v1720183984/wacoisdorg/gm4d19bdzosbtdinok8x/finalenglishlearnersdepartmentgraphic-2023asoffall.pdf#page=1 and https://resources.finalsite.net/images/v1720176372/wacoisdorg/tayqnde0qcev2w1ljjyo/Development_of_Biliteracy_Plan_Waco_ISD_2022-2023-gomez.pdf#page=2.  No closure inferred or unverified current K ratio coded.",
+      "reference_year": "2026-27",
+      "review_id": "3568edc4-083e-4e42-ae27-bc6f3b403e6c",
+      "reviewer": "ChatGPT (AI-assisted research)",
+      "school_id": "TX-S161914103",
+      "school_name": "BELL'S HILL EL",
+      "selected_site_id": "site_candidate-723d88316c1f5c4cabfcf788c445ca3a",
+      "source_locator": "October 29, 2026 annual bilingual evaluation, slides 4–8; district placement chart fall 2023",
+      "source_quote": "",
+      "source_school_year": null,
+      "supersedes_review_id": null
+    },
+    {
+      "changes": {},
+      "coded_at": "2026-12-20T18:18:19.095Z",
+      "coding_method": "researcher_interpretation",
+      "disposition": "needs_review",
+      "evidence_url": "https://meetings.boardbook.org/Documents/WebViewer/1965?file=14591524",
+      "grade_scope": "elementary",
+      "notes": "District confirms ongoing one-way DLI and secondary pilot; current campus-specific elementary operation and allocation not disaggregated in the report. Historical one-way campus and 50/50 nominal policy established by https://resources.finalsite.net/images/v1720183984/wacoisdorg/gm4d19bdzosbtdinok8x/finalenglishlearnersdepartmentgraphic-2023asoffall.pdf#page=1 and https://resources.finalsite.net/images/v1720176372/wacoisdorg/tayqnde0qcev2w1ljjyo/Development_of_Biliteracy_Plan_Waco_ISD_2022-2023-gomez.pdf#page=2. TEA partnerships list indicates transition to Third Future Schools in 2026-27 (https://tea.texas.gov/school-and-district-information/texas-schools-charter-schools/texas-partnerships-sb-1882); verify continuity under new operator. No closure inferred or unverified current K ratio coded.",
+      "reference_year": "2026-27",
+      "review_id": "0f84934c-4541-42bf-9e59-e7b1d92658df",
+      "reviewer": "ChatGPT (AI-assisted research)",
+      "school_id": "TX-S161914107",
+      "school_name": "DEAN HIGHLAND EL",
+      "selected_site_id": "site_candidate-8658904c20ae59a1a7df40186df9ccb9",
+      "source_locator": "October 29, 2026 annual bilingual evaluation, slides 4–8; district placement chart fall 2023",
+      "source_quote": "",
+      "source_school_year": null,
+      "supersedes_review_id": null
+    },
+    {
+      "changes": {},
+      "coded_at": "2026-12-20T18:18:19.095Z",
+      "coding_method": "researcher_interpretation",
+      "disposition": "needs_review",
+      "evidence_url": "https://meetings.boardbook.org/Documents/WebViewer/1965?file=14591524",
+      "grade_scope": "elementary",
+      "notes": "District confirms ongoing one-way DLI and secondary pilot; current campus-specific elementary operation and allocation not disaggregated in the report. Historical one-way campus and 50/50 nominal policy established by https://resources.finalsite.net/images/v1720183984/wacoisdorg/gm4d19bdzosbtdinok8x/finalenglishlearnersdepartmentgraphic-2023asoffall.pdf#page=1 and https://resources.finalsite.net/images/v1720176372/wacoisdorg/tayqnde0qcev2w1ljjyo/Development_of_Biliteracy_Plan_Waco_ISD_2022-2023-gomez.pdf#page=2.  No closure inferred or unverified current K ratio coded.",
+      "reference_year": "2026-27",
+      "review_id": "55cba33f-99fa-4181-922d-401d6447cf0c",
+      "reviewer": "ChatGPT (AI-assisted research)",
+      "school_id": "TX-S161914106",
+      "school_name": "CRESTVIEW EL",
+      "selected_site_id": "site_candidate-e182ca74bd6156b2bc0b1036897a7f6d",
+      "source_locator": "October 29, 2026 annual bilingual evaluation, slides 4–8; district placement chart fall 2023",
+      "source_quote": "",
+      "source_school_year": null,
+      "supersedes_review_id": null
+    },
+    {
+      "changes": {},
+      "coded_at": "2026-12-20T18:18:19.095Z",
+      "coding_method": "researcher_interpretation",
+      "disposition": "needs_review",
+      "evidence_url": "https://meetings.boardbook.org/Documents/WebViewer/1965?file=14591524",
+      "grade_scope": "elementary",
+      "notes": "District confirms ongoing one-way DLI and secondary pilot; current campus-specific elementary operation and allocation not disaggregated in the report. Historical one-way campus and 50/50 nominal policy established by https://resources.finalsite.net/images/v1720183984/wacoisdorg/gm4d19bdzosbtdinok8x/finalenglishlearnersdepartmentgraphic-2023asoffall.pdf#page=1 and https://resources.finalsite.net/images/v1720176372/wacoisdorg/tayqnde0qcev2w1ljjyo/Development_of_Biliteracy_Plan_Waco_ISD_2022-2023-gomez.pdf#page=2.  No closure inferred or unverified current K ratio coded.",
+      "reference_year": "2026-27",
+      "review_id": "403ba3f5-140d-48b4-b7c3-b36d812ec731",
+      "reviewer": "ChatGPT (AI-assisted research)",
+      "school_id": "TX-S161914121",
+      "school_name": "PROVIDENT HEIGHTS EL",
+      "selected_site_id": "site_candidate-fb4bfd18d0d15316baa9dcf8869f4050",
+      "source_locator": "October 29, 2026 annual bilingual evaluation, slides 4–8; district placement chart fall 2023",
+      "source_quote": "",
+      "source_school_year": null,
+      "supersedes_review_id": null
+    }
+  ],
+  "submission": {
+    "github_actor": "bklawrence",
+    "hand_coded": true,
+    "issue_number": 293,
+    "issue_url": "https://github.com/bklawrence/dual-language-outcomes/issues/293",
+    "received_at": "2026-12-20T18:19:22.383423+00:00",
+    "submitted_at": "2026-12-20T18:18:45Z"
+  },
+  "version": 1
+}
