@@ -4130,6 +4130,44 @@ e9321e22-c5db-4d45-85aa-914c216179f2,CA-S-6926a60e003c,2025-26,True,bklawrence,b
   }
 }
 ",,coded
+5697dcde-a449-46ed-8caf-5b84954d5e3f,TX-S108906127,2025-26,True,ChatGPT (AI-assisted research),bklawrence,2026-12-20T12:43:34Z,researcher_interpretation,https://manuals.boardbook.org/Public/DownloadAgenda/1045?meeting=651355#page=180,"Spring 2025 district enrollment spreadsheet reproduced by McAllen PUEDE (https://rgvpuede.org/en/mcallen/), Sanchez column/section and campus totals, reports 227 DL students with DL PT code 4 (two_way; official TEA code table https://tealprod.tea.state.tx.us/TWEDS/94/0/0/0/CodeTable/List/13616). DL enrollment and district campus enrollment figures (https://manuals.boardbook.org/Public/DownloadAgenda/1045?meeting=705429#page=26) plus district program descriptions (https://www.mcallenisd.org/article/848056) support a strand rather than universal delivery. The regular program K rows list 36 DL students. EHBE(LOCAL) revision adopted September 24, 2024 as consent item 9.E (minutes pp. 3–4, motion approving items 9a–f passed 6–0 with one absent: https://meetings.boardbook.org/Documents/CustomMinutesForMeeting/1045?meeting=653794); district allocation is 50% English and 50% Spanish PK–5 (https://manuals.boardbook.org/Public/DownloadAgenda/1045?meeting=651355#page=180). Record K policy, not measured exposure. Source year 2024–25; reference 2025–26 is a researcher continuity selection from the earlier district roster and adopted policy, not a new campus census. The operating event records the documented 2024–25 participation only as its first supported year; 2026–27 actual operation requires newer evidence. Enrollment roster: https://docs.google.com/spreadsheets/d/1DEch_7oB4QrPgRxJ0wY8a8-LiV4SWk8h0OJwPkyEiUo/edit?usp=sharing",50 percent of their academic instruction in English and 50 percent in Spanish,"{
+  ""delivery_structure"": {
+    ""site_ids"": [
+      ""site_candidate-f9e83206503a5c6cb0134df3d48927c5""
+    ],
+    ""value"": ""strand""
+  },
+  ""elementary_allocation_model"": {
+    ""kindergarten_partner_language_pct"": 50,
+    ""site_ids"": [
+      ""site_candidate-f9e83206503a5c6cb0134df3d48927c5""
+    ],
+    ""value"": ""50/50""
+  },
+  ""instruction_languages"": {
+    ""site_ids"": [
+      ""site_candidate-f9e83206503a5c6cb0134df3d48927c5""
+    ],
+    ""value"": [
+      ""Spanish"",
+      ""English""
+    ]
+  },
+  ""population_model"": {
+    ""site_ids"": [
+      ""site_candidate-f9e83206503a5c6cb0134df3d48927c5""
+    ],
+    ""value"": ""two_way""
+  }
+}
+","{
+  ""first_school_year"": ""2024-25"",
+  ""kind"": ""operating"",
+  ""site_ids"": [
+    ""site_candidate-f9e83206503a5c6cb0134df3d48927c5""
+  ]
+}
+",coded
 d1c5984c-e3ba-4b5d-8f25-b3baa9544573,CA-S-14507c46de69,2025-26,True,bklawrence,bklawrence,2026-11-09T20:49:46Z,researcher_interpretation,http://www.lausd.k12.ca.us/lausd/offices/bulletins/lausdk12.tab,Funding,,"{
   ""delivery_structure"": {
     ""site_ids"": [
@@ -17328,3 +17366,290 @@ ab04b34c-ea4f-4c7c-a885-c50638861eab,TX-S101912483,2025-26,True,ChatGPT (AI-assi
   }
 }
 ",,coded
+08633303-22be-4c55-8d6e-b90b85668a62,TX-S108906114,2025-26,True,ChatGPT (AI-assisted research),bklawrence,2026-12-20T12:43:31Z,researcher_interpretation,https://manuals.boardbook.org/Public/DownloadAgenda/1045?meeting=651355#page=180,"Spring 2025 district enrollment spreadsheet reproduced by McAllen PUEDE (https://rgvpuede.org/en/mcallen/), Fields column/section and campus totals, reports 301 DL students with DL PT code 4 (two_way; official TEA code table https://tealprod.tea.state.tx.us/TWEDS/94/0/0/0/CodeTable/List/13616). DL enrollment and district campus enrollment figures (https://manuals.boardbook.org/Public/DownloadAgenda/1045?meeting=705429#page=26) plus district program descriptions (https://www.mcallenisd.org/article/848056) support a strand rather than universal delivery. The regular program K rows list 42 DL students. EHBE(LOCAL) revision adopted September 24, 2024 as consent item 9.E (minutes pp. 3–4, motion approving items 9a–f passed 6–0 with one absent: https://meetings.boardbook.org/Documents/CustomMinutesForMeeting/1045?meeting=653794); district allocation is 50% English and 50% Spanish PK–5 (https://manuals.boardbook.org/Public/DownloadAgenda/1045?meeting=651355#page=180). Record K policy, not measured exposure. Source year 2024–25; reference 2025–26 is a researcher continuity selection from the earlier district roster and adopted policy, not a new campus census. The operating event records the documented 2024–25 participation only as its first supported year; 2026–27 actual operation requires newer evidence. Enrollment roster: https://docs.google.com/spreadsheets/d/1DEch_7oB4QrPgRxJ0wY8a8-LiV4SWk8h0OJwPkyEiUo/edit?usp=sharing",50 percent of their academic instruction in English and 50 percent in Spanish,"{
+  ""delivery_structure"": {
+    ""site_ids"": [
+      ""site_candidate-313cdf5f4fbb51478bbe1d298c629fd5""
+    ],
+    ""value"": ""strand""
+  },
+  ""elementary_allocation_model"": {
+    ""kindergarten_partner_language_pct"": 50,
+    ""site_ids"": [
+      ""site_candidate-313cdf5f4fbb51478bbe1d298c629fd5""
+    ],
+    ""value"": ""50/50""
+  },
+  ""instruction_languages"": {
+    ""site_ids"": [
+      ""site_candidate-313cdf5f4fbb51478bbe1d298c629fd5""
+    ],
+    ""value"": [
+      ""Spanish"",
+      ""English""
+    ]
+  },
+  ""population_model"": {
+    ""site_ids"": [
+      ""site_candidate-313cdf5f4fbb51478bbe1d298c629fd5""
+    ],
+    ""value"": ""two_way""
+  }
+}
+","{
+  ""first_school_year"": ""2024-25"",
+  ""kind"": ""operating"",
+  ""site_ids"": [
+    ""site_candidate-313cdf5f4fbb51478bbe1d298c629fd5""
+  ]
+}
+",coded
+b96a9fcf-dc03-4a9c-bcfc-78f306632c98,TX-S108906128,2025-26,True,ChatGPT (AI-assisted research),bklawrence,2026-12-20T12:43:31Z,researcher_interpretation,https://manuals.boardbook.org/Public/DownloadAgenda/1045?meeting=651355#page=180,"Spring 2025 district enrollment spreadsheet reproduced by McAllen PUEDE (https://rgvpuede.org/en/mcallen/), Perez column/section and campus totals, reports 148 DL students with DL PT code 4 (two_way; official TEA code table https://tealprod.tea.state.tx.us/TWEDS/94/0/0/0/CodeTable/List/13616). DL enrollment and district campus enrollment figures (https://manuals.boardbook.org/Public/DownloadAgenda/1045?meeting=705429#page=26) plus district program descriptions (https://www.mcallenisd.org/article/848056) support a strand rather than universal delivery. The regular program K rows list 19 DL students. EHBE(LOCAL) revision adopted September 24, 2024 as consent item 9.E (minutes pp. 3–4, motion approving items 9a–f passed 6–0 with one absent: https://meetings.boardbook.org/Documents/CustomMinutesForMeeting/1045?meeting=653794); district allocation is 50% English and 50% Spanish PK–5 (https://manuals.boardbook.org/Public/DownloadAgenda/1045?meeting=651355#page=180). Record K policy, not measured exposure. Source year 2024–25; reference 2025–26 is a researcher continuity selection from the earlier district roster and adopted policy, not a new campus census. The operating event records the documented 2024–25 participation only as its first supported year; 2026–27 actual operation requires newer evidence. Enrollment roster: https://docs.google.com/spreadsheets/d/1DEch_7oB4QrPgRxJ0wY8a8-LiV4SWk8h0OJwPkyEiUo/edit?usp=sharing",50 percent of their academic instruction in English and 50 percent in Spanish,"{
+  ""delivery_structure"": {
+    ""site_ids"": [
+      ""site_candidate-487796a6260654808256ecc18a232e2f""
+    ],
+    ""value"": ""strand""
+  },
+  ""elementary_allocation_model"": {
+    ""kindergarten_partner_language_pct"": 50,
+    ""site_ids"": [
+      ""site_candidate-487796a6260654808256ecc18a232e2f""
+    ],
+    ""value"": ""50/50""
+  },
+  ""instruction_languages"": {
+    ""site_ids"": [
+      ""site_candidate-487796a6260654808256ecc18a232e2f""
+    ],
+    ""value"": [
+      ""Spanish"",
+      ""English""
+    ]
+  },
+  ""population_model"": {
+    ""site_ids"": [
+      ""site_candidate-487796a6260654808256ecc18a232e2f""
+    ],
+    ""value"": ""two_way""
+  }
+}
+","{
+  ""first_school_year"": ""2024-25"",
+  ""kind"": ""operating"",
+  ""site_ids"": [
+    ""site_candidate-487796a6260654808256ecc18a232e2f""
+  ]
+}
+",coded
+ca23cf12-e774-42a8-b745-a2bba32f0602,TX-S108906123,2025-26,True,ChatGPT (AI-assisted research),bklawrence,2026-12-20T12:43:31Z,researcher_interpretation,https://manuals.boardbook.org/Public/DownloadAgenda/1045?meeting=651355#page=180,"Spring 2025 district enrollment spreadsheet reproduced by McAllen PUEDE (https://rgvpuede.org/en/mcallen/), McAuliffe column/section and campus totals, reports 150 DL students with DL PT code 5 (one_way; official TEA code table https://tealprod.tea.state.tx.us/TWEDS/94/0/0/0/CodeTable/List/13616). DL enrollment and district campus enrollment figures (https://manuals.boardbook.org/Public/DownloadAgenda/1045?meeting=705429#page=26) plus district program descriptions (https://www.mcallenisd.org/article/848056) support a strand rather than universal delivery. The regular program K rows list 21 DL students. EHBE(LOCAL) revision adopted September 24, 2024 as consent item 9.E (minutes pp. 3–4, motion approving items 9a–f passed 6–0 with one absent: https://meetings.boardbook.org/Documents/CustomMinutesForMeeting/1045?meeting=653794); district allocation is 50% English and 50% Spanish PK–5 (https://manuals.boardbook.org/Public/DownloadAgenda/1045?meeting=651355#page=180). Record K policy, not measured exposure. Source year 2024–25; reference 2025–26 is a researcher continuity selection from the earlier district roster and adopted policy, not a new campus census. The operating event records the documented 2024–25 participation only as its first supported year; 2026–27 actual operation requires newer evidence. Enrollment roster: https://docs.google.com/spreadsheets/d/1DEch_7oB4QrPgRxJ0wY8a8-LiV4SWk8h0OJwPkyEiUo/edit?usp=sharing",50 percent of their academic instruction in English and 50 percent in Spanish,"{
+  ""delivery_structure"": {
+    ""site_ids"": [
+      ""site_candidate-548902f1b4c7589d800b325f9e17ac25""
+    ],
+    ""value"": ""strand""
+  },
+  ""elementary_allocation_model"": {
+    ""kindergarten_partner_language_pct"": 50,
+    ""site_ids"": [
+      ""site_candidate-548902f1b4c7589d800b325f9e17ac25""
+    ],
+    ""value"": ""50/50""
+  },
+  ""instruction_languages"": {
+    ""site_ids"": [
+      ""site_candidate-548902f1b4c7589d800b325f9e17ac25""
+    ],
+    ""value"": [
+      ""Spanish"",
+      ""English""
+    ]
+  },
+  ""population_model"": {
+    ""site_ids"": [
+      ""site_candidate-548902f1b4c7589d800b325f9e17ac25""
+    ],
+    ""value"": ""one_way""
+  }
+}
+","{
+  ""first_school_year"": ""2024-25"",
+  ""kind"": ""operating"",
+  ""site_ids"": [
+    ""site_candidate-548902f1b4c7589d800b325f9e17ac25""
+  ]
+}
+",coded
+fcbbe175-93e4-4185-af4e-570d49674523,TX-S108906123,2025-26,True,ChatGPT (AI-assisted research),bklawrence,2026-12-20T12:43:31Z,researcher_interpretation,https://docs.google.com/spreadsheets/d/1DEch_7oB4QrPgRxJ0wY8a8-LiV4SWk8h0OJwPkyEiUo/edit?usp=sharing,"Earlier inventory includes two_way; spring 2025 district roster published by McAllen PUEDE (https://rgvpuede.org/en/mcallen/) shows only code 5 (one_way) at this campus among regular elementary program sections. Do not merge, overwrite, or declare end of separate historical site without corroboration; confirm transition year/grade, and whether this additional model still operates. TEA reference https://tealprod.tea.state.tx.us/TWEDS/94/0/0/0/CodeTable/List/13616. The enrolled model's strand, languages and allocation are being reviewed separately.",DL PT (4 or 5),"{}
+",,needs_review
+9326551d-a099-4052-8da6-706d67cd2447,TX-S108906048,2025-26,True,ChatGPT (AI-assisted research),bklawrence,2026-12-20T12:43:31Z,researcher_interpretation,https://docs.google.com/spreadsheets/d/1DEch_7oB4QrPgRxJ0wY8a8-LiV4SWk8h0OJwPkyEiUo/edit?usp=sharing,"Spring 2025 district enrollment spreadsheet reproduced by McAllen PUEDE (https://rgvpuede.org/en/mcallen/), Fossum column/section and campus totals, reports 91 DL students with DL PT code 4 (two_way; official TEA code table https://tealprod.tea.state.tx.us/TWEDS/94/0/0/0/CodeTable/List/13616). DL enrollment and district campus enrollment figures (https://manuals.boardbook.org/Public/DownloadAgenda/1045?meeting=705429#page=27) plus district program descriptions (https://www.mcallenisd.org/article/848056) support a strand rather than universal delivery. No kindergarten at secondary site. Spring 2026 information night advertised the 2026–27 program: https://www.mcallenisd.org/o/fossum/live-feed?page_no=6. Source year 2024–25; reference 2025–26 is a researcher continuity selection from the earlier district roster and adopted policy, not a new campus census. The operating event records the documented 2024–25 participation only as its first supported year; 2026–27 actual operation requires newer evidence. Enrollment roster: https://docs.google.com/spreadsheets/d/1DEch_7oB4QrPgRxJ0wY8a8-LiV4SWk8h0OJwPkyEiUo/edit?usp=sharing",DL PT (4 or 5),"{
+  ""delivery_structure"": {
+    ""site_ids"": [
+      ""site_candidate-7db6b777183b5acb903864bb2dc8cb30""
+    ],
+    ""value"": ""strand""
+  },
+  ""instruction_languages"": {
+    ""site_ids"": [
+      ""site_candidate-7db6b777183b5acb903864bb2dc8cb30""
+    ],
+    ""value"": [
+      ""Spanish"",
+      ""English""
+    ]
+  },
+  ""population_model"": {
+    ""site_ids"": [
+      ""site_candidate-7db6b777183b5acb903864bb2dc8cb30""
+    ],
+    ""value"": ""two_way""
+  }
+}
+","{
+  ""first_school_year"": ""2024-25"",
+  ""kind"": ""operating"",
+  ""site_ids"": [
+    ""site_candidate-7db6b777183b5acb903864bb2dc8cb30""
+  ]
+}
+",coded
+9b1df6b1-b23b-4bf8-8000-1a104af5f611,TX-S108906124,2025-26,True,ChatGPT (AI-assisted research),bklawrence,2026-12-20T12:43:31Z,researcher_interpretation,https://docs.google.com/spreadsheets/d/1DEch_7oB4QrPgRxJ0wY8a8-LiV4SWk8h0OJwPkyEiUo/edit?usp=sharing,"Spring 2025 district enrollment spreadsheet reproduced by McAllen PUEDE (https://rgvpuede.org/en/mcallen/), Gonzalez column/section and campus totals, reports 41 DL students with DL PT code 5 (one_way; official TEA code table https://tealprod.tea.state.tx.us/TWEDS/94/0/0/0/CodeTable/List/13616). DL enrollment and district campus enrollment figures (https://manuals.boardbook.org/Public/DownloadAgenda/1045?meeting=705429#page=26) plus district program descriptions (https://www.mcallenisd.org/article/848056) support a strand rather than universal delivery. No K, PK or first-grade regular-program rows in the spring 2025 Gonzalez column; students listed in grades 2–4. Do not assign a kindergarten allocation or infer a new entering cohort. Source year 2024–25; reference 2025–26 is a researcher continuity selection from the earlier district roster and adopted policy, not a new campus census. The operating event records the documented 2024–25 participation only as its first supported year; 2026–27 actual operation requires newer evidence. Enrollment roster: https://docs.google.com/spreadsheets/d/1DEch_7oB4QrPgRxJ0wY8a8-LiV4SWk8h0OJwPkyEiUo/edit?usp=sharing",DL PT (4 or 5),"{
+  ""delivery_structure"": {
+    ""site_ids"": [
+      ""site_candidate-996746b52cbf5b1694384d7da9bd3306""
+    ],
+    ""value"": ""strand""
+  },
+  ""instruction_languages"": {
+    ""site_ids"": [
+      ""site_candidate-996746b52cbf5b1694384d7da9bd3306""
+    ],
+    ""value"": [
+      ""Spanish"",
+      ""English""
+    ]
+  },
+  ""population_model"": {
+    ""site_ids"": [
+      ""site_candidate-996746b52cbf5b1694384d7da9bd3306""
+    ],
+    ""value"": ""one_way""
+  }
+}
+","{
+  ""first_school_year"": ""2024-25"",
+  ""kind"": ""operating"",
+  ""site_ids"": [
+    ""site_candidate-996746b52cbf5b1694384d7da9bd3306""
+  ]
+}
+",coded
+9bc2d696-f50c-4370-9754-a610e650146c,TX-S108906128,2025-26,True,ChatGPT (AI-assisted research),bklawrence,2026-12-20T12:43:31Z,researcher_interpretation,https://docs.google.com/spreadsheets/d/1DEch_7oB4QrPgRxJ0wY8a8-LiV4SWk8h0OJwPkyEiUo/edit?usp=sharing,"Earlier inventory includes one_way; spring 2025 district roster published by McAllen PUEDE (https://rgvpuede.org/en/mcallen/) shows only code 4 (two_way) at this campus among regular elementary program sections. Do not merge, overwrite, or declare end of separate historical site without corroboration; confirm transition year/grade, and whether this additional model still operates. TEA reference https://tealprod.tea.state.tx.us/TWEDS/94/0/0/0/CodeTable/List/13616. The enrolled model's strand, languages and allocation are being reviewed separately.",DL PT (4 or 5),"{}
+",,needs_review
+10a8f855-dc53-4ad3-8171-b2bffcc80ea5,TX-S108906107,2025-26,True,ChatGPT (AI-assisted research),bklawrence,2026-12-20T12:43:31Z,researcher_interpretation,https://manuals.boardbook.org/Public/DownloadAgenda/1045?meeting=651355#page=180,"Spring 2025 district enrollment spreadsheet reproduced by McAllen PUEDE (https://rgvpuede.org/en/mcallen/), Jackson column/section and campus totals, reports 129 DL students with DL PT code 5 (one_way; official TEA code table https://tealprod.tea.state.tx.us/TWEDS/94/0/0/0/CodeTable/List/13616). DL enrollment and district campus enrollment figures (https://manuals.boardbook.org/Public/DownloadAgenda/1045?meeting=705429#page=26) plus district program descriptions (https://www.mcallenisd.org/article/848056) support a strand rather than universal delivery. The regular program K rows list 15 DL students. EHBE(LOCAL) revision adopted September 24, 2024 as consent item 9.E (minutes pp. 3–4, motion approving items 9a–f passed 6–0 with one absent: https://meetings.boardbook.org/Documents/CustomMinutesForMeeting/1045?meeting=653794); district allocation is 50% English and 50% Spanish PK–5 (https://manuals.boardbook.org/Public/DownloadAgenda/1045?meeting=651355#page=180). Record K policy, not measured exposure. Source year 2024–25; reference 2025–26 is a researcher continuity selection from the earlier district roster and adopted policy, not a new campus census. The operating event records the documented 2024–25 participation only as its first supported year; 2026–27 actual operation requires newer evidence. Enrollment roster: https://docs.google.com/spreadsheets/d/1DEch_7oB4QrPgRxJ0wY8a8-LiV4SWk8h0OJwPkyEiUo/edit?usp=sharing",50 percent of their academic instruction in English and 50 percent in Spanish,"{
+  ""delivery_structure"": {
+    ""site_ids"": [
+      ""site_candidate-d0778da814b356749af7e68c2c73cac5""
+    ],
+    ""value"": ""strand""
+  },
+  ""elementary_allocation_model"": {
+    ""kindergarten_partner_language_pct"": 50,
+    ""site_ids"": [
+      ""site_candidate-d0778da814b356749af7e68c2c73cac5""
+    ],
+    ""value"": ""50/50""
+  },
+  ""instruction_languages"": {
+    ""site_ids"": [
+      ""site_candidate-d0778da814b356749af7e68c2c73cac5""
+    ],
+    ""value"": [
+      ""Spanish"",
+      ""English""
+    ]
+  },
+  ""population_model"": {
+    ""site_ids"": [
+      ""site_candidate-d0778da814b356749af7e68c2c73cac5""
+    ],
+    ""value"": ""one_way""
+  }
+}
+","{
+  ""first_school_year"": ""2024-25"",
+  ""kind"": ""operating"",
+  ""site_ids"": [
+    ""site_candidate-d0778da814b356749af7e68c2c73cac5""
+  ]
+}
+",coded
+9b4ab546-b3f0-4948-b0f7-adc7f5678203,TX-S108906011,2025-26,True,ChatGPT (AI-assisted research),bklawrence,2026-12-20T12:43:31Z,researcher_interpretation,https://docs.google.com/spreadsheets/d/1DEch_7oB4QrPgRxJ0wY8a8-LiV4SWk8h0OJwPkyEiUo/edit?usp=sharing,"Spring 2025 district enrollment spreadsheet reproduced by McAllen PUEDE (https://rgvpuede.org/en/mcallen/), AECHS column/section and campus totals, reports 40 DL students with DL PT code 4 (two_way; official TEA code table https://tealprod.tea.state.tx.us/TWEDS/94/0/0/0/CodeTable/List/13616). DL enrollment and district campus enrollment figures (https://manuals.boardbook.org/Public/DownloadAgenda/1045?meeting=705429#page=27) plus district program descriptions (https://www.mcallenisd.org/article/848056) support a strand rather than universal delivery. No kindergarten at secondary site. April 28 2026 board report confirms Achieve DL participants (not merely Spanish electives): https://manuals.boardbook.org/Public/DownloadAgenda/1045?meeting=741640#page=137. Source year 2024–25; reference 2025–26 is a researcher continuity selection from the earlier district roster and adopted policy, not a new campus census. The operating event records the documented 2024–25 participation only as its first supported year; 2026–27 actual operation requires newer evidence. Enrollment roster: https://docs.google.com/spreadsheets/d/1DEch_7oB4QrPgRxJ0wY8a8-LiV4SWk8h0OJwPkyEiUo/edit?usp=sharing",DL PT (4 or 5),"{
+  ""delivery_structure"": {
+    ""site_ids"": [
+      ""site_candidate-de96674cd884529b80419b2d4905a52c""
+    ],
+    ""value"": ""strand""
+  },
+  ""instruction_languages"": {
+    ""site_ids"": [
+      ""site_candidate-de96674cd884529b80419b2d4905a52c""
+    ],
+    ""value"": [
+      ""Spanish"",
+      ""English""
+    ]
+  },
+  ""population_model"": {
+    ""site_ids"": [
+      ""site_candidate-de96674cd884529b80419b2d4905a52c""
+    ],
+    ""value"": ""two_way""
+  }
+}
+","{
+  ""first_school_year"": ""2024-25"",
+  ""kind"": ""operating"",
+  ""site_ids"": [
+    ""site_candidate-de96674cd884529b80419b2d4905a52c""
+  ]
+}
+",coded
+212226e0-827d-4800-963a-ec8c8b9b000c,TX-S108906111,2025-26,True,ChatGPT (AI-assisted research),bklawrence,2026-12-20T12:43:31Z,researcher_interpretation,https://manuals.boardbook.org/Public/DownloadAgenda/1045?meeting=651355#page=180,"Spring 2025 district enrollment spreadsheet reproduced by McAllen PUEDE (https://rgvpuede.org/en/mcallen/), Milam column/section and campus totals, reports 136 DL students with DL PT code 5 (one_way; official TEA code table https://tealprod.tea.state.tx.us/TWEDS/94/0/0/0/CodeTable/List/13616). DL enrollment and district campus enrollment figures (https://manuals.boardbook.org/Public/DownloadAgenda/1045?meeting=705429#page=26) plus district program descriptions (https://www.mcallenisd.org/article/848056) support a strand rather than universal delivery. The regular program K rows list 19 DL students. EHBE(LOCAL) revision adopted September 24, 2024 as consent item 9.E (minutes pp. 3–4, motion approving items 9a–f passed 6–0 with one absent: https://meetings.boardbook.org/Documents/CustomMinutesForMeeting/1045?meeting=653794); district allocation is 50% English and 50% Spanish PK–5 (https://manuals.boardbook.org/Public/DownloadAgenda/1045?meeting=651355#page=180). Record K policy, not measured exposure. Source year 2024–25; reference 2025–26 is a researcher continuity selection from the earlier district roster and adopted policy, not a new campus census. The operating event records the documented 2024–25 participation only as its first supported year; 2026–27 actual operation requires newer evidence. Enrollment roster: https://docs.google.com/spreadsheets/d/1DEch_7oB4QrPgRxJ0wY8a8-LiV4SWk8h0OJwPkyEiUo/edit?usp=sharing",50 percent of their academic instruction in English and 50 percent in Spanish,"{
+  ""delivery_structure"": {
+    ""site_ids"": [
+      ""site_candidate-f0c1c9d9340f58bc83ee41707db02e3c""
+    ],
+    ""value"": ""strand""
+  },
+  ""elementary_allocation_model"": {
+    ""kindergarten_partner_language_pct"": 50,
+    ""site_ids"": [
+      ""site_candidate-f0c1c9d9340f58bc83ee41707db02e3c""
+    ],
+    ""value"": ""50/50""
+  },
+  ""instruction_languages"": {
+    ""site_ids"": [
+      ""site_candidate-f0c1c9d9340f58bc83ee41707db02e3c""
+    ],
+    ""value"": [
+      ""Spanish"",
+      ""English""
+    ]
+  },
+  ""population_model"": {
+    ""site_ids"": [
+      ""site_candidate-f0c1c9d9340f58bc83ee41707db02e3c""
+    ],
+    ""value"": ""one_way""
+  }
+}
+","{
+  ""first_school_year"": ""2024-25"",
+  ""kind"": ""operating"",
+  ""site_ids"": [
+    ""site_candidate-f0c1c9d9340f58bc83ee41707db02e3c""
+  ]
+}
+",coded
