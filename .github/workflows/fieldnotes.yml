@@ -9,6 +9,7 @@ on:
       - 'src/dl_outcomes/**'
       - 'config/**'
       - 'data/registry/hand_coded_reviews/**'
+      - 'data/registry/program_additions/**'
       - '.github/workflows/fieldnotes.yml'
   issues:
     types: [opened, reopened]
