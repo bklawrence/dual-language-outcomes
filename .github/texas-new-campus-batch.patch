@@ -1,0 +1,572 @@
+diff --git a/data/provenance/edc_v3_1_2022_2025/archived_dependencies.json b/data/provenance/edc_v3_1_2022_2025/archived_dependencies.json
+index 1c7cdcd..cf8ef11 100644
+--- a/data/provenance/edc_v3_1_2022_2025/archived_dependencies.json
++++ b/data/provenance/edc_v3_1_2022_2025/archived_dependencies.json
+@@ -22,6 +22,16 @@
+       "compression": "gzip",
+       "bytes_uncompressed": 51435,
+       "bytes_archived": 14080
++    },
++    {
++      "kind": "input",
++      "original_path": "data/curated/registry/identifier_crosswalk.csv",
++      "original_sha256": "144beda50101d1d2bcf30bb3c8eb26cde3b371debf9ffff26b8137fdea11a3e2",
++      "archive_path": "data/provenance/edc_v3_1_2022_2025/identifier_crosswalk.csv.gz",
++      "archive_sha256": "04ed2a443ae8e274321d34af2b0aaaaa45111132c4141bbea2e94b83423cd912",
++      "compression": "gzip",
++      "bytes_uncompressed": 3147387,
++      "bytes_archived": 656312
+     }
+   ]
+ }
+diff --git a/data/registry/program_additions/2026-12-21-texas-new-campuses.json b/data/registry/program_additions/2026-12-21-texas-new-campuses.json
+new file mode 100644
+index 0000000..50c6c32
+--- /dev/null
++++ b/data/registry/program_additions/2026-12-21-texas-new-campuses.json
+@@ -0,0 +1,153 @@
++{
++  "version": 2,
++  "records": [
++    {
++      "school_id": "TX-S043910120",
++      "new_school": {
++        "tea_campus_id": "043910120",
++        "nces_school_id": "483510006029",
++        "school_name": "HUFFMAN EL"
++      },
++      "program_key": "spanish-english-two-way",
++      "program_name": "Spanish-English Two-Way Dual Language",
++      "identity_evidence": "Exact TEA/NCES identity in saved 2024-25 CCD and AskTED. Separate Plano ISD choice-based track, not the Huffman attendance zones served by other one-way hosts. A distinct PK classroom expanded to K and then first grade; general education also operates.",
++      "observations": [
++        {
++          "school_year": "2024-25",
++          "population_model": "two_way",
++          "delivery_structure": "strand",
++          "grade_scope": "PK",
++          "instruction_languages": [
++            "English",
++            "Spanish"
++          ],
++          "source_url": "https://www.pisd.edu/about-our-district/long-range-facility-plan/centralized-programs",
++          "source_locator": "Centralized Programs, Pre-K: additional Huffman classroom beginning 2024-25",
++          "notes": "District states additional Huffman two-way PK classroom began in 2024-25. May 2024 board plans and August 2025 summer enrollment from Huffman and Daffron corroborate actual implementation. PK only; no K percentage.",
++          "corroborating_sources": [
++            {
++              "url": "https://pisd.community.diligentoneplatform.com/document/0b70aec7-ce16-4741-b13a-4b3c9c6acf2e/#page=5",
++              "locator": "May 2024 board update slide 5",
++              "notes": "Huffman PK, Daffron K in 2024-25."
++            },
++            {
++              "url": "https://pisd.community.diligentoneplatform.com/document/62d524d4-cedb-45ad-8c6f-0553cba27a9e/#page=4",
++              "locator": "August 2025 summer learning report p. 4",
++              "notes": "59 actual summer students from Daffron/Huffman combined, not a campus-specific count."
++            }
++          ]
++        },
++        {
++          "school_year": "2025-26",
++          "population_model": "two_way",
++          "delivery_structure": "strand",
++          "grade_scope": "PK-K",
++          "instruction_languages": [
++            "English",
++            "Spanish"
++          ],
++          "source_url": "https://www.pisd.edu/departments-66/multilingual-services/two-way-dual-language-immersion-program/instructional-program",
++          "source_locator": "Instructional Program FAQ, 2025-26 Huffman grades and Language Allocation",
++          "notes": "District explicitly identifies Huffman PK and K, with 50/50 Spanish-English content policy. April 2026 campus PTA confirms operating Spanish two-way program and application process, hence strand.",
++          "corroborating_sources": [
++            {
++              "url": "https://huffmanpta.membershiptoolkit.com/story/491545",
++              "locator": "April 7 2026 PTA program note",
++              "notes": "Confirms two-way choice program and PK/K applications."
++            },
++            {
++              "url": "https://huffman.pisd.edu/academic-support/dual-language",
++              "locator": "Campus dual-language page",
++              "notes": "Campus describes PK and K Spanish-English instruction."
++            }
++          ],
++          "kindergarten_allocation": {
++            "partner_language_pct": 50,
++            "source_url": "https://www.pisd.edu/departments-66/multilingual-services/two-way-dual-language-immersion-program/instructional-program",
++            "source_locator": "Instructional Program, Language Allocation: PK through grade 5",
++            "notes": "Explicit equal Spanish and English instructional policy by grade for two-way only. Applies to the named K year; not observed classroom time."
++          }
++        },
++        {
++          "school_year": "2026-27",
++          "population_model": "two_way",
++          "delivery_structure": "strand",
++          "grade_scope": "PK-1",
++          "instruction_languages": [
++            "English",
++            "Spanish"
++          ],
++          "source_url": "https://resources.finalsite.net/images/v1793632799/pisdedu/orovd0tniysswpaquncf/HuffmanElementaryPlan.pdf#page=5",
++          "source_locator": "October 23 2026 campus improvement plan p. 5",
++          "notes": "CIP reports actual extension into first grade. District expands by one grade annually and retains 50/50 policy. Application-based strand within an elementary campus.",
++          "corroborating_sources": [
++            {
++              "url": "https://www.pisd.edu/departments-66/multilingual-services/two-way-dual-language-immersion-program/instructional-program",
++              "locator": "District language allocation and expansion",
++              "notes": "Explicit 50/50 in PK through 5, with one grade added each year."
++            },
++            {
++              "url": "https://www.pisd.edu/departments-66/multilingual-services/dual-languagebilingual-campus-list",
++              "locator": "Current host roster",
++              "notes": "Huffman named as two-way host."
++            }
++          ],
++          "kindergarten_allocation": {
++            "partner_language_pct": 50,
++            "source_url": "https://www.pisd.edu/departments-66/multilingual-services/two-way-dual-language-immersion-program/instructional-program",
++            "source_locator": "Instructional Program, Language Allocation: PK through grade 5",
++            "notes": "Explicit equal Spanish and English instructional policy by grade for two-way only. Applies to the named K year; not observed classroom time."
++          }
++        }
++      ]
++    },
++    {
++      "school_id": "TX-S057916110",
++      "new_school": {
++        "tea_campus_id": "057916110",
++        "nces_school_id": "483702004145",
++        "school_name": "NORTHWOOD HILLS EL"
++      },
++      "program_key": "spanish-english-two-way",
++      "program_name": "Spanish-English Two-Way Dual Language",
++      "identity_evidence": "Exact archived TEA/NCES match in CCD and AskTED. Campus distinguishes the lottery-entry academic Spanish-English two-way strand from general-education conversational Spanish Connection enrichment, not an academic immersion track.",
++      "observations": [
++        {
++          "school_year": "2026-27",
++          "population_model": "two_way",
++          "delivery_structure": "strand",
++          "grade_scope": "PK-1",
++          "instruction_languages": [
++            "English",
++            "Spanish"
++          ],
++          "source_url": "https://intranet.risd.org/index.php?articleID=96631463&pageID=smartSiteFeed&psqFeed=true",
++          "source_locator": "November 2026 district campus feature: Northwood Hills program",
++          "notes": "District feature describes currently operating academic two-way choice program. District timeline and campus launch notice identify PK/K/1 in 2026-27. Spanish Connection is conversational enrichment. No verified K ratio, do not transfer Stults Road policy.",
++          "corroborating_sources": [
++            {
++              "url": "https://schools.risd.org/NorthwoodHillsES/new-to-2026-27-language-learning-program/",
++              "locator": "Campus 2026-27 launch notice",
++              "notes": "PK/K/1 lottery pathway distinct from general education enrichment."
++            },
++            {
++              "url": "https://web.risd.org/multilingual/two-way-spanish-immersion/",
++              "locator": "Northwood Hills implementation timeline",
++              "notes": "PK/K/1 in 2026-27."
++            },
++            {
++              "url": "https://web.risd.org/multilingual/dual-language-overview/",
++              "locator": "District overview",
++              "notes": "Lists Northwood Hills as current two-way host."
++            },
++            {
++              "url": "https://schools.risd.org/NorthwoodHillsES/2027-28-two-way-dual-language-program-applications-open-nov-1-attend-a-campus-tour/",
++              "locator": "October–December 2026 campus visits",
++              "notes": "Current program experience before admissions for following year."
++            }
++          ]
++        }
++      ]
++    }
++  ]
++}
+diff --git a/data/registry/program_additions/2026-12-21-texas-parallel-tracks.json b/data/registry/program_additions/2026-12-21-texas-parallel-tracks.json
+index c1b6402..989e53e 100644
+--- a/data/registry/program_additions/2026-12-21-texas-parallel-tracks.json
++++ b/data/registry/program_additions/2026-12-21-texas-parallel-tracks.json
+@@ -116,6 +116,56 @@
+       "distinct_from_site_id": "site_candidate-c79328282ffe5a0a995aa27ddae45c8a",
+       "identity_evidence": "District separately lists Stults Road for Spanish one-way immersion and for the application/lottery two-way choice program. The campus two-way guide describes the latter program explicitly, so it is not a replacement label for the original one-way site.",
+       "observations": [
++        {
++          "school_year": "2023-24",
++          "population_model": "two_way",
++          "delivery_structure": "strand",
++          "grade_scope": "PK-K",
++          "instruction_languages": [
++            "English",
++            "Spanish"
++          ],
++          "source_url": "https://schools.risd.org/StultsRoadES/wp-content/uploads/sites/59/2026/01/Stults-Overview-Accessible.pdf#page=1",
++          "source_locator": "January 2026 campus overview p. 1, retrospective opening and first fifth-grade class",
++          "notes": "Campus confirms actual operation in 2023-24 and first fifth-grade graduation expected in 2029. January 2023 district announcement specified PK and K for fall 2023. Published launch grade scope corroborated by actual operation, not an audited grade roster; no K percentage assigned.",
++          "corroborating_sources": [
++            {
++              "url": "https://web.risd.org/home/dual-language-immersion-two-way-program-information-sessions/",
++              "locator": "January 18, 2023 district announcement",
++              "notes": "Announces PK/K two-way pilot for fall 2023."
++            },
++            {
++              "url": "https://lakehighlands.advocatemag.com/2025/01/09/dual-language-program-info-sessions-planned-at-stults-road-es/",
++              "locator": "January 9, 2025 report",
++              "notes": "Confirms actual 2023-24 implementation, separate choice enrollment."
++            }
++          ]
++        },
++        {
++          "school_year": "2024-25",
++          "population_model": "two_way",
++          "delivery_structure": "strand",
++          "grade_scope": "PK-1",
++          "instruction_languages": [
++            "English",
++            "Spanish"
++          ],
++          "source_url": "https://lakehighlands.advocatemag.com/2025/01/09/dual-language-program-info-sessions-planned-at-stults-road-es/",
++          "source_locator": "January 9, 2025 reporting of operating choice program and PK/K/1 enrollment",
++          "notes": "Contemporaneous reporting confirms continued operation and lottery enrollment in PK/K/1. Campus retrospective opening and subsequent rollout corroborate the published early grade scope, not an audited roster. Approximate early-grade Spanish time is not an exact K-specific schedule; leave K allocation unassigned.",
++          "corroborating_sources": [
++            {
++              "url": "https://schools.risd.org/StultsRoadES/wp-content/uploads/sites/59/2026/01/Stults-Overview-Accessible.pdf#page=1",
++              "locator": "Campus overview p. 1",
++              "notes": "Retrospective opening, languages and first fifth-grade cohort in 2029."
++            },
++            {
++              "url": "https://web.risd.org/multilingual/two-way-spanish-immersion/",
++              "locator": "District rollout",
++              "notes": "2025-26 PK-2, 2026-27 PK-3; no precise historical K ratio."
++            }
++          ]
++        },
+         {
+           "school_year": "2025-26",
+           "population_model": "two_way",
+diff --git a/data/registry/program_additions/README.md b/data/registry/program_additions/README.md
+index 233a3e9..631bf7e 100644
+--- a/data/registry/program_additions/README.md
++++ b/data/registry/program_additions/README.md
+@@ -25,3 +25,17 @@ change in the same track.
+   years. Frozen source-vintage and research-baseline identities are audited
+   separately and remain unchanged. Run `dl-outcomes build` and
+   `dl-outcomes validate` before committing the journal and generated data.
++
++A version-2 batch admits a newly verified Texas school identity as well as its
++first programme track. The `new_school` object records the exact nine-digit
++TEA campus ID, twelve-digit NCES ID and directory school name; the migration
++requires an exact, open public-school match in the archived 2024-25 Texas CCD
++directory and an existing district, rejects identifier collisions, and retains
++dated source membership and grade context. It does not join any school outcomes
++or alter the frozen baseline. The programme still requires year-specific
++operating evidence. For a new campus only, an optional
++`kindergarten_allocation` object records a source-supported Spanish/English
++policy (integer partner-language percentage, public source URL, locator and
++notes), only when that year's grade scope includes K. It does not establish
++observed instructional minutes or cohort exposure. Subsequent adjustments use
++Fieldnotes. Later-only campuses remain outside the 2025-26 reference queue.
+diff --git a/src/dl_outcomes/identity_audit.py b/src/dl_outcomes/identity_audit.py
+index ab8c800..7bb6699 100644
+--- a/src/dl_outcomes/identity_audit.py
++++ b/src/dl_outcomes/identity_audit.py
+@@ -19,10 +19,11 @@ def preserved_identity_fingerprint(root, table, state, current_ids, expected):
+     # Later source-backed tracks are separately validated by the registry
+     # additions migration. Remove only the exact IDs declared in that journal,
+     # never any arbitrary new candidate or an original source identity.
+-    if table == 'programs':
++    if table in {'schools', 'programs'}:
+         from .program_additions import identities, read_records
+-        added = {identities(r['school_id'], r['program_key'])[0]
+-                 for _, records in read_records(root) for r in records}
++        records = [r for _, batch in read_records(root) for r in batch]
++        added = ({r['school_id'] for r in records if 'new_school' in r} if table == 'schools'
++                 else {identities(r['school_id'], r['program_key'])[0] for r in records})
+         current_ids = set(current_ids) - added
+     path = root / EXPANSION
+     if path.exists():
+diff --git a/src/dl_outcomes/program_additions.py b/src/dl_outcomes/program_additions.py
+index a09ea65..58ceb37 100644
+--- a/src/dl_outcomes/program_additions.py
++++ b/src/dl_outcomes/program_additions.py
+@@ -1,4 +1,4 @@
+-"""Add separately documented programme tracks without changing source inventory IDs."""
++"""Add documented programme tracks and directory-verified new campus identities."""
+ import json
+ import re
+ from collections import defaultdict
+@@ -20,8 +20,11 @@ def identities(school_id, key):
+ def read_records(root):
+     for path in sorted((root / JOURNAL).glob('*.json')):
+         batch = json.loads(path.read_text())
+-        if set(batch) != {'version', 'records'} or batch['version'] != 1 or not isinstance(batch['records'], list):
++        if set(batch) != {'version', 'records'} or batch['version'] not in {1, 2} or not isinstance(batch['records'], list):
+             raise ValueError(f'Invalid programme additions batch: {path}')
++        if any(not isinstance(r, dict) or ('new_school' in r) != (batch['version'] == 2)
++               for r in batch['records']):
++            raise ValueError(f'Programme additions batch version does not match its identity scope: {path}')
+         yield path, batch['records']
+ 
+ 
+@@ -31,18 +34,23 @@ def required_text(record, field):
+ 
+ 
+ def validate_record(record, schools, original_sites):
+-    required = {'school_id', 'program_key', 'program_name', 'distinct_from_site_id', 'identity_evidence', 'observations'}
++    new_school = isinstance(record, dict) and 'new_school' in record
++    required = {'school_id', 'program_key', 'program_name', 'identity_evidence', 'observations',
++                'new_school' if new_school else 'distinct_from_site_id'}
+     if not isinstance(record, dict) or set(record) != required:
+         raise ValueError('Invalid programme addition fields')
+-    for field in required - {'observations'}:
++    for field in required - {'observations', 'new_school'}:
+         required_text(record, field)
+     if record['school_id'] not in schools:
+         raise ValueError('Programme addition requires an existing school identity')
+     if not re.fullmatch(r'[a-z0-9]+(?:-[a-z0-9]+)*', record['program_key']):
+         raise ValueError('Programme addition key must be a stable lowercase slug')
+-    parallel = original_sites.get(record['distinct_from_site_id'])
+-    if not parallel or parallel['school_id'] != record['school_id']:
+-        raise ValueError('Programme addition must identify a different existing site at this school')
++    if not new_school:
++        parallel = original_sites.get(record['distinct_from_site_id'])
++        if not parallel or parallel['school_id'] != record['school_id']:
++            raise ValueError('Programme addition must identify a different existing site at this school')
++    elif any(site['school_id'] == record['school_id'] for site in original_sites.values()):
++        raise ValueError('New-campus programme cannot duplicate an existing programme host')
+     observations = record['observations']
+     if not isinstance(observations, list) or not observations:
+         raise ValueError('Programme addition requires dated operating evidence')
+@@ -50,6 +58,10 @@ def validate_record(record, schools, original_sites):
+     for obs in observations:
+         fields = {'school_year', 'population_model', 'delivery_structure', 'grade_scope',
+                   'instruction_languages', 'source_url', 'source_locator', 'notes', 'corroborating_sources'}
++        allocation = obs.get('kindergarten_allocation') if isinstance(obs, dict) else None
++        if new_school and isinstance(obs, dict) and 'kindergarten_allocation' in obs:
++            fields = fields | {'kindergarten_allocation'}
++            validate_kindergarten_allocation(obs, allocation)
+         if not isinstance(obs, dict) or set(obs) != fields:
+             raise ValueError('Invalid programme addition observation fields')
+         if not year(obs['school_year']) or obs['school_year'] in seen:
+@@ -76,6 +88,66 @@ def validate_record(record, schools, original_sites):
+     return record
+ 
+ 
++def validate_kindergarten_allocation(obs, allocation):
++    """Optional explicit K policy attached to the new programme, never a PK proxy."""
++    from .baseline_selection import grade_set
++    fields = {'partner_language_pct', 'source_url', 'source_locator', 'notes'}
++    if not isinstance(allocation, dict) or set(allocation) != fields:
++        raise ValueError('Invalid new-campus kindergarten allocation evidence')
++    value = allocation['partner_language_pct']
++    if (type(value) is not int or not 0 <= value <= 100 or 0 not in (grade_set(obs.get('grade_scope')) or set())
++            or set(obs.get('instruction_languages', ())) != {'English', 'Spanish'}
++            or not web_url(allocation['source_url'])):
++        raise ValueError('A kindergarten policy requires documented K scope, Spanish/English and a supported percentage')
++    for key in ('source_locator', 'notes'):
++        required_text(allocation, key)
++
++
++def add_new_school(build, record, dataset, journal_source):
++    """Verify the exact native IDs against the already archived public CCD directory."""
++    campus = record['new_school']
++    if not isinstance(campus, dict) or set(campus) != {'tea_campus_id', 'nces_school_id', 'school_name'}:
++        raise ValueError('New Texas school requires exact TEA and NCES identifiers and directory name')
++    for key in campus:
++        required_text(campus, key)
++    tea, nces, name = (campus[k] for k in ('tea_campus_id', 'nces_school_id', 'school_name'))
++    sid = record['school_id']
++    if (not re.fullmatch(r'\d{9}', tea) or not re.fullmatch(r'48\d{10}', nces)
++            or sid != 'TX-S' + tea or (sid,) in build.tables['schools']):
++        raise ValueError('Invalid or duplicate new Texas school identity')
++    if any(r['entity_type'] == 'school' and (r['native_id'] in {tea, nces})
++           and r['namespace'] in {'TX_TEA_campus_id', 'NCES_school_id'}
++           for r in build.rows('identifiers')):
++        raise ValueError('New school would duplicate an existing official identifier')
++    if build.resolve('school', 'TX_TEA_campus_id', tea, year='2024-25', default=sid) != sid:
++        raise ValueError('New school would conflict with a reviewed identity mapping')
++    directory = build.root / 'data/raw/elementary_audit_2026_11_04/ccd_2024_tx.json'
++    metadata = directory.with_suffix('.metadata.json')
++    rows = [r for r in json.loads(directory.read_text())['results']
++            if r['ncessch'] == nces or r['seasch'] == tea[:6] + '-' + tea]
++    if (len(rows) != 1 or rows[0]['ncessch'] != nces or rows[0]['seasch'] != tea[:6] + '-' + tea
++            or rows[0]['school_name'] != name or rows[0]['state_leaid'] != 'TX-' + tea[:6]
++            or rows[0]['school_status'] != 1 or rows[0]['fips'] != 48 or rows[0]['year'] != 2024):
++        raise ValueError('New campus does not uniquely match the saved open Texas CCD identity')
++    row = rows[0]
++    # The original district is already registered; no guessed district identity.
++    did = build.resolve('district', 'TX_TEA_district_id', tea[:6], year='2024-25', default='TX-D' + tea[:6])
++    if (did,) not in build.tables['districts'] or build.tables['districts'][(did,)]['state_code'] != 'TX':
++        raise ValueError('New campus requires an existing Texas district identity')
++    source = build.source_file(dataset, directory, metadata=metadata)
++    build.school(sid, 'TX', name, source, namespace='TX_TEA_campus_id', native_id=tea,
++                 year='2024-25', screening='documented_public_academic_immersion')
++    build.identifier('school', sid, 'NCES_school_id', nces, source, year='2024-25', status='source_identifier')
++    build.membership(sid, did, source, 'NCES ' + nces, year='2024-25')
++    context = dict(row, snapshot_path=directory.relative_to(build.root).as_posix(), match_method='exact_reviewed_tea_nces_identity')
++    build.claim('school', sid, 'elementary_audit_school_grade_context', json.dumps(context, sort_keys=True),
++                source, 'ncessch=' + nces, year='2024-25', status='documented',
++                notes='Archived directory grades and campus identity, not proof of programme scope or an assessment link.')
++    build.claim('school', sid, 'reviewed_new_school', json.dumps(campus, sort_keys=True),
++                journal_source, tea, year='2024-25', status='documented',
++                method='exact_reviewed_tea_nces_identity', notes='Additive research identity; no historical programme or outcome attribution.')
++
++
+ def migrate(build):
+     batches = list(read_records(build.root))
+     if not batches:
+@@ -88,13 +160,16 @@ def migrate(build):
+         existing_names[site['school_id']].add(programs[site['program_id']]['program_name'].casefold())
+     dataset = build.dataset(DATASET, None, 'inventory', 'Reviewed additional programme tracks',
+                             'repo:' + JOURNAL, publisher='Project researchers',
+-                            notes='Separate source-backed tracks at existing schools; observations are dated, not reconstructed from campus outcomes.')
++                            notes='Source-backed tracks at existing or directory-verified new schools; observations are dated, not reconstructed from campus outcomes.')
+     readme = build.root / JOURNAL / 'README.md'
+     if readme.exists():
+         build.track_input(readme)
+     for path, records in batches:
+         journal_source = build.source_file(dataset, path)
+         for record in records:
++            if 'new_school' in record:
++                add_new_school(build, record, dataset, journal_source)
++                schools[record['school_id']] = build.tables['schools'][(record['school_id'],)]
+             validate_record(record, schools, original_sites)
+             school_id = record['school_id']
+             program_id, site_id = identities(school_id, record['program_key'])
+@@ -137,17 +212,31 @@ def migrate(build):
+                           eligibility_status='documented_public_academic_immersion', instructional_scope='academic_content_immersion',
+                           public_funding_status='public_district_programme', confirmation_method='reviewed_dated_campus_evidence',
+                           evidence_period_raw=yr, source_id=source, source_locator=locator, notes=notes)
++                allocation = obs.get('kindergarten_allocation')
++                if allocation:
++                    alloc_source = build.citation(dataset, allocation['source_url'], period=yr)
++                    partner = allocation['partner_language_pct']
++                    build.add('allocation_schedules', schedule_id=record_id('reviewed_kindergarten_policy', site_id, yr),
++                              site_id=site_id, school_id=school_id, school_year=yr, grade_scope='K',
++                              reported_model_label=f'{partner}/{100-partner}',
++                              percentage_basis='Spanish / English published instructional policy; realized classroom minutes not measured',
++                              schedule_status='reported_policy_requires_review', evidence_review_status='REVIEWED_EXPLICIT_K_POLICY',
++                              grade_support_status='EXPLICIT_GRADE', tested_cohort_exposure='not_established',
++                              evidence_period_raw=yr, source_id=alloc_source, source_locator=allocation['source_locator'],
++                              notes=allocation['notes'])
+                 for corroboration in obs['corroborating_sources']:
+                     src = build.citation(dataset, corroboration['url'], period=None)
+                     build.claim('program', program_id, 'reviewed_program_addition_corroboration',
+                                 corroboration['notes'], src, yr + ': ' + corroboration['locator'],
+                                 status='documented', method='reviewed_distinct_program_identity', import_source=journal_source)
+-    build.notes.append('Separate reviewed programme additions retain original school, program and site IDs and add no assessment attribution.')
++    build.notes.append('Reviewed school and programme additions retain original school, program and site IDs and add no assessment attribution.')
+ 
+ 
+ def original_inventory_tables(root, tables):
+     """Constrain old exact-set migration audits to their original input universe."""
+-    added = {identities(r['school_id'], r['program_key']) for _, records in read_records(root) for r in records}
++    records = [r for _, batch in read_records(root) for r in batch]
++    added = {identities(r['school_id'], r['program_key']) for r in records}
++    added_schools = {r['school_id'] for r in records if 'new_school' in r}
+     if not added:
+         return tables
+     programs, sites = map(set, zip(*added))
+@@ -156,9 +245,12 @@ def original_inventory_tables(root, tables):
+         if name == 'programs':
+             result[name] = [r for r in rows if r['program_id'] not in programs]
+         elif name == 'program_sites' or (rows and 'site_id' in rows[0]):
+-            result[name] = [r for r in rows if r['site_id'] not in sites]
+-        elif name == 'evidence_claims':
+-            result[name] = [r for r in rows if not (r['entity_type'] == 'program' and r['entity_id'] in programs)]
++            result[name] = [r for r in rows if r['site_id'] not in sites and r.get('school_id') not in added_schools]
++        elif rows and 'school_id' in rows[0]:
++            result[name] = [r for r in rows if r['school_id'] not in added_schools]
++        elif name in {'identifiers', 'evidence_claims', 'reporting_units'}:
++            result[name] = [r for r in rows if not ((r['entity_type'] == 'program' and r['entity_id'] in programs)
++                        or (r['entity_type'] == 'school' and r['entity_id'] in added_schools))]
+     return result
+ 
+ 
+diff --git a/tests/test_program_additions.py b/tests/test_program_additions.py
+index b1a8238..e9092c7 100644
+--- a/tests/test_program_additions.py
++++ b/tests/test_program_additions.py
+@@ -98,5 +98,87 @@ class ProgramAdditions(unittest.TestCase):
+                 validate_record(bad, schools, sites)
+ 
+ 
++
++class NewCampusAdditions(unittest.TestCase):
++    BATCH = '2026-12-21-texas-new-campuses.json'
++    DIRECTORY = Path('data/raw/elementary_audit_2026_11_04/ccd_2024_tx.json')
++
++    def setUp(self):
++        self.tmp = tempfile.TemporaryDirectory()
++        self.addCleanup(self.tmp.cleanup)
++        self.root = Path(self.tmp.name)
++        (self.root / 'config').mkdir()
++        shutil.copy(ROOT / 'config/identity_mappings.csv', self.root / 'config')
++        (self.root / JOURNAL).mkdir(parents=True)
++        (self.root / self.DIRECTORY).parent.mkdir(parents=True)
++        for rel in (self.DIRECTORY, self.DIRECTORY.with_suffix('.metadata.json')):
++            shutil.copy(ROOT / rel, self.root / rel)
++        self.batch = json.loads((ROOT / JOURNAL / self.BATCH).read_text())
++        self.build = Build(self.root)
++        for tid, name in [('TX-D043910', 'PLANO ISD'), ('TX-D057916', 'RICHARDSON ISD')]:
++            self.build.add('districts', district_id=tid, state_code='TX', district_name=name,
++                           identity_status='state_identifier')
++
++    def write(self):
++        (self.root / JOURNAL / self.BATCH).write_text(json.dumps(self.batch))
++
++    def test_new_campuses_are_exact_dated_and_unlinked_to_outcomes(self):
++        self.write()
++        migrate(self.build)
++        tables = {n: self.build.rows(n) for n in self.build.tables}
++        self.assertEqual({r['school_id'] for r in tables['schools']}, {'TX-S043910120', 'TX-S057916110'})
++        self.assertEqual(len(tables['program_sites']), 2)
++        self.assertEqual(len(tables['identifiers']), 4)
++        self.assertEqual(len(tables['school_district_history']), 2)
++        self.assertEqual(tables['observation_program_links'], [])
++        self.assertEqual(tables['reporting_units'], [])
++        huff = next(r for r in tables['program_sites'] if r['school_id'] == 'TX-S043910120')
++        north = next(r for r in tables['program_sites'] if r['school_id'] == 'TX-S057916110')
++        self.assertFalse(available_in_year(huff, '2023-24'))
++        self.assertFalse(available_in_year(north, '2025-26'))
++        self.assertTrue(available_in_year(north, '2026-27'))
++        self.assertEqual({(r['school_id'], r['school_year'], r['grade_scope'], r['reported_model_label'])
++                          for r in tables['allocation_schedules']}, {
++                             ('TX-S043910120', '2025-26', 'K', '50/50'),
++                             ('TX-S043910120', '2026-27', 'K', '50/50')})
++        self.assertTrue(all(r['tested_cohort_exposure']=='not_established' for r in tables['allocation_schedules']))
++        historical = original_inventory_tables(self.root, tables)
++        for name in ('schools','identifiers','school_district_history','programs','program_sites',
++                     'allocation_schedules','evidence_claims','program_languages','program_status_history'):
++            self.assertEqual(historical[name], [], name)
++        from dl_outcomes.identity_audit import fingerprint, preserved_identity_fingerprint
++        orig = ['TX-S000000001']
++        added = orig + [r['school_id'] for r in tables['schools']]
++        self.assertEqual(preserved_identity_fingerprint(self.root,'schools','TX',added,fingerprint(orig)),fingerprint(orig))
++        self.assertNotEqual(preserved_identity_fingerprint(self.root,'schools','TX',added+['undeclared'],fingerprint(orig)),fingerprint(orig))
++
++    def test_cross_campus_identifier_rejected(self):
++        self.batch['records'][0]['new_school']['nces_school_id'] = self.batch['records'][1]['new_school']['nces_school_id']
++        self.write()
++        with self.assertRaisesRegex(ValueError, 'uniquely match'):
++            migrate(self.build)
++
++    def test_existing_school_and_duplicate_identifier_rejected(self):
++        rec = self.batch['records'][0]
++        self.build.add('schools', school_id=rec['school_id'],state_code='TX',school_name='Existing',identity_status='state_identifier',screening_status='candidate')
++        self.write()
++        with self.assertRaisesRegex(ValueError,'duplicate new Texas school'):
++            migrate(self.build)
++
++    def test_pk_only_cannot_receive_k_percentage(self):
++        obs = self.batch['records'][0]['observations']
++        obs[0]['kindergarten_allocation'] = obs[1]['kindergarten_allocation']
++        self.write()
++        with self.assertRaisesRegex(ValueError, 'requires documented K scope'):
++            migrate(self.build)
++
++    def test_registry_history_keeps_stults_site_id_and_supported_years(self):
++        records = json.loads((ROOT / JOURNAL / '2026-12-21-texas-parallel-tracks.json').read_text())['records']
++        r = next(r for r in records if r['school_id']=='TX-S057916114')
++        self.assertEqual(identities(r['school_id'],r['program_key'])[1],'reviewed_site-b74bdd8df0e45e508b80624233d31560')
++        self.assertEqual({o['school_year']:o['grade_scope'] for o in r['observations']},
++                         {'2023-24':'PK-K','2024-25':'PK-1','2025-26':'PK-2','2026-27':'PK-3'})
++        self.assertTrue(all('kindergarten_allocation' not in o for o in r['observations']))
++
+ if __name__ == '__main__':
+     unittest.main()

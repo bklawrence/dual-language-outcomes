@@ -1,0 +1,62 @@
+name: Rebuild reviewed Texas campus additions
+on:
+  push:
+    branches: [texas-new-campuses-2026-12-21]
+permissions:
+  contents: write
+concurrency:
+  group: reviewed-texas-new-campuses
+  cancel-in-progress: false
+jobs:
+  materialize:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.sha }}
+          fetch-depth: 1
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+      - name: Apply vetted registry changes, preserve original assessment dependency, rebuild
+        run: |
+          set -euo pipefail
+          git apply --check .github/texas-new-campus-batch.patch
+          git apply .github/texas-new-campus-batch.patch
+          python - <<'PY'
+          import gzip, hashlib, json
+          from pathlib import Path
+          receipt=Path('data/provenance/edc_v3_1_2022_2025/archived_dependencies.json')
+          manifest=Path('data/assessments/edc_v3_1_2022_2025/manifest.json')
+          sha=lambda b: hashlib.sha256(b).hexdigest()
+          r=json.loads(receipt.read_text())
+          assert sha(manifest.read_bytes())==r['collection_manifest_sha256']
+          original='data/curated/registry/identifier_crosswalk.csv'
+          data=Path(original).read_bytes()
+          expected=json.loads(manifest.read_text())['inputs'][original]
+          assert sha(data)==expected
+          row=next(x for x in r['dependencies'] if x['original_path']==original)
+          assert row['original_sha256']==expected and row['bytes_uncompressed']==len(data)
+          archive=gzip.compress(data,compresslevel=9,mtime=0)
+          Path(row['archive_path']).write_bytes(archive)
+          row['archive_sha256']=sha(archive)
+          row['bytes_archived']=len(archive)
+          assert sha(gzip.decompress(archive))==expected
+          receipt.write_text(json.dumps(r,indent=2)+'\n')
+          PY
+          git rm .github/texas-new-campus-batch.patch .github/workflows/rebuild-texas-new-campuses.yml
+          python -m pip install -r requirements-lock.txt -e .
+          dl-outcomes build > "$RUNNER_TEMP/texas-campus-build.json"
+          dl-outcomes validate
+          python -m unittest discover -s tests -p test_program_additions.py -v
+          python -m unittest discover -s tests -p test_collection_provenance.py -v
+          python -m unittest discover -s tests -p test_allocation_coverage.py -v
+          python -m unittest discover -s tests -p test_fieldnotes_allocation_export.py -v
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add src/dl_outcomes/identity_audit.py src/dl_outcomes/program_additions.py tests/test_program_additions.py data/registry/program_additions data/provenance/edc_v3_1_2022_2025/archived_dependencies.json data/provenance/edc_v3_1_2022_2025/identifier_crosswalk.csv.gz data/curated data/reports
+          git diff --cached --check
+          git commit -m 'Register Huffman and Northwood Hills; correct Stults Road history'
+          git push origin HEAD:refs/heads/texas-new-campuses-2026-12-21
