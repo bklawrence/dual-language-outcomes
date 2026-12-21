@@ -58,6 +58,26 @@ class AllocationCoverageTests(unittest.TestCase):
         schools = {r['school_id'] for r in secondary}
         self.assertTrue(any(r['school_id'] in schools and r['grade_scope']=='K' for r in self.tables['allocation_schedules']))
 
+    def test_reviewed_tracks_do_not_inherit_texas_legacy_inventory_year(self):
+        from dl_outcomes.program_additions import SITE_PREFIX
+        reviewed = [r for r in self.tables['program_sites'] if r['site_id'].startswith(SITE_PREFIX)]
+        self.assertTrue(reviewed)
+        detail = {r['site_id']: r for r in self.details}
+        status = {(r['site_id'], r['school_year']) for r in self.tables['program_status_history']
+                  if r['school_year'] and r['operating_status']=='confirmed_' + r['school_year'].replace('-', '_')
+                  and r['eligibility_status'].startswith('documented_')}
+        for site in reviewed:
+            if site['school_id'].startswith('TX-'):
+                if site['valid_from_year'] > '2023-24':
+                    self.assertFalse(detail[site['site_id']]['in_reference_working_set'])
+                elif site['site_id'] in detail:
+                    self.assertEqual(bool(detail[site['site_id']]['in_reference_working_set']),
+                                     (site['site_id'], '2023-24') in status)
+        # Daffron's actual 2023-24 pilot is PK only, not a missing K model.
+        pilot = next(r for r in self.details if r['school_id']=='TX-S043910124'
+                     and r['site_id'].startswith(SITE_PREFIX))
+        self.assertEqual(pilot['k_eligibility'], 'excluded_no_k')
+
     def test_texas_directory_context_remains_a_dated_proxy(self):
         claims = [r for r in self.tables['evidence_claims'] if r['attribute']=='campus_grade_range_context']
         self.assertEqual(len(claims),1586)

@@ -110,6 +110,7 @@ def merge_eligibility(values):
 
 def report_rows(tables):
     from .study_scope import excluded_school_ids
+    from .program_additions import available_in_year, SITE_PREFIX
     excluded=excluded_school_ids(tables)
     from .evidence_scope import reference_bounds, scoped_row, within_reviewed_reference
     bounds=reference_bounds(tables)
@@ -136,8 +137,17 @@ def report_rows(tables):
             continue
         program, school = programs[pid], schools[sid]
         state = program['state_code']
+        year = reference_year(state)
+        # TX's legacy coverage report still uses the 2023-24 source vintage.
+        # Reviewed additional tracks must not inherit the original site's
+        # state listing or become an earlier K-denominator candidate.
         configs = configurations[site['site_id']]
-        if state in REVIEWED_STATES:
+        if not available_in_year(site, year):
+            included = False
+        elif site['site_id'].startswith(SITE_PREFIX):
+            included = any(r['school_year']==year and r['operating_status']=='confirmed_' + year.replace('-', '_')
+                           and r['eligibility_status'].startswith('documented_') for r in statuses[site['site_id']])
+        elif state in REVIEWED_STATES:
             included = any(r['school_year']=='2025-26' and r['operating_status']=='confirmed_2025_26'
                            and r['eligibility_status'].startswith('documented_') for r in statuses[site['site_id']])
         elif state == 'WA':
@@ -150,7 +160,6 @@ def report_rows(tables):
         grade_evidence = [r['configuration_id'] for r in grade_rows]
         grade_periods = {r['evidence_period_raw'] or 'not_reported' for r in grade_rows}
         schedules = [r for r in allocations[sid] if r['site_id'] in {None, site['site_id']}]
-        year = reference_year(state)
         usable = [r for r in schedules if within_reviewed_reference(r,year) and (not r['school_year'] or not year or r['school_year'] <= year)]
         if year not in policy_cache:
             policy_cache[year] = current_policy_choices(tables, year)
