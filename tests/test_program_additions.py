@@ -64,6 +64,17 @@ class ProgramAdditions(unittest.TestCase):
         for name in ('programs', 'program_sites', 'program_status_history', 'program_languages'):
             self.assertEqual(historic[name], self.original[name])
 
+    def test_frozen_identity_audit_accepts_only_declared_additions(self):
+        from dl_outcomes.identity_audit import fingerprint, preserved_identity_fingerprint
+        self.write()
+        original = [r['program_id'] for r in self.original['programs']]
+        expected = fingerprint(original)
+        additions = [identities(r['school_id'], r['program_key'])[0] for r in self.batch['records']]
+        audit = lambda ids: preserved_identity_fingerprint(self.root, 'programs', 'TX', ids, expected)
+        self.assertEqual(audit(original + additions), expected)
+        self.assertNotEqual(audit(original + additions + ['unreviewed-extra']), expected)
+        self.assertNotEqual(audit(original[1:] + additions), expected)
+
     def test_duplicate_key_rejected(self):
         self.batch['records'].append(self.batch['records'][0])
         self.write()

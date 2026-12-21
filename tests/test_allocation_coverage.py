@@ -66,14 +66,20 @@ class AllocationCoverageTests(unittest.TestCase):
         self.assertEqual(self.summary['TX']['denominator_status'],'partial_grades_need_review')
         self.assertGreater(self.summary['TX']['k_eligibility_unknown_school_units'],0)
 
-    def test_washington_has_model_labels_but_no_established_k_denominator(self):
+    def test_washington_model_labels_do_not_infer_kindergarten_eligibility(self):
         row = self.summary['WA']
         self.assertEqual(row['working_set_school_units'],175)
-        self.assertEqual(row['k_denominator_school_units'],0)
-        self.assertEqual(row['k_eligibility_unknown_school_units'],175)
-        self.assertIsNone(row['cited_k_model_pct_among_identified_k_schools'])
-        self.assertEqual(row['denominator_status'],'not_established')
-        self.assertTrue(all(r['k_allocation_status']=='k_eligibility_needs_review' for r in self.details if r['state_code']=='WA' and r['in_reference_working_set']))
+        # Subsequent Fieldnotes review established K scope at Woodin; the
+        # older directory model labels still do not establish K eligibility.
+        woodin = next(r for r in self.schools if r['school_id']=='WA-S101642')
+        self.assertEqual(woodin['k_eligibility'],'eligible_k')
+        self.assertEqual(woodin['k_allocation_status'],'grade_supported_k_model_available')
+        self.assertGreaterEqual(row['k_denominator_school_units'],1)
+        self.assertGreater(row['k_eligibility_unknown_school_units'],0)
+        self.assertEqual(row['denominator_status'],'partial_grades_need_review')
+        unknown = [r for r in self.details if r['state_code']=='WA' and r['in_reference_working_set'] and r['k_eligibility']=='unknown']
+        self.assertTrue(unknown)
+        self.assertTrue(all(r['k_allocation_status']=='k_eligibility_needs_review' for r in unknown))
 
     def test_school_denominators_balance_without_counting_unknowns_as_missing(self):
         for row in self.summary.values():

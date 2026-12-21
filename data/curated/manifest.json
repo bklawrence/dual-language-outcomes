@@ -1,8 +1,8 @@
 {
   "schema_version": "1.5.0",
-  "build_id": "build-2fcde3b18cae50b2a020aac9a4000328",
-  "built_at": "2026-12-21T14:37:32.402720+00:00",
-  "base_git_revision": "579fcfd11ec8539a586a2410b30cf0bb4cee1bf9",
+  "build_id": "build-e6b4f27893dd5d149084c5c64c5d6f35",
+  "built_at": "2026-12-21T14:42:15.086621+00:00",
+  "base_git_revision": "f095e91dc6e1e2464e2d37ea34f3e511372b868b",
   "inputs": {
     "config/baselines/national_structural_v1.json": "15b487bea4ac10dee1ff2530e7fc551f83b457039ea1a682745fb05631feba46",
     "config/edc_district_identity_reviews.csv": "1307f3faac5980b2dd97bc0eea2ac0b393c91befc3699171d61317d762843792",
@@ -5839,7 +5839,7 @@
     "src/dl_outcomes/gap_pilot.py": "ff57042d6f321645b0dc2edbb166e24b4ccfe4fd24a5e7ec84a891a7628445b6",
     "src/dl_outcomes/great_lakes_review.py": "f6d2ce797ce08ec9e7758f3f294e61d09dff17d97d06fece764278e3968c4123",
     "src/dl_outcomes/hand_coding.py": "96018fc0e7e72742242aa82725b93cd7b97c51bde60d2589fbbeafe8a6f88594",
-    "src/dl_outcomes/identity_audit.py": "73f978fa8799a8d6023fff56999376d786800c5e7b82ba6ccf383c677bc5e4a8",
+    "src/dl_outcomes/identity_audit.py": "183b95a4768a7417601796e9bd10edf8f6d12f80097862bea29d0011debebfb0",
     "src/dl_outcomes/illinois_history.py": "fbd2b14aaaf625ee1d6c699dd71df757b6ae92c6fed3faf92bc02f291a97e676",
     "src/dl_outcomes/io.py": "f81afe19783954cd9dff3c845c1e74a93168be8f1226584de960c80298c33902",
     "src/dl_outcomes/measurements.py": "b85288eac1743956257a9a439f1e827a55c70776830b99cac684158b412d45c6",
@@ -6792,7 +6792,7 @@
       "sha256": "104856eac89ec203ee6ef2d9ad7a98c8fdeaa98d25711a6ccfe421de9536aaf5"
     },
     "data/reports/hand_coding/current/national_inventory.json": {
-      "sha256": "5b3c39fa0287df41704f72a187b2c599ac1ec9052ed43cd5cd842326bd01dbe7"
+      "sha256": "5724cff7e47972c7055ae78717550456e2c7994fc740cb35e8e269e026306008"
     }
   }
 }
