@@ -227,24 +227,46 @@ class NationalModelTests(unittest.TestCase):
         sites = {r["site_id"] for r in self.tables["program_sites"] if r["program_id"] in programs}
         from dl_outcomes.evidence_scope import reference_bounds
         bounds = reference_bounds(self.tables)
-        reviewed = {}
+        reviewed, hand_coded, submissions = {}, {}, {}
         for claim in self.tables['evidence_claims']:
-            if claim['attribute'] != 'structural_gap_pilot_observation':
-                continue
-            observation = json.loads(claim['reported_value'])
-            if observation['variable'] == 'instruction_languages':
-                for key in observation['canonical_evidence_ids']:
-                    reviewed[key] = observation
+            if claim['attribute'] == 'structural_gap_pilot_observation':
+                observation = json.loads(claim['reported_value'])
+                if observation['variable'] == 'instruction_languages':
+                    reviewed.update({key: observation for key in observation['canonical_evidence_ids']})
+            elif claim['attribute'] == 'hand_coded_structural_field_selection':
+                observation = json.loads(claim['reported_value'])
+                if observation['variable'] == 'instruction_languages':
+                    hand_coded.update({key: observation for key in observation['evidence_ids']})
+            elif claim['attribute'] == 'hand_coded_review':
+                observation = json.loads(claim['reported_value'])
+                submissions[observation['review_id']] = (observation, claim['source_id'])
+        from dl_outcomes.hand_coding import web_url
         for row in self.tables['program_languages']:
             if row['site_id'] not in sites:
                 continue
-            # An older unknown remains intact. Later named languages need
-            # source-backed field review and cannot silently fill that year.
-            review = reviewed[row['language_record_id']]
-            self.assertIn(row['language_name'], review['value'])
-            self.assertIn(row['source_id'], review['supporting_source_ids'])
-            self.assertTrue(review['source_quote'])
-            self.assertGreater(bounds[('program_languages',row['language_record_id'])], '2023-24')
+            # Original unknowns remain intact. Named languages require a
+            # source-backed review, including subsequently accepted Fieldnotes
+            # decisions at explicitly supported historical reference years.
+            key = row['language_record_id']
+            if key in reviewed:
+                review = reviewed[key]
+                self.assertIn(row['language_name'], review['value'])
+                self.assertIn(row['source_id'], review['supporting_source_ids'])
+                self.assertTrue(review['source_quote'])
+                self.assertGreater(bounds[('program_languages',key)], '2023-24')
+            else:
+                selected = hand_coded[key]
+                review, source = submissions[selected['review_id']]
+                change = review['changes']['instruction_languages']
+                self.assertIn(row['site_id'], change['site_ids'])
+                self.assertIn(row['language_name'].casefold(), {v.strip().casefold() for v in change['value']})
+                self.assertEqual(row['source_id'], source)
+                self.assertTrue(web_url(review['evidence_url']))
+                self.assertEqual(row['valid_from_year'], review.get('source_school_year'))
+                self.assertEqual(bounds[('program_languages',key)], selected['selection_year'])
+                self.assertEqual(selected['selection_year'], review['reference_year'])
+                if row['valid_from_year']:
+                    self.assertLessEqual(row['valid_from_year'], review['reference_year'])
 
     def test_uncollected_layers_do_not_claim_no_public_data(self):
         for row in self.tables["coverage"]:
