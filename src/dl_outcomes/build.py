@@ -191,6 +191,8 @@ class Build:
         if (self.root/texas_staff_review).exists():
             from .delivery_review import migrate as review_delivery
             review_delivery(self, config_path=texas_staff_review, dataset_id='TX_STAFF_DELIVERY_REVIEW_2026_11_07')
+        from .program_additions import migrate as apply_program_additions
+        apply_program_additions(self)
         if (self.root/'config/hand_coding.json').exists():
             from .hand_coding import migrate as apply_hand_coding
             apply_hand_coding(self)

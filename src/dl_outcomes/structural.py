@@ -45,6 +45,8 @@ def report_prefix(root):
 
 
 def migration_errors(root, tables, *, check_hashes=True):
+    from .program_additions import original_inventory_tables
+    tables = original_inventory_tables(root, tables)
     audit = json.loads((root / AUDIT).read_text())
     errors = []
     if check_hashes:

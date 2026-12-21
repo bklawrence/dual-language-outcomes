@@ -145,6 +145,8 @@ def migrate(build):
 
 
 def audit_errors(root,tables):
+    from .program_additions import original_inventory_tables
+    tables = original_inventory_tables(root, tables)
     config, files = inputs(root); errors=[]
     for path, expected in files['preservation']['preserved_files'].items():
         if digest(root/path)!=expected:errors.append('Pilot changed frozen/archived file: '+path)
