@@ -13,6 +13,7 @@ concurrency:
 
 jobs:
   materialize:
+    if: github.actor != 'github-actions[bot]'
     runs-on: ubuntu-latest
     timeout-minutes: 20
     steps:
@@ -29,7 +30,6 @@ jobs:
           set -euo pipefail
           git apply --check .github/texas-registry-batch.patch
           git apply .github/texas-registry-batch.patch
-          git rm .github/texas-registry-batch.patch .github/workflows/rebuild-texas-registry-batch.yml
           python -m pip install -r requirements-lock.txt
           python -m pip install --no-deps -e .
           dl-outcomes build > "$RUNNER_TEMP/reviewed-batch-build.json"
@@ -40,7 +40,7 @@ jobs:
           python -m unittest discover -s tests -p test_fieldnotes_allocation_export.py
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add .github/workflows/fieldnotes.yml data/registry/program_additions/2026-12-21-texas-parallel-tracks.json data/curated data/reports src/dl_outcomes/allocation_coverage.py tests/test_allocation_coverage.py
+          git add data/registry/program_additions/2026-12-21-texas-parallel-tracks.json data/curated data/reports src/dl_outcomes/allocation_coverage.py tests/test_allocation_coverage.py
           git diff --cached --check
           git commit -m 'Register five verified Texas dual-language tracks, rebuild and validate'
           git push origin HEAD:refs/heads/texas-parallel-tracks-2026-12-21

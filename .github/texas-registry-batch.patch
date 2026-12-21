@@ -1,15 +1,3 @@
-diff --git a/.github/workflows/fieldnotes.yml b/.github/workflows/fieldnotes.yml
-index da28446..938e670 100644
---- a/.github/workflows/fieldnotes.yml
-+++ b/.github/workflows/fieldnotes.yml
-@@ -9,6 +9,7 @@ on:
-       - 'src/dl_outcomes/**'
-       - 'config/**'
-       - 'data/registry/hand_coded_reviews/**'
-+      - 'data/registry/program_additions/**'
-       - '.github/workflows/fieldnotes.yml'
-   issues:
-     types: [opened, reopened]
 diff --git a/data/registry/program_additions/2026-12-21-texas-parallel-tracks.json b/data/registry/program_additions/2026-12-21-texas-parallel-tracks.json
 new file mode 100644
 index 0000000..c1b6402
