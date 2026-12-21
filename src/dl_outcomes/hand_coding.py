@@ -141,6 +141,15 @@ def validate_record(record, sites, schools, *, kindergarten_only=False):
                 raise ValueError('List the explicitly documented instructional languages.')
         if variable == 'delivery_structure' and value == 'mixed' and not record.get('notes', '').strip():
             raise ValueError('Explain the grade or program differences for a mixed model.')
+    from .program_additions import available_in_year
+    selected_sites = {sid for change in changes.values() for sid in change['site_ids']}
+    if event:
+        selected_sites.update(event['site_ids'])
+    if any(not available_in_year(sites[sid], record['reference_year']) or
+           (source_year and not available_in_year(sites[sid], source_year)) or
+           (event and sid in event['site_ids'] and not available_in_year(sites[sid], event['first_school_year']))
+           for sid in selected_sites):
+        raise ValueError('A review cannot predate a newly documented programme association.')
     return record
 
 

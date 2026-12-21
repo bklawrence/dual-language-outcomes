@@ -1,6 +1,6 @@
 {
   "migration_date": "2026-11-05",
-  "build_id": "build-ab613fb1cb615d6ca4fe645f58a0df53",
+  "build_id": "build-e6b4f27893dd5d149084c5c64c5d6f35",
   "schema_version": "1.5.0",
   "collection_phase": "structural_inventory",
   "proficiency_collection": "deferred_until_50_state_structural_inventories_finished",
@@ -58,7 +58,7 @@
     "MS",
     "WV"
   ],
-  "program_evidence_groups": 5127,
+  "program_evidence_groups": 5129,
   "program_site_school_units": 4613,
   "imported_five_state_program_records": 338,
   "original_five_state_attribute_claims": 3480,
@@ -70,16 +70,16 @@
   "statewide_completeness": "not_established",
   "view_interpretation": "Source-period unions for review, not a current operating census or assumed historically stable configurations. The earlier nine-state integration report is a preserved milestone; this is the current inventory view.",
   "reports": {
-    "data/reports/hand_coding/current/national_inventory_program_view.csv": "bd42c973f5cd0073eee5a2fd651605de81347d08d6042280d8bff0e719b65282",
-    "data/reports/hand_coding/current/national_inventory_by_state.csv": "4dc3e64eff369d9b8448b54b54fe095fa74834db7b28269c0a550d2e80d8c757",
-    "data/reports/delivery_scope_cleanup_2026_11_06/revised/kindergarten_allocation_coverage_2026_11_06_new_england_by_program.csv": "a44e05b5ec6e54df12c9cd8ef16c17a84e3267f9acb02e78e752a9c5730ee394",
-    "data/reports/delivery_scope_cleanup_2026_11_06/revised/kindergarten_allocation_coverage_2026_11_06_new_england_by_school.csv": "56737d2edc25ab575082f3e54aacf2a78c6b572c1826ba260780006248714019",
+    "data/reports/hand_coding/current/national_inventory_program_view.csv": "5dba341986b3a8c260f165827893922c195c10c4f802c8df5b18972330a36e4d",
+    "data/reports/hand_coding/current/national_inventory_by_state.csv": "f7029418f813af48befb3fcc58e1b13dc610ff601cc117d7cd95910cc51da158",
+    "data/reports/delivery_scope_cleanup_2026_11_06/revised/kindergarten_allocation_coverage_2026_11_06_new_england_by_program.csv": "37479b068e392e35a24c33554494e8529a45152a2d9ab57d0eb48aaf000372a1",
+    "data/reports/delivery_scope_cleanup_2026_11_06/revised/kindergarten_allocation_coverage_2026_11_06_new_england_by_school.csv": "11c338fbe0dda9e890f9beed48d6a71fc90fc55350e292d98dfc9c1c4ec91e87",
     "data/reports/delivery_scope_cleanup_2026_11_06/revised/kindergarten_allocation_coverage_2026_11_06_new_england_by_state.csv": "6268462ecb0efe5fe12d8cf7d148b7ad479e77d4432b9cba558299708b49151c",
     "data/registry/washington/wa_programs.csv": "2eacd2c613b5f1c45115397e0c6a2d32514cebd0774e3fa8b82684dff66261d8",
     "data/registry/washington/wa_dl_programs_2025_26.csv": "c95dce95f293640e2f68e735b3c24a36b4d64c42f66b78cd0880dce6e027ca00",
-    "data/reports/structural_gaps_pilot_2026_11_06/revised/texas_kindergarten_allocation_coverage_2026_11_06_new_england.csv": "23e0a5aa43b52fe3d58b6d6b0d7b658ed46e9faf5fd46d84e25e1122d0958c7f",
+    "data/reports/structural_gaps_pilot_2026_11_06/revised/texas_kindergarten_allocation_coverage_2026_11_06_new_england.csv": "b89b6422eeb296ab5d6951265e2f1dfd6fbc9690c021c4f742028b0e84be6517",
     "data/reports/structural_gaps_pilot_2026_11_06/revised/washington_kindergarten_allocation_coverage_2026_11_06_new_england.csv": "f31e51e3ee04ada55f3f70da0c656b10f6735eddac00a8e600a90ca95a422b62",
-    "data/reports/delivery_scope_cleanup_2026_11_06/revised/elementary_allocation_coverage_2026_11_06_new_england_by_school.csv": "2297caed2943e4b8e6b0b7f0730d5d3a37318c2a3bff5545d462c9050d7ce724",
+    "data/reports/delivery_scope_cleanup_2026_11_06/revised/elementary_allocation_coverage_2026_11_06_new_england_by_school.csv": "b22bee15d5fdbb52cee29da62186483b05e63ff9fb944d1ef49d718b176c9719",
     "data/reports/delivery_scope_cleanup_2026_11_06/revised/elementary_allocation_coverage_2026_11_06_new_england_by_state.csv": "3503f1e88c38f6050857bc7ca4c2af41c315eaddc3e4d9cb92bd07ef099e679c",
     "data/reports/delivery_scope_cleanup_2026_11_06/revised/elementary_allocation_coverage_2026_11_06_new_england_reference_by_state.csv": "cd6680c116573d649f96bf9b4e67c513d4524780075d82fe2775e074c7c33352",
     "data/reports/delivery_scope_cleanup_2026_11_06/revised/elementary_allocation_coverage_2026_11_06_new_england_all_records_by_state.csv": "c831d45f167bce030e359cdacb2d461e03e97e29ffb579f712ac1f6ef3334318",
@@ -294,7 +294,7 @@
     "data/reports/delivery_scope_cleanup_2026_11_06_sources.csv": "fd90490983e0e7232ccaa0364eeff7a79ffe2e1a2a9c0261959e5bb6ac1ca2ea",
     "data/reports/hand_coding/current/reviews.csv": "463d3a67df20caeb55513c6ce68859ef281519d5d843b1510195b511e14b87bd",
     "data/reports/hand_coding/current/program_events.csv": "f753c878033e972c82be081f609423aec7467df6813beb603bc85cf54ecdd5eb",
-    "data/reports/hand_coding/current/programs.csv": "0c234d32505653cad87500624b96e7dedf3bb61a977bc28623ad45aeb9f6b47e",
+    "data/reports/hand_coding/current/programs.csv": "03378ffd71b46a2d3a7ad9d8325e3ff63b13f798d7661eea9fb477d07e0cc5b5",
     "data/reports/hand_coding/current/README.md": "22c85a2213950d3563560e9e19c31e0bb73ab2d7a2977acfab7912dfc34a3455",
     "data/reports/hand_coding/current/study_scope_exclusions.csv": "104856eac89ec203ee6ef2d9ad7a98c8fdeaa98d25711a6ccfe421de9536aaf5"
   },
@@ -1185,5 +1185,5 @@
   },
   "study_scope_excluded_school_units": 6,
   "study_scope_excluded_program_school_units": 4,
-  "archived_source_program_evidence_groups": 5131
+  "archived_source_program_evidence_groups": 5133
 }

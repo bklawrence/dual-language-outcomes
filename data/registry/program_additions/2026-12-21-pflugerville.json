@@ -1,0 +1,67 @@
+{
+  "version": 1,
+  "records": [
+    {
+      "school_id": "TX-S227904118",
+      "program_key": "spanish-english-one-way",
+      "program_name": "Spanish-English One-Way Dual Language",
+      "distinct_from_site_id": "site_candidate-700d86719c025106b4aa331fecd86a7d",
+      "identity_evidence": "Riojas's district campus profile explicitly identifies both one-way and two-way dual language. This is the one-way track, separate from the existing two-way site; not a model change.",
+      "observations": [
+        {
+          "school_year": "2025-26",
+          "population_model": "one_way",
+          "delivery_structure": "strand",
+          "grade_scope": "not_reported",
+          "instruction_languages": ["English", "Spanish"],
+          "source_url": "https://resources.finalsite.net/images/v1770062174/pfisdnet/okctyokcwijbrsh6mqtz/CampusProfiles.pdf#page=61",
+          "source_locator": "Riojas Elementary campus profile, p. 61, 2025-26",
+          "notes": "The 2025-26 campus profile identifies both one-way and two-way dual language. District program roster and admissions distinguish participation groups. Exact one-way grades, launch date, and kindergarten instructional allocation are not established.",
+          "corroborating_sources": [
+            {
+              "url": "https://www.pfisd.net/programs/multilingual-instruction/dual-language-programs",
+              "locator": "District dual language program roster and descriptions",
+              "notes": "Identifies separate one-way and two-way options at Riojas and Spanish-English instructional program."
+            },
+            {
+              "url": "https://www.pfisd.net/programs/multilingual-instruction/two-way-dual-language-for-future-kindergartners",
+              "locator": "Two-way kindergarten admission process",
+              "notes": "Separate application, screening and lottery show that two-way participation is not universal; the district one-way option is a separate participation strand."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "school_id": "TX-S227904109",
+      "program_key": "spanish-english-two-way",
+      "program_name": "Spanish-English Two-Way Dual Language",
+      "distinct_from_site_id": "site_candidate-01de2bb6b659510b8b1a2c02fd49b77a",
+      "identity_evidence": "Spring Hill's 2026-27 campus improvement plan announces a separate two-way kindergarten class; campus staffing identifies a kindergarten two-way teacher and third-grade one-way teacher. The existing one-way track continues.",
+      "observations": [
+        {
+          "school_year": "2026-27",
+          "population_model": "two_way",
+          "delivery_structure": "strand",
+          "grade_scope": "K",
+          "instruction_languages": ["English", "Spanish"],
+          "source_url": "https://resources.finalsite.net/images/v1792771721/pfisdnet/y2dx3cprfz9korwer49r/SHESCIP2026-27_BA.pdf#page=8",
+          "source_locator": "Spring Hill Elementary 2026-27 Campus Improvement Plan, p. 8",
+          "notes": "Plan reports opening a separate two-way kindergarten classroom in 2026-27; campus staff directory identifies an assigned kindergarten two-way teacher. This corroborates operation beyond the plan. No numerical allocation is established.",
+          "corroborating_sources": [
+            {
+              "url": "https://shes.pfisd.net/about-us/staff-directory",
+              "locator": "Campus staff directory: Grade K DL 2 Way; Grade 3 DL 1 Way",
+              "notes": "Distinct staffed one-way and two-way classrooms corroborate the 2026-27 launch."
+            },
+            {
+              "url": "https://www.pfisd.net/programs/multilingual-instruction/dual-language-programs",
+              "locator": "District dual language program descriptions",
+              "notes": "Spanish-English dual language models and separate participation groups."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

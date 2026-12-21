@@ -64,9 +64,13 @@ class StudyScopeTests(unittest.TestCase):
             schools.extend(school_rows(selection,self.after,year))
         programmes,_,fields,_=programme_rows(selection,self.after,schools,'2025-26')
         active={r['school_id'] for r in programmes}
-        expected={r['school_id'] for r in self.before['program_sites']}-self.excluded
+        # Later documented additions are outside this reference year before
+        # applying study-scope exclusions; those are distinct filters.
+        from dl_outcomes.program_additions import available_in_year
+        eligible=[r for r in self.before['program_sites'] if available_in_year(r,'2025-26')]
+        expected={r['school_id'] for r in eligible}-self.excluded
         self.assertEqual(active,expected)
-        self.assertEqual(len(programmes),len(self.before['program_sites'])-4)
+        self.assertEqual(len(programmes),sum(r['school_id'] not in self.excluded for r in eligible))
         self.assertTrue(all(r['school_id'] not in self.excluded for r in schools+fields))
         for rows in [kindergarten(self.after)[0],elementary(self.after)[0],national(ROOT,self.after)[0]]:
             self.assertTrue(all(r['school_id'] not in self.excluded for r in rows))

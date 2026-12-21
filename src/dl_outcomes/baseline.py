@@ -129,12 +129,15 @@ def official_identifiers(selection, sid, year):
 
 
 def school_rows(selection, tables, target, *, states=None):
+    from .program_additions import available_in_year
     hosts = {r['school_id'] for r in tables['program_sites']
              if r['school_id'] not in selection.excluded_schools
+             and available_in_year(r, target)
              and (states is None or selection.schools[r['school_id']]['state_code'] in states)}
     by_school = defaultdict(list)
     for site in tables['program_sites']:
-        by_school[site['school_id']].append(site)
+        if available_in_year(site, target):
+            by_school[site['school_id']].append(site)
     districts = {r['district_id']: r for r in tables['districts']}
     result = []
     for sid in sorted(hosts):
@@ -198,6 +201,7 @@ def school_rows(selection, tables, target, *, states=None):
 
 
 def programme_rows(selection, tables, schools, target):
+    from .program_additions import available_in_year, SITE_PREFIX
     school_index = {(r['school_id'], r['selection_year']): r for r in schools}
     rows, supplement, fields, evidence = [], [], [], []
     for site in sorted(tables['program_sites'], key=lambda r: r['site_id']):
@@ -207,6 +211,8 @@ def programme_rows(selection, tables, schools, target):
         state = program['state_code']
         source_year = selection.rules['source_vintage_exceptions'].get(state, target)
         for year in sorted({target, source_year}):
+            if not available_in_year(site, year):
+                continue
             school = school_index[(site['school_id'], year)]
             chosen = {}
             for variable in VARIABLES:
@@ -223,6 +229,8 @@ def programme_rows(selection, tables, schools, target):
             listed = year in config_years
             working = (bool(op['confirmed_qualifying']) if state not in {'TX', 'OR', 'WA'}
                        else (True if state == 'TX' and year == source_year else listed))
+            if site['site_id'].startswith(SITE_PREFIX):
+                working = bool(op['confirmed_qualifying'])
             if op['operation_status'] in {'hand_coded_ended','hand_coded_moved'}:
                 working = False
             row = dict(site_id=site['site_id'], program_id=site['program_id'], school_id=site['school_id'],
