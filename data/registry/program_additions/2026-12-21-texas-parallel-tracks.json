@@ -1,0 +1,255 @@
+{
+  "version": 1,
+  "records": [
+    {
+      "school_id": "TX-S043907107",
+      "program_key": "spanish-english-one-way",
+      "program_name": "Spanish-English One-Way Dual Language",
+      "distinct_from_site_id": "site_candidate-727ebd60f3605c25bb71e992f9981e29",
+      "identity_evidence": "The 2025-26 Caldwell campus improvement plan separately enumerates 315 two-way participants and 113 one-way participants following the Finch/Caldwell consolidation. Add the one-way offering at Caldwell, not a second two-way record or a claim of a new launch. Retain the earlier Finch identity and relocation history.",
+      "observations": [
+        {
+          "school_year": "2025-26",
+          "population_model": "one_way",
+          "delivery_structure": "strand",
+          "grade_scope": "not_reported",
+          "instruction_languages": [
+            "English",
+            "Spanish"
+          ],
+          "source_url": "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/4789/Misd/f4556b5c-37f5-429f-877c-546db5733206/Caldwell-Elementary-Updated.pdf?disposition=inline#page=9",
+          "source_locator": "2025-26 campus improvement plan, demographics strengths, p. 9 (Jan. 15, 2026)",
+          "notes": "The one-way group is 113 students and the two-way group is 315. The plan specifies English and Spanish; neither the one-way grades nor its allocation is separately stated. The separate enrollment groups establish a strand at this campus. Later one-way operation is not established.",
+          "corroborating_sources": [
+            {
+              "url": "https://www.mckinneyisd.net/article/2051395",
+              "locator": "Board-approved Finch/Caldwell consolidation effective 2025-26",
+              "notes": "Context for relocation and the consolidated campus; do not create school or program history at Caldwell before this dated evidence."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "school_id": "TX-S043910124",
+      "program_key": "spanish-english-two-way",
+      "program_name": "Spanish-English Two-Way Dual Language",
+      "distinct_from_site_id": "site_candidate-941e3b866db35c96aab36331f5b2ceff",
+      "identity_evidence": "District records distinguish the existing one-way bilingual cluster serving Daffron from the separate choice-based two-way prekindergarten pilot and subsequent elementary expansion. The district one-way list documents K-3 at Daffron in 2023-24; the 2024-25 TAPR has one-way reporting, independently of the two-way offering.",
+      "observations": [
+        {
+          "school_year": "2023-24",
+          "population_model": "two_way",
+          "delivery_structure": "strand",
+          "grade_scope": "PK",
+          "instruction_languages": [
+            "English",
+            "Spanish"
+          ],
+          "source_url": "https://www.pisd.edu/about-our-district/long-range-facility-plan/centralized-programs",
+          "source_locator": "Centralized Programs, Pre-K section",
+          "notes": "The district retrospectively reports an actual two-way pre-K pilot classroom at Daffron in 2023-24. Do not backdate K or infer a kindergarten allocation from that pilot.",
+          "corroborating_sources": [
+            {
+              "url": "https://resources.finalsite.net/images/v1748015297/pisdedu/pobqikwzqgg2fzwblhiv/Bilingual_cluster_schools_EngSp_2324.pdf",
+              "locator": "2023-24 Plano ISD English-Spanish bilingual cluster list, p. 1",
+              "notes": "Daffron separately listed for one-way dual language K-3."
+            },
+            {
+              "url": "https://www.pisd.edu/departments-66/multilingual-services/two-way-dual-language-immersion-program/instructional-program",
+              "locator": "Instructional Program, language and model description",
+              "notes": "Spanish-English choice-based two-way program; later K launch is separate from the pilot."
+            }
+          ]
+        },
+        {
+          "school_year": "2024-25",
+          "population_model": "two_way",
+          "delivery_structure": "strand",
+          "grade_scope": "PK-K",
+          "instruction_languages": [
+            "English",
+            "Spanish"
+          ],
+          "source_url": "https://www.pisd.edu/departments-66/multilingual-services/two-way-dual-language-immersion-program/instructional-program",
+          "source_locator": "Instructional Program, launch and language allocation sections",
+          "notes": "District reports the PK and kindergarten launch in 2024-25 following the earlier PK pilot. Published two-way program allocation is 50/50 Spanish-English; allocation coding is handled separately from registry identity.",
+          "corroborating_sources": [
+            {
+              "url": "https://www.pisd.edu/about-our-district/long-range-facility-plan/centralized-programs",
+              "locator": "Centralized Programs, Pre-K section",
+              "notes": "Names Daffron as pilot campus and Huffman as the additional 2024-25 site."
+            },
+            {
+              "url": "https://rptsvr1.tea.texas.gov/cgi/sas/broker?_debug=0&_program=perfrept.perfmast.sas&_service=marykay&ccyy=2025&id=043910124&lev=C&prgopt=reports%2Ftapr%2Fbe_esl.sas",
+              "locator": "2024-25 TEA TAPR bilingual/ESL reporting, Daffron campus",
+              "notes": "One-way reporting independently corroborates that the existing track is distinct."
+            }
+          ]
+        },
+        {
+          "school_year": "2025-26",
+          "population_model": "two_way",
+          "delivery_structure": "strand",
+          "grade_scope": "PK-1",
+          "instruction_languages": [
+            "English",
+            "Spanish"
+          ],
+          "source_url": "https://www.pisd.edu/departments-66/multilingual-services/two-way-dual-language-immersion-program/instructional-program",
+          "source_locator": "FAQ: What Campus offers Two-Way Dual Language Immersion Program? 2025-26 school year; language allocation section",
+          "notes": "District explicitly lists Daffron in prekindergarten, kindergarten and first grade. Published Spanish-English allocation is 50/50; record allocation through the normal review workflow. Grade expansion beyond this year is not assumed.",
+          "corroborating_sources": [
+            {
+              "url": "https://resources.finalsite.net/images/v1748015297/pisdedu/pobqikwzqgg2fzwblhiv/Bilingual_cluster_schools_EngSp_2324.pdf",
+              "locator": "2023-24 bilingual cluster list",
+              "notes": "Establishes the original separate one-way offering; does not certify its current kindergarten scope."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "school_id": "TX-S057916114",
+      "program_key": "spanish-english-two-way",
+      "program_name": "Spanish-English Two-Way Dual Language",
+      "distinct_from_site_id": "site_candidate-c79328282ffe5a0a995aa27ddae45c8a",
+      "identity_evidence": "District separately lists Stults Road for Spanish one-way immersion and for the application/lottery two-way choice program. The campus two-way guide describes the latter program explicitly, so it is not a replacement label for the original one-way site.",
+      "observations": [
+        {
+          "school_year": "2025-26",
+          "population_model": "two_way",
+          "delivery_structure": "strand",
+          "grade_scope": "PK-2",
+          "instruction_languages": [
+            "English",
+            "Spanish"
+          ],
+          "source_url": "https://schools.risd.org/StultsRoadES/wp-content/uploads/sites/59/2026/01/Stults-Overview-Accessible.pdf#page=2",
+          "source_locator": "Campus two-way learning overview, p. 2, January 2026",
+          "notes": "The campus describes existing Spanish-English content instruction and 80/20 in PK and K, followed by 50/50 from grade 1. The district FAQ lists the PK-2 program scope, matching the district rollout timeline for 2025-26. Two-way enrollment is by lottery for native English speakers.",
+          "corroborating_sources": [
+            {
+              "url": "https://schools.risd.org/StultsRoadES/tour-stults-road-elementary-two-way-dual-language/",
+              "locator": "2025-26 campus tour notice, December 2025-February 2026",
+              "notes": "Invites families to experience the existing choice program; admissions are not evidence of a future-only launch."
+            },
+            {
+              "url": "https://web.risd.org/multilingual/one-way-spanish/",
+              "locator": "District one-way Spanish campus roster",
+              "notes": "Names Stults Road separately as a one-way campus."
+            },
+            {
+              "url": "https://web.risd.org/enrollonline/faq/",
+              "locator": "District enrollment FAQ, two-way DL school and grade list",
+              "notes": "Names Stults Road PK-2, consistent with the dated 2025-26 rollout timeline."
+            }
+          ]
+        },
+        {
+          "school_year": "2026-27",
+          "population_model": "two_way",
+          "delivery_structure": "strand",
+          "grade_scope": "PK-3",
+          "instruction_languages": [
+            "English",
+            "Spanish"
+          ],
+          "source_url": "https://web.risd.org/multilingual/two-way-spanish-immersion/",
+          "source_locator": "District two-way Spanish immersion, anticipated implementation timeline: Stults Road 2026-27",
+          "notes": "District year-specific rollout lists PK through grade 3 for 2026-27; autumn 2026 campus tours confirm the two-way program operates. Grade range is the published rollout, not an audited grade-level enrollment roster. The general PK-4 listing pertains to the 2027-28 admissions cycle, not 2026-27. Campus guide describes 80/20 in PK and K, not the separate one-way track.",
+          "corroborating_sources": [
+            {
+              "url": "https://web.risd.org/multilingual/dual-language-overview/",
+              "locator": "District dual language overview, 2026-27 curriculum and program information",
+              "notes": "Lists both program models and two-way lottery conditions."
+            },
+            {
+              "url": "https://web.risd.org/multilingual/one-way-spanish/",
+              "locator": "District one-way Spanish program roster",
+              "notes": "Stults Road is also a one-way campus."
+            },
+            {
+              "url": "https://schools.risd.org/StultsRoadES/wp-content/uploads/sites/59/2026/01/Stults-Overview-Accessible.pdf#page=2",
+              "locator": "Campus two-way learning overview, p. 2",
+              "notes": "Documents 80/20 PK and K, then 50/50 from grade 1; use separate allocation review."
+            },
+            {
+              "url": "https://schools.risd.org/StultsRoadES/2027-28-two-way-dual-language-applications-open-nov-1-attend-a-campus-tour/",
+              "locator": "Autumn 2026 campus tours",
+              "notes": "Invites families to experience the current program before applying for 2027-28."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "school_id": "TX-S101919122",
+      "program_key": "spanish-english-one-way",
+      "program_name": "Spanish-English One-Way Dual Language",
+      "distinct_from_site_id": "site_candidate-8b5c82cd91ab515fb98d9b302cb88def",
+      "identity_evidence": "The 2025-26 district prekindergarten handbook explicitly establishes one-way dual language pre-K at all 25 elementary campuses and names Northgate Crossing. A separate two-way cohort at Northgate is documented by district reporting, with different eligibility and program model.",
+      "observations": [
+        {
+          "school_year": "2025-26",
+          "population_model": "one_way",
+          "delivery_structure": "strand",
+          "grade_scope": "PK",
+          "instruction_languages": [
+            "English",
+            "Spanish"
+          ],
+          "source_url": "https://choosespring.org/wp-content/uploads/2025/06/25-26-Pre-K-Handbook.pdf#page=6",
+          "source_locator": "2025-26 Spring ISD Pre-K Handbook, p. 6, program list and descriptions",
+          "notes": "Northgate Crossing is named among campuses with one-way dual language and general-education pre-K classes. This confirms a distinct PK strand; district PK-5 approval does not independently establish the campus grades above PK. No numerical kindergarten allocation is entered.",
+          "corroborating_sources": [
+            {
+              "url": "https://core-docs.s3.us-east-1.amazonaws.com/documents/asset/uploaded_file/4570/SISD/4443375/Signed_Minutes_-_February_8_2022_-_Regular_Meeting.pdf#page=12",
+              "locator": "February 8, 2022 board minutes, bilingual instruction update, pp. 12-13",
+              "notes": "Board-approved Spanish-English one-way program for native Spanish-speaking emergent bilingual students; distinct from two-way."
+            },
+            {
+              "url": "https://news.springisd.org/2024/07/31-spring-isd-elementary-students-earn-high-school-spanish-credits-through-innovative-dual-language-program/",
+              "locator": "July 2, 2024 district report on two-way program",
+              "notes": "Documents separate two-way students at Northgate Crossing; its 80/20 K policy does not apply to the one-way strand."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "school_id": "TX-S108912120",
+      "program_key": "spanish-english-two-way",
+      "program_name": "Spanish-English Two-Way Dual Language",
+      "distinct_from_site_id": "site_candidate-434d31dd994255a1b197a96c4dd97c33",
+      "identity_evidence": "December 2024 Juan N. Seguin campus improvement plan describes the district one-way model, two specifically designated two-way pre-K classrooms at Seguin, and monolingual instruction. The two-way pre-K cohort is distinct from the existing historical one-way record in this year. Later district rollout and existing-site population review require reconciliation before asserting parallel operation in later years.",
+      "observations": [
+        {
+          "school_year": "2024-25",
+          "population_model": "two_way",
+          "delivery_structure": "strand",
+          "grade_scope": "PK",
+          "instruction_languages": [
+            "English",
+            "Spanish"
+          ],
+          "source_url": "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/3152/Lajoyaisd/a75a8051-dbe4-4515-90d3-677077483276/Seguin_Elementary_-_CIP.pdf?disposition=inline#page=8",
+          "source_locator": "Juan N. Seguin Elementary campus improvement plan, school processes and programs, p. 8 (Dec. 20, 2024)",
+          "notes": "Two pre-K classrooms use two-way dual language; other one-way and monolingual instruction are distinguished. Kindergarten operation is not established for 2024-25. Do not attach the district-wide 2026-27 K policy or presume later multiple-track continuation until program-level identity and grade scope are reconciled.",
+          "corroborating_sources": [
+            {
+              "url": "https://www.lajoyaisd.com/bilingual-and-migrant-education",
+              "locator": "District bilingual and migrant education, two-way launch description",
+              "notes": "Spanish-English academic immersion beginning at pre-K in 2024-25."
+            },
+            {
+              "url": "https://core-docs.s3.us-east-1.amazonaws.com/documents/asset/uploaded_file/3152/lajoyaisd/4717604/Board_Meeting_81424.pdf#page=19",
+              "locator": "August 14 2024 board update, p. 19",
+              "notes": "District confirms two-way pre-K rollout in 2024-25."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -230,7 +230,7 @@ TX,2023-24,TX-S043905127,CARROLL EL,1,eligible_k,1,1,grade_supported_k_model_ava
 TX,2023-24,TX-S043907102,FINCH EL,1,eligible_k,1,1,k_allocation_not_established,0,0,0,program_candidate-d0a7817c585c56448ec57779425e6270,claim-32da6666f3f95ae2a9c8da9327f96024
 TX,2023-24,TX-S043907104,WEBB EL,1,eligible_k,1,1,k_allocation_not_established,0,0,0,program_candidate-945554c62a8459fd94a72caefd839732,claim-b8e413172e425d4bac19ab0d5b752c65
 TX,2023-24,TX-S043907105,BURKS EL,1,eligible_k,1,1,k_allocation_not_established,0,0,0,program_candidate-63ea2b7024b65ab9b38d2ca3f795eacb,claim-f1b40103a63e5b62b9522e99106c0fa3
-TX,2023-24,TX-S043907107,CALDWELL EL,1,eligible_k,1,1,k_allocation_not_established,0,0,0,program_candidate-20d473e4580b5e99ae30f491d8b55b71,claim-f7ba8ea8c23553409bfcaf46aa05d5ee
+TX,2023-24,TX-S043907107,CALDWELL EL,1,eligible_k,1,1,k_allocation_not_established,0,0,0,program_candidate-20d473e4580b5e99ae30f491d8b55b71 | reviewed_program-9f21688f34e15be18f8cf93326bdabbf,claim-f7ba8ea8c23553409bfcaf46aa05d5ee
 TX,2023-24,TX-S043907111,SLAUGHTER EL,1,eligible_k,1,1,k_allocation_not_established,0,0,0,program_candidate-409889ea6e915dc0bfd342f849cdc457,claim-62cb4c0490ea5d7bb341df19ebdc6cdf
 TX,2023-24,TX-S043907118,ALBERT & IOLA LEE DAVIS MALVERN EL,1,eligible_k,1,1,k_allocation_not_established,0,0,0,program_candidate-27cf49549c1651d89b891f9bf41bbafc,claim-04a8329a1acf52158f1920712369f6b5
 TX,2023-24,TX-S043907119,JOSE DE JESUS AND MARIA LUISA VEGA EL,1,eligible_k,1,1,k_allocation_not_established,0,0,0,program_candidate-cfc8977af89e5af09e00d7934d31dad3,claim-47bdc8c6020a548bb23352e061852600
@@ -244,7 +244,7 @@ TX,2023-24,TX-S043910112,CHRISTIE EL,1,eligible_k,1,1,k_allocation_not_establish
 TX,2023-24,TX-S043910113,WEATHERFORD EL,1,eligible_k,1,1,k_allocation_not_established,0,0,0,program_candidate-d36a3451692753c787b63406a84d2ce5,claim-d7cb6087b4365278b37abebc88f08437
 TX,2023-24,TX-S043910117,THOMAS EL,1,eligible_k,1,1,k_allocation_not_established,0,0,0,program_candidate-02cc756f42745e3aabe67180d9c3f780,claim-deb160480dde56239fc924bde0ada4e9
 TX,2023-24,TX-S043910123,BRINKER EL,1,eligible_k,1,1,k_allocation_not_established,0,0,0,program_candidate-f1a48d0619b05955afa4cd1e38273470,claim-5f87faa395d150248d27101668c67fe9
-TX,2023-24,TX-S043910124,DAFFRON EL,1,eligible_k,1,1,k_allocation_not_established,0,0,0,program_candidate-8e4927f9a26951bd91cdb03a61402610,claim-688062d2f7b75d73be14f9cb748443b3
+TX,2023-24,TX-S043910124,DAFFRON EL,1,eligible_k,1,1,k_allocation_not_established | not_applicable_no_k,0,0,0,program_candidate-8e4927f9a26951bd91cdb03a61402610 | reviewed_program-2462a781695a5cc38707d75cbc530cb5,claim-688062d2f7b75d73be14f9cb748443b3 | reviewed_configuration-0f4c3916034e536a93f11afddc30d185
 TX,2023-24,TX-S043910126,MITCHELL EL,1,eligible_k,1,1,k_allocation_not_established,0,0,0,program_candidate-de6edbce35a455f99ecab9612f05d792,claim-e463f671bce858359fe22ef3ddaf93e4
 TX,2023-24,TX-S043910143,HICKEY EL,1,eligible_k,1,1,k_allocation_not_established,0,0,0,program_candidate-e4ff188cc67b5e1db0eec4c516ad545e,claim-09ba6c33b0f353c2b47c2c92f7a4dba7
 TX,2023-24,TX-S043910149,BARRON EL,1,eligible_k,1,1,k_allocation_not_established,0,0,0,program_candidate-e5d1a5a463f356449edb06f599e702c0,claim-646ef3b40c0b5d159ab021499cea01f8
@@ -576,7 +576,7 @@ TX,2023-24,TX-S057916106,O HENRY EL,1,eligible_k,1,1,k_allocation_not_establishe
 TX,2023-24,TX-S057916107,LAKE HIGHLANDS EL,1,eligible_k,1,1,k_allocation_not_established,0,0,0,program_candidate-2d1e3ff674f159259b6d0ee3b12fa800,claim-eec00e3655ae51108a289f1a5786edda
 TX,2023-24,TX-S057916111,RICHARDSON HEIGHTS EL,1,eligible_k,1,1,k_allocation_not_established,0,0,0,program_candidate-1369c6a5c96f54fbb22d832b477dca35,claim-a3ef23acf81652d5a1bcd08c35118bbb
 TX,2023-24,TX-S057916113,SPRING VALLEY EL,1,unknown,0,0,k_eligibility_needs_review,0,0,0,program_candidate-5304c361880057b6aea8a70a0c57a332,
-TX,2023-24,TX-S057916114,STULTS ROAD EL,1,eligible_k,1,1,k_allocation_not_established,0,0,0,program_candidate-f3719b7eefd3594188c7408eb7f8fa54,claim-e339481bd81f513d8f4eb7fd704c4f20
+TX,2023-24,TX-S057916114,STULTS ROAD EL,1,eligible_k,1,1,k_allocation_not_established,0,0,0,program_candidate-f3719b7eefd3594188c7408eb7f8fa54 | reviewed_program-c786dadd32695530acafb7acb1948403,claim-e339481bd81f513d8f4eb7fd704c4f20
 TX,2023-24,TX-S057916115,MARK TWAIN EL,1,eligible_k,1,1,k_allocation_not_established,0,0,0,program_candidate-a8e5d95665615ec293bf1810dfef7745,claim-6db375bd5db35c62a889ac49284a6ded
 TX,2023-24,TX-S057916121,NORTHLAKE EL,1,eligible_k,1,1,k_allocation_not_established,0,0,0,program_candidate-0dc12a806441587783448dcfb38164ce,claim-2b5724d02a4d556da20aa0fb504d68d4
 TX,2023-24,TX-S057916126,SKYVIEW EL,1,eligible_k,1,1,k_allocation_not_established,0,0,0,program_candidate-feef712b685f59cd9955e3dcdb3691f7,claim-a02149862e4d5f31b6aa46def40dd43d
@@ -1022,7 +1022,7 @@ TX,2023-24,TX-S101919117,SALYERS EL,1,eligible_k,1,1,grade_supported_k_model_ava
 TX,2023-24,TX-S101919119,CHET BURCHETT EL,1,eligible_k,1,1,grade_supported_k_model_available,1,1,0,program_candidate-d71ccf4768355c33aeca8821d4dfbc02,claim-8e6d4b1bfe315a568c8d2d0641551bf6
 TX,2023-24,TX-S101919120,MILTON COOPER EL,1,eligible_k,1,1,grade_supported_k_model_available,1,1,0,program_candidate-ef0b96542e455be5abb4e36ade8b1fc2,claim-6a1d9eb70c095ce9bde47d9351f65f81
 TX,2023-24,TX-S101919121,GINGER MCNABB EL,1,eligible_k,1,1,grade_supported_k_model_available,1,1,0,program_candidate-e79e7a036d9951c8a48c44fb5a5368d5,claim-e62b095f32ac5b8a8914512ffea51d4a
-TX,2023-24,TX-S101919122,NORTHGATE EL,1,eligible_k,1,0,grade_supported_k_model_available,1,1,0,program_candidate-d3420ae97e405f30bf5a1e0406bc092f,claim-a0cbcd4ecdab5691a9536598d85d5026 | schedule-0b626b001829535a92f9fa2ec919c360
+TX,2023-24,TX-S101919122,NORTHGATE EL,1,eligible_k,1,0,grade_supported_k_model_available,1,1,0,program_candidate-d3420ae97e405f30bf5a1e0406bc092f | reviewed_program-ed2f45f300c05be2b00aaef646843128,claim-a0cbcd4ecdab5691a9536598d85d5026 | schedule-0b626b001829535a92f9fa2ec919c360
 TX,2023-24,TX-S101919123,DONNA LEWIS EL,1,eligible_k,1,1,grade_supported_k_model_available,1,1,0,program_candidate-cd95d80c5b0855c9b65ade68362f32e2,claim-0ad5279c2ca85c1dbe78ec238f5ed1f1
 TX,2023-24,TX-S101919124,CAROLEE BOOKER EL,1,eligible_k,1,1,grade_supported_k_model_available,1,1,0,program_candidate-3ad6b789ac245e71b123379cf15debc7,claim-a0776c81371e5c939f01084132ec2969
 TX,2023-24,TX-S101919125,HOYLAND EL,1,eligible_k,1,1,grade_supported_k_model_available,1,1,0,program_candidate-0e0f015f77a65c57814bd582369fb0a0,claim-a021411097e75d04996d6fbf33f182cb
@@ -1175,7 +1175,7 @@ TX,2023-24,TX-S108912115,HENRY B GONZALEZ EL,1,eligible_k,1,1,grade_supported_k_
 TX,2023-24,TX-S108912116,LLOYD M BENTSEN EL,1,eligible_k,1,1,grade_supported_k_model_available,1,1,0,program_candidate-7673ef3099ca5329b252c6c386967796,claim-1e507e279480519ebf947e7f70c8d121
 TX,2023-24,TX-S108912117,SAM FORDYCE EL,1,eligible_k,1,1,grade_supported_k_model_available,1,1,0,program_candidate-a85bf7b80a0951ddb65820fbdadb0a0d,claim-042f89c74d3850d1b4aa4ca408483734
 TX,2023-24,TX-S108912118,EMILIANO ZAPATA EL,1,eligible_k,1,1,grade_supported_k_model_available,1,1,0,program_candidate-682119f1d03056b48fb1508f48a04945,claim-979801378f1d58b890f0ae94423465e7
-TX,2023-24,TX-S108912120,JUAN SEGUIN EL,1,eligible_k,1,1,grade_supported_k_model_available,1,1,0,program_candidate-f5a44d0e94005bfe8b2f7fc7ec0b8063,claim-6cbf22677dce5a659b863e58043e0861
+TX,2023-24,TX-S108912120,JUAN SEGUIN EL,1,eligible_k,1,1,grade_supported_k_model_available,1,1,0,program_candidate-f5a44d0e94005bfe8b2f7fc7ec0b8063 | reviewed_program-9795301dae3959f4a6802630382ee169,claim-6cbf22677dce5a659b863e58043e0861
 TX,2023-24,TX-S108912121,ENRIQUE KIKI CAMARENA EL,1,eligible_k,1,1,grade_supported_k_model_available,1,1,0,program_candidate-9b21eba71e6c5fc8a3cf18ee1cc87cf9,claim-b375864c282e5a39a6f0b46b21d258e5
 TX,2023-24,TX-S108912122,DR AMERICO PAREDES EL,1,eligible_k,1,1,grade_supported_k_model_available,1,1,0,program_candidate-1b086d3cd044560b8eda7eca1cb66211,claim-3391ac380a9058879d4f8a18a8cc52f8
 TX,2023-24,TX-S108912123,WILLIAM J CLINTON EL,1,eligible_k,1,1,grade_supported_k_model_available,1,1,0,program_candidate-44a5578339c656a2ac15ac06e95ccbaa,claim-47e812142bc35691a96a3418c7fb4c8c
