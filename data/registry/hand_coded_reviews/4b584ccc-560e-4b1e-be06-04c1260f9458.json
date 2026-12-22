@@ -1,0 +1,41 @@
+{
+  "batch_id": "4b584ccc-560e-4b1e-be06-04c1260f9458",
+  "records": [
+    {
+      "changes": {
+        "elementary_allocation_model": {
+          "kindergarten_partner_language_pct": 50,
+          "site_ids": [
+            "site_candidate-2a023624b91e50bf87f8e0efe8e81e28"
+          ],
+          "value": "50/50"
+        }
+      },
+      "coded_at": "2026-12-22T15:27:15.560420+00:00",
+      "coding_method": "explicit_source_statement",
+      "disposition": "coded",
+      "evidence_url": "https://www.tomballisd.net/about-tisd/departments/academics/multilingual/two-way-dual-language",
+      "grade_scope": "K",
+      "notes": "Tomball ISD names Rosehill Elementary in the two-way parent agreement for K–4. The program description also specifies equal daily instructional minutes, excluding noninstructional time. The registration timeline identifies the 2026–27 school year. Kindergarten only, no backdating.",
+      "reference_year": "2026-27",
+      "review_id": "db2f7417-c700-460b-ad08-915bf39b3a9f",
+      "reviewer": "ChatGPT (AI-assisted research)",
+      "school_id": "TX-S101921110",
+      "school_name": "ROSEHILL EL",
+      "selected_site_id": "site_candidate-2a023624b91e50bf87f8e0efe8e81e28",
+      "source_locator": "Parent Commitment & Consent, Rosehill Elementary, and Program Description",
+      "source_quote": "My child will receive 50% of instruction in English and 50% of their instruction in Spanish from Kindergarten through fourth grade.",
+      "source_school_year": "2026-27",
+      "supersedes_review_id": null
+    }
+  ],
+  "submission": {
+    "github_actor": "bklawrence",
+    "hand_coded": true,
+    "issue_number": 311,
+    "issue_url": "https://github.com/bklawrence/dual-language-outcomes/issues/311",
+    "received_at": "2026-12-22T15:28:13.229938+00:00",
+    "submitted_at": "2026-12-22T15:27:18Z"
+  },
+  "version": 1
+}
