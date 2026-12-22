@@ -1,0 +1,92 @@
+{
+  "batch_id": "5a3fa078-fb3d-40ee-909f-212cdb370e26",
+  "records": [
+    {
+      "changes": {
+        "delivery_structure": {
+          "site_ids": [
+            "site_candidate-566a961423f255cd8fdbd32671d5f948"
+          ],
+          "value": "strand"
+        }
+      },
+      "coded_at": "2026-12-22T21:19:58.065209+00:00",
+      "coding_method": "explicit_source_statement",
+      "disposition": "coded",
+      "evidence_url": "https://resources.finalsite.net/images/v1781647211/canutilloisdorg/mcvukbccjjv3ptzhmukg/BillChildressElementarySchool-EntirePlanw_NotesAddendums2025-2026.pdf#page=5",
+      "grade_scope": "elementary",
+      "notes": "The campus explicitly describes parallel kindergarten sections and separate dual language and monolingual first-grade sections.",
+      "reference_year": "2025-26",
+      "review_id": "2a876685-d58e-45f9-8877-30882cea3c9b",
+      "reviewer": "ChatGPT (AI-assisted research)",
+      "school_id": "TX-S071907104",
+      "school_name": "BILL CHILDRESS EL",
+      "selected_site_id": "site_candidate-566a961423f255cd8fdbd32671d5f948",
+      "source_locator": "2025–26 campus improvement plan, PDF p. 5",
+      "source_quote": "One is a monolingual section, while the other follows a self contained two-way dual language model.",
+      "source_school_year": "2025-26",
+      "supersedes_review_id": null
+    },
+    {
+      "changes": {
+        "delivery_structure": {
+          "site_ids": [
+            "site_candidate-9c72ccc08af5567b94cef5b5aa647d2f"
+          ],
+          "value": "strand"
+        }
+      },
+      "coded_at": "2026-12-22T21:19:58.065468+00:00",
+      "coding_method": "explicit_source_statement",
+      "disposition": "coded",
+      "evidence_url": "https://resources.finalsite.net/images/v1781647254/canutilloisdorg/fffrvnmykx37mlwo6ufv/GonzaloSofiaGarciaElementarySchool-EntirePlanw_NotesAddendums2025-2026.pdf#page=5",
+      "grade_scope": "elementary",
+      "notes": "The campus lists both two-way dual language and monolingual classroom assignments in kindergarten and grades 1–3.",
+      "reference_year": "2025-26",
+      "review_id": "222a929d-0b70-47e3-b596-7f07aa6ae522",
+      "reviewer": "ChatGPT (AI-assisted research)",
+      "school_id": "TX-S071907105",
+      "school_name": "GONZALO AND SOFIA GARCIA EL",
+      "selected_site_id": "site_candidate-9c72ccc08af5567b94cef5b5aa647d2f",
+      "source_locator": "2025–26 campus improvement plan, PDF p. 5",
+      "source_quote": "3 Kindergarten Teachers (1 Two-way Dual Language and 2 Monolingual)",
+      "source_school_year": "2025-26",
+      "supersedes_review_id": null
+    },
+    {
+      "changes": {
+        "delivery_structure": {
+          "site_ids": [
+            "site_candidate-ebeea3d2b1fd5e73a28f7b5ac473b905"
+          ],
+          "value": "strand"
+        }
+      },
+      "coded_at": "2026-12-22T21:19:58.065728+00:00",
+      "coding_method": "researcher_interpretation",
+      "disposition": "coded",
+      "evidence_url": "https://resources.finalsite.net/images/v1781647194/canutilloisdorg/nlkco4w7ntjoig0k4cc6/CanutilloElementarySchool-EntirePlanw_NotesAddendums2025-2026.pdf#page=8",
+      "grade_scope": "elementary",
+      "notes": "The campus describes students leaving the dual language program (p. 8) and compares resources with monolingual settings (p. 14). The separate bilingual and ESL entries on p. 5 are consistent with partial-campus delivery. No DL enrollment percentage inferred.",
+      "reference_year": "2025-26",
+      "review_id": "1f618bc1-22cd-4c65-977b-9f90d3de5e99",
+      "reviewer": "ChatGPT (AI-assisted research)",
+      "school_id": "TX-S071907101",
+      "school_name": "CANUTILLO EL",
+      "selected_site_id": "site_candidate-ebeea3d2b1fd5e73a28f7b5ac473b905",
+      "source_locator": "2025–26 campus improvement plan, PDF pp. 5, 8, 14",
+      "source_quote": "Many students are getting out of the dual language",
+      "source_school_year": "2025-26",
+      "supersedes_review_id": null
+    }
+  ],
+  "submission": {
+    "github_actor": "bklawrence",
+    "hand_coded": true,
+    "issue_number": 317,
+    "issue_url": "https://github.com/bklawrence/dual-language-outcomes/issues/317",
+    "received_at": "2026-12-22T21:20:45.656406+00:00",
+    "submitted_at": "2026-12-22T21:20:01Z"
+  },
+  "version": 1
+}
