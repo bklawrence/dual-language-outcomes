@@ -1,0 +1,68 @@
+{
+  "batch_id": "34bebacc-b627-4857-a90b-f0ac47f04f32",
+  "records": [
+    {
+      "changes": {
+        "elementary_allocation_model": {
+          "kindergarten_partner_language_pct": 80,
+          "site_ids": [
+            "site_candidate-98657713d21c52fa87cfbb5226c1eab3"
+          ],
+          "value": "80/20"
+        }
+      },
+      "coded_at": "2026-12-22T15:48:21.183806+00:00",
+      "coding_method": "explicit_source_statement",
+      "disposition": "coded",
+      "evidence_url": "https://aims.houstonisd.org/our-academics-programs/immersion-program",
+      "grade_scope": "K",
+      "notes": "Campus policy observed in 2026-27 on an undated school page. Kindergarten receives 80% Arabic. The 60/40 split starts in first grade. Kindergarten only. No inference about prior years, start date or classroom implementation.",
+      "reference_year": "2026-27",
+      "review_id": "654ddfcb-0928-4777-8316-af8eb7bd1e91",
+      "reviewer": "ChatGPT (AI-assisted research)",
+      "school_id": "TX-S101912478",
+      "school_name": "ARABIC IMMERSION MAGNET SCHOOL",
+      "selected_site_id": "site_candidate-98657713d21c52fa87cfbb5226c1eab3",
+      "source_locator": "Immersion Model, PK & Kindergarten",
+      "source_quote": "Students PK and Kindergarten participate in a 1 teacher model (self-contained) following an 80/20 model of immersion (80% Arabic).",
+      "source_school_year": "2026-27",
+      "supersedes_review_id": null
+    },
+    {
+      "changes": {
+        "elementary_allocation_model": {
+          "kindergarten_partner_language_pct": 50,
+          "site_ids": [
+            "site_candidate-b1cf79f0e7175b2a9391b1d6c93795c6"
+          ],
+          "value": "50/50"
+        }
+      },
+      "coded_at": "2026-12-22T15:48:21.521581+00:00",
+      "coding_method": "explicit_source_statement",
+      "disposition": "coded",
+      "evidence_url": "https://mims.houstonisd.org/academics-programs/elementary-school",
+      "grade_scope": "K",
+      "notes": "Campus policy observed in 2026-27 on an undated school page. The equal Mandarin and English split explicitly covers pre-K through fifth grade, including kindergarten. Kindergarten only. No inference about prior years, start date or classroom implementation.",
+      "reference_year": "2026-27",
+      "review_id": "60e5af1a-d54f-4f27-88dd-17c326453d3f",
+      "reviewer": "ChatGPT (AI-assisted research)",
+      "school_id": "TX-S101912460",
+      "school_name": "MANDARIN IMMERSION MAGNET SCHOOL",
+      "selected_site_id": "site_candidate-b1cf79f0e7175b2a9391b1d6c93795c6",
+      "source_locator": "Program Structure Questions, Can you explain the immersion program model?",
+      "source_quote": "For grades pre-kindergarten through 5th grade, all students will spend 50% of the instructional day in a Mandarin class and the remaining 50% in an English class.",
+      "source_school_year": "2026-27",
+      "supersedes_review_id": null
+    }
+  ],
+  "submission": {
+    "github_actor": "bklawrence",
+    "hand_coded": true,
+    "issue_number": 312,
+    "issue_url": "https://github.com/bklawrence/dual-language-outcomes/issues/312",
+    "received_at": "2026-12-22T15:49:10.480127+00:00",
+    "submitted_at": "2026-12-22T15:48:24Z"
+  },
+  "version": 1
+}

@@ -4781,6 +4781,26 @@ c675e314-9e04-468c-9d0c-dee505283f0e,TX-S057910118,2026-27,True,ChatGPT (AI-assi
   ]
 }
 ",coded
+654ddfcb-0928-4777-8316-af8eb7bd1e91,TX-S101912478,2026-27,True,ChatGPT (AI-assisted research),bklawrence,2026-12-22T15:48:24Z,explicit_source_statement,https://aims.houstonisd.org/our-academics-programs/immersion-program,"Campus policy observed in 2026-27 on an undated school page. Kindergarten receives 80% Arabic. The 60/40 split starts in first grade. Kindergarten only. No inference about prior years, start date or classroom implementation.",Students PK and Kindergarten participate in a 1 teacher model (self-contained) following an 80/20 model of immersion (80% Arabic).,"{
+  ""elementary_allocation_model"": {
+    ""kindergarten_partner_language_pct"": 80,
+    ""site_ids"": [
+      ""site_candidate-98657713d21c52fa87cfbb5226c1eab3""
+    ],
+    ""value"": ""80/20""
+  }
+}
+",,coded
+60e5af1a-d54f-4f27-88dd-17c326453d3f,TX-S101912460,2026-27,True,ChatGPT (AI-assisted research),bklawrence,2026-12-22T15:48:24Z,explicit_source_statement,https://mims.houstonisd.org/academics-programs/elementary-school,"Campus policy observed in 2026-27 on an undated school page. The equal Mandarin and English split explicitly covers pre-K through fifth grade, including kindergarten. Kindergarten only. No inference about prior years, start date or classroom implementation.","For grades pre-kindergarten through 5th grade, all students will spend 50% of the instructional day in a Mandarin class and the remaining 50% in an English class.","{
+  ""elementary_allocation_model"": {
+    ""kindergarten_partner_language_pct"": 50,
+    ""site_ids"": [
+      ""site_candidate-b1cf79f0e7175b2a9391b1d6c93795c6""
+    ],
+    ""value"": ""50/50""
+  }
+}
+",,coded
 b219b22d-ac5e-49f0-81d8-502eec4f78be,TX-S068901102,2023-24,True,ChatGPT (AI-assisted research),bklawrence,2026-12-19T18:45:41Z,researcher_interpretation,https://resources.finalsite.net/images/v1757602842/ectorcountyisdorg/g3avrwozvpsj7zoayqag/EHBELOCALApproved_20250911145532.pdf#page=1,"Applies the adopted district policy to the preexisting one-way campus evidence group, not to all students in the school. See also the October 10, 2024 report quoting the district bilingual director: https://www.firstalert7.com/2024/10/10/ecisds-dual-language-one-way-program-sees-increase-english-literacy-pre-k-through-5th-grade/ (program specifically for emergent bilingual students). At least 50 percent in the second language is a lower bound, not a specific kindergarten allocation. Historical code only; district moved to transitional early-exit in 2026–27. Grade coverage varied historically.","The District shall implement for students a dual language one-way program in which students learn academic content through two languages, English and Spanish","{
   ""delivery_structure"": {
     ""site_ids"": [
