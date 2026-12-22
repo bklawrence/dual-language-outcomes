@@ -1,0 +1,96 @@
+{
+  "batch_id": "1fd085d0-751d-423b-8fc3-c43462f2b240",
+  "records": [
+    {
+      "changes": {
+        "elementary_allocation_model": {
+          "kindergarten_partner_language_pct": 50,
+          "site_ids": [
+            "site_candidate-672d12c9cd185ddb836f3facafbb6cf2"
+          ],
+          "value": "50/50"
+        }
+      },
+      "coded_at": "2026-12-22T15:17:17.756040+00:00",
+      "coding_method": "explicit_source_statement",
+      "disposition": "coded",
+      "evidence_url": "https://www.aisd.net/signature-programs/jones-academy-of-fine-arts-and-dual-language/",
+      "grade_scope": "K",
+      "notes": "Arlington ISD states that Jones and Corey begin in kindergarten. The academy highlights specify half the day in each language and the FAQ confirms equal English and Spanish core instruction. Current published policy observed in 2026-27 only. The 2027-28 dates concern applications. No historical or future cohort allocation inferred.",
+      "reference_year": "2026-27",
+      "review_id": "6c2595e2-1152-4abf-81b0-54285a36473b",
+      "reviewer": "ChatGPT (AI-assisted research)",
+      "school_id": "TX-S220901163",
+      "school_name": "JONES FINE ARTS / DUAL LANGUAGE ACADEMY",
+      "selected_site_id": "site_candidate-672d12c9cd185ddb836f3facafbb6cf2",
+      "source_locator": "Academy highlights and FAQ on languages taught and grades accepted",
+      "source_quote": "Through a partial immersion model, 50 percent of core instruction is delivered in English and 50 percent in Spanish.",
+      "source_school_year": "2026-27",
+      "supersedes_review_id": null
+    },
+    {
+      "changes": {
+        "elementary_allocation_model": {
+          "kindergarten_partner_language_pct": 50,
+          "site_ids": [
+            "site_candidate-e3d33fb056525ab19dd60318348f7b03"
+          ],
+          "value": "50/50"
+        }
+      },
+      "coded_at": "2026-12-22T15:17:17.756175+00:00",
+      "coding_method": "explicit_source_statement",
+      "disposition": "coded",
+      "evidence_url": "https://www.aisd.net/signature-programs/corey-academy-of-fine-arts-and-dual-language/",
+      "grade_scope": "K",
+      "notes": "Arlington ISD states that Jones and Corey begin in kindergarten. The academy highlights specify half the day in each language and the FAQ confirms equal English and Spanish core instruction. Current published policy observed in 2026-27 only. The 2027-28 dates concern applications. No historical or future cohort allocation inferred.",
+      "reference_year": "2026-27",
+      "review_id": "261956bb-2bc5-4d8a-b153-46902b6c0183",
+      "reviewer": "ChatGPT (AI-assisted research)",
+      "school_id": "TX-S220901137",
+      "school_name": "COREY FINE ARTS / DUAL LANGUAGE ACADEMY",
+      "selected_site_id": "site_candidate-e3d33fb056525ab19dd60318348f7b03",
+      "source_locator": "Academy highlights and FAQ on languages taught and grades accepted",
+      "source_quote": "Through a partial immersion model, 50 percent of core instruction is delivered in English and 50 percent in Spanish.",
+      "source_school_year": "2026-27",
+      "supersedes_review_id": null
+    },
+    {
+      "changes": {
+        "elementary_allocation_model": {
+          "kindergarten_partner_language_pct": 50,
+          "site_ids": [
+            "site_candidate-bae07624b28f58db9b2871d2a3500b36",
+            "site_candidate-dabb8fa7fa5453178052d3b4866d7fee"
+          ],
+          "value": "50/50"
+        }
+      },
+      "coded_at": "2026-12-22T15:17:17.756231+00:00",
+      "coding_method": "explicit_source_statement",
+      "disposition": "coded",
+      "evidence_url": "https://www.aisd.net/signature-programs/wimbish-world-language-academy/",
+      "grade_scope": "K",
+      "notes": "Wimbish specifies the same split for both Spanish and French pathways and describes partner-language literacy starting in kindergarten. Apply separately to both existing sites. Current published policy observed in 2026-27 only. The 2027-28 dates concern applications. No historical or future cohort allocation inferred.",
+      "reference_year": "2026-27",
+      "review_id": "ee026376-c587-41eb-8f9e-587c8f0037ef",
+      "reviewer": "ChatGPT (AI-assisted research)",
+      "school_id": "TX-S220901166",
+      "school_name": "WIMBISH WORLD LANGUAGE ACADEMY",
+      "selected_site_id": "site_candidate-bae07624b28f58db9b2871d2a3500b36",
+      "source_locator": "Academy highlights and FAQ on languages taught and grades accepted",
+      "source_quote": "The core instruction will be 50 percent in English and 50 percent in Spanish or French, depending on the pathway.",
+      "source_school_year": "2026-27",
+      "supersedes_review_id": null
+    }
+  ],
+  "submission": {
+    "github_actor": "bklawrence",
+    "hand_coded": true,
+    "issue_number": 310,
+    "issue_url": "https://github.com/bklawrence/dual-language-outcomes/issues/310",
+    "received_at": "2026-12-22T15:18:23.581747+00:00",
+    "submitted_at": "2026-12-22T15:17:22Z"
+  },
+  "version": 1
+}
