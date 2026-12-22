@@ -1,0 +1,66 @@
+{
+  "batch_id": "800828fa-1f6c-4280-84be-f4fd532a37ba",
+  "records": [
+    {
+      "changes": {
+        "delivery_structure": {
+          "site_ids": [
+            "site_candidate-23af94d5aa1a5ea69f8f498acd383f56"
+          ],
+          "value": "strand"
+        }
+      },
+      "coded_at": "2026-12-22T21:31:38.772272+00:00",
+      "coding_method": "researcher_interpretation",
+      "disposition": "coded",
+      "evidence_url": "https://resources.finalsite.net/images/v1760977059/tomballisdnet/krh0zol1u3zm7qwyh6iv/OakcrestIntermediateCIP2025-2026.pdf#page=15",
+      "grade_scope": "elementary",
+      "notes": "Oakcrest lists its one-way bilingual program among specialized programs for different student needs. Page 16 separately reports bilingual and ESL groups in the preceding fall 2024 PEIMS snapshot. Infer strand from the campus program description and the one-way model for identified emergent bilingual students (19 TAC 89.1210, https://www.law.cornell.edu/regulations/texas/19-Tex-Admin-Code-SS-89-1210). Prior-year demographics are context only. District roster: https://www.tomballisd.net/about-tisd/departments/academics/multilingual.",
+      "reference_year": "2025-26",
+      "review_id": "dce50918-2bac-4493-9910-dbc3562e4af9",
+      "reviewer": "ChatGPT (AI-assisted research)",
+      "school_id": "TX-S101921116",
+      "school_name": "OAKCREST INT",
+      "selected_site_id": "site_candidate-23af94d5aa1a5ea69f8f498acd383f56",
+      "source_locator": "2025–26 Campus Improvement Plan, Campus and Program Description, p. 15",
+      "source_quote": "OIS implements the Tomball ISD One-Way Dual Language Program",
+      "source_school_year": "2025-26",
+      "supersedes_review_id": null
+    },
+    {
+      "changes": {
+        "delivery_structure": {
+          "site_ids": [
+            "site_candidate-73dd6d2781975849bf8f6db71dd3dd03"
+          ],
+          "value": "strand"
+        }
+      },
+      "coded_at": "2026-12-22T21:31:38.772858+00:00",
+      "coding_method": "researcher_interpretation",
+      "disposition": "coded",
+      "evidence_url": "https://resources.finalsite.net/images/v1760976959/tomballisdnet/nuqxb9xc3uhuwf2adawu/CanyonPointeESCIP2025-2026.pdf#page=15",
+      "grade_scope": "elementary",
+      "notes": "Page 15 identifies the one-way program, separate ESL provision and general education teams. Page 41 describes support for the one-way dual language classes. Page 17 separately lists bilingual and ESL groups for fall 2024. Infer strand from the campus program description and the one-way model for identified emergent bilingual students (19 TAC 89.1210, https://www.law.cornell.edu/regulations/texas/19-Tex-Admin-Code-SS-89-1210). Prior-year demographics are context only. District roster: https://www.tomballisd.net/about-tisd/departments/academics/multilingual.",
+      "reference_year": "2025-26",
+      "review_id": "3960a424-1433-44c2-b23e-a50c613a4c06",
+      "reviewer": "ChatGPT (AI-assisted research)",
+      "school_id": "TX-S101921111",
+      "school_name": "CANYON POINTE EL",
+      "selected_site_id": "site_candidate-73dd6d2781975849bf8f6db71dd3dd03",
+      "source_locator": "2025–26 Campus Improvement Plan, Campus and Program Description, p. 15",
+      "source_quote": "Special programs include Structured Learning Lab, Specialized Support, ESL, Dual Language and GT programs.",
+      "source_school_year": "2025-26",
+      "supersedes_review_id": null
+    }
+  ],
+  "submission": {
+    "github_actor": "bklawrence",
+    "hand_coded": true,
+    "issue_number": 318,
+    "issue_url": "https://github.com/bklawrence/dual-language-outcomes/issues/318",
+    "received_at": "2026-12-22T21:32:22.954014+00:00",
+    "submitted_at": "2026-12-22T21:31:42Z"
+  },
+  "version": 1
+}

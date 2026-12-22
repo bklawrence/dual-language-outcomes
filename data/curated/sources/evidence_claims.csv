@@ -6260,6 +6260,23 @@ claim-077330671834579abafa13f8ab8d50fd,school,CA-S-92601376d72e,hand_coded_revie
 claim-0774d747be855a03992e6a163a0d7830,program,CA-P-f6d16a174b57,district_name,Los Angeles Unified School District,,,not_reported,,documented,source_record,source-c5fcd698e1c2504f88c1d7cd34b1aa9c,CA-P-f6d16a174b57-25-E-1,source-6ec4360156295981bb8407b21f1e6fb3,"{""classification"": ""undated_official_district_explicit_campus"", ""conflicting_or_unresolved"": """", ""excerpt_or_paraphrase"": ""LAUSD public Dual Language Schools Online Directory row(s) recIfLGH9GHoPoTZj: school Fernangeles ES; program Spanish Dual Language One-Way Immersion Program; Elementary Model 50/50; source grade span 4-5; campus configuration ES."", ""source_date"": """"}",
 claim-0777e5606db957a7b1ee3fd648fb272e,school,TX-S101913101,elementary_audit_school_grade_context,"{""fips"": 48, ""highest_grade_offered"": 5, ""lea_name"": ""HUMBLE ISD"", ""lowest_grade_offered"": -1, ""match_method"": ""exact_state_school_id"", ""ncessch"": ""482391002645"", ""school_level"": 1, ""school_name"": ""HUMBLE EL"", ""school_status"": 1, ""seasch"": ""101913-101913101"", ""snapshot_path"": ""data/raw/elementary_audit_2026_11_04/ccd_2024_tx.json"", ""state_leaid"": ""TX-101913"", ""year"": 2024}",2024-25,2024-25,not_reported,,documented,source_record,source-02971d0ea56655cdbfe90cb0b7289f10,ncessch=482391002645,,Dated school-grade context only. Match method: exact_state_school_id. No new official identity crosswalk or DL programme confirmation inferred.,
 claim-077a3d862d91556f8547c241d21b6c16,school,WA-S103084,school_name,Vista Middle School,2024-25,2024-25,not_reported,,documented,source_record,source-1ab7fbefe73754aa8f43aebc6c1b7cb7,rowid=2284:name,,,
+claim-077b6f6ce9085e35a6e7f973025bb44f,program,program_candidate-2f0754c09cd753b8a0f4a613c98263c0,hand_coded_structural_field_selection,"{
+  ""batch_record_index"": 1,
+  ""evidence_ids"": [
+    ""hand_coded_evidence-4a74149863295545b0b45b78103ad5f9""
+  ],
+  ""hand_coded"": true,
+  ""issue_number"": 318,
+  ""program_id"": ""program_candidate-2f0754c09cd753b8a0f4a613c98263c0"",
+  ""reason"": ""Hand-coded field selection by ChatGPT (AI-assisted research); researcher_interpretation. Review 3960a424-1433-44c2-b23e-a50c613a4c06"",
+  ""review_id"": ""3960a424-1433-44c2-b23e-a50c613a4c06"",
+  ""school_id"": ""TX-S101921111"",
+  ""selection_year"": ""2025-26"",
+  ""site_id"": ""site_candidate-73dd6d2781975849bf8f6db71dd3dd03"",
+  ""submitted_at"": ""2026-12-22T21:31:42Z"",
+  ""variable"": ""delivery_structure""
+}
+",2025-26,2025-26,not_reported,,metadata_only,researcher_hand_coding,source-67ae2e4be4e1525fbcbbcc7e8784739a,3960a424-1433-44c2-b23e-a50c613a4c06:site_candidate-73dd6d2781975849bf8f6db71dd3dd03:delivery_structure:selection,,HAND-CODED by ChatGPT (AI-assisted research). Review 3960a424-1433-44c2-b23e-a50c613a4c06. Evidence: https://resources.finalsite.net/images/v1760976959/tomballisdnet/nuqxb9xc3uhuwf2adawu/CanyonPointeESCIP2025-2026.pdf#page=15. Reviewed grades: elementary. Full notes and quotation retained in the hand_coded_review claim and source journal.,
 claim-077eb6b26aec5716912dab568027469b,program,CA-P-8016119400be,instruction_languages,Mandarin Chinese | English,,,not_reported,,documented,source_record,source-c5fcd698e1c2504f88c1d7cd34b1aa9c,CA-P-8016119400be-25-E-4,source-6ec4360156295981bb8407b21f1e6fb3,"{""classification"": ""undated_official_district_explicit_campus"", ""conflicting_or_unresolved"": """", ""excerpt_or_paraphrase"": ""LAUSD public Dual Language Schools Online Directory row(s) recZpNz2OoKd8Sd4B: school San Miguel ES; program Mandarin World Language Immersion Program; Elementary Model 50/50; source grade span K-2; campus configuration ES."", ""source_date"": """"}",
 claim-077f598fa6645622af020d19409ad285,program,program_candidate-86913b1b25b05479a96bb40618ee8173,hand_coded_structural_field_selection,"{
   ""batch_record_index"": 7,
@@ -37516,6 +37533,19 @@ claim-2d34ef4fd142583780346bab884d3905,school,TX-S015904102,hand_coded_review,"{
   ""supersedes_review_id"": null
 }
 ",2026-27,2026-27,not_reported,,metadata_only,researcher_hand_coding,source-3fc10c0f87105b4ba0c54f2736aff993,650c229e-6444-466b-865d-3d743927536d,,"Human-authored coding. Reference year, source year, reviewer, authenticated author, evidence URL, notes and inference status are separate.",
+claim-2d39b54fed045367b2d2a33a394930d5,program,program_candidate-975dbd0b576f564ab52a7b81dad872ec,reviewed_record_reference_scope,"{
+  ""earliest_reviewed_selection_year"": ""2025-26"",
+  ""evidence_ids"": [
+    ""hand_coded_evidence-38e190d2e75a5c2683ac49cd2b534541""
+  ],
+  ""evidence_table"": ""program_configurations"",
+  ""interpretation"": ""Reference-use bound, not a source date or a policy start date. The upper review bound does not establish a programme or policy end date."",
+  ""latest_reviewed_selection_year"": ""2025-26"",
+  ""program_id"": ""program_candidate-975dbd0b576f564ab52a7b81dad872ec"",
+  ""school_id"": ""TX-S101921116"",
+  ""site_id"": ""site_candidate-23af94d5aa1a5ea69f8f498acd383f56""
+}
+",2025-26,2025-26,not_reported,,metadata_only,reference_applicability_review,source-67ae2e4be4e1525fbcbbcc7e8784739a,dce50918-2bac-4493-9910-dbc3562e4af9:site_candidate-23af94d5aa1a5ea69f8f498acd383f56:delivery_structure:reference_scope,,The source observation retains its actual year/undated status. This review does not authorize use before the reviewed reference.,
 claim-2d3a40d543f852508b08a4389013e897,program,program_candidate-df7dcff8d92e5feeba376f6cbe03de22,language_pair,UNVERIFIED,,,not_reported,,unverified,source_record,source-e125597b05015146845b99314f2d0771,057903131:2023-24:one_way|language_track_01,source-e125597b05015146845b99314f2d0771,No affirmative campus/group language-pair evidence; no Spanish default applied. Source scope: UNVERIFIED,
 claim-2d3f83736be85bf69f2c237dd3f60808,program,SE-NC-P-e5e83a049c32,source_structural_observation,"{""delivery"": ""strand"", ""grade"": ""PK-5"", ""label"": null, ""language_role"": ""instruction_language"", ""languages"": [""Spanish"", ""English""], ""locator"": ""CSV row 145"", ""notes"": ""State directory type: Full Immersion. Source school code: 861304. Source school name: Elkin Elementary School (PreK-5). Full/partial/continuing category alone does not establish a numerical allocation or 100% instruction. Source grade range is not the grades reached by each launch cohort."", ""period"": ""live state directory; school row launch 2020-2021; retrieved 2026-11-05"", ""population"": ""one_way"", ""raw"": {""Administrator Email Address(es)"": ""pardueh@elkin.k12.nc.us"", ""Administrator Name(s)"": ""Heather Pardue"", ""Administrator Title(s)"": ""Director of Curriculum & Instruction"", ""DL/I Program Website"": ""https://www.elkincityschools.org/apps/pages/index.jsp?uREC_ID=4358348&type=d&pREC_ID=2556012"", ""Education District"": ""5 - Piedmont"", ""Language"": ""Spanish"", ""Name of District, Charter School, or Independent School"": ""Elkin City Schools"", ""PSU Code"": ""861"", ""Recognitions/Designations"": ""NC Global-Ready District"", ""School Code"": ""861304"", ""School Level"": ""Elementary"", ""School Name"": ""Elkin Elementary School (PreK-5)"", ""School Website"": ""https://ees.elkincityschools.org/"", ""Structure of Offering in School"": ""Strand within a School"", ""Type of Immersion"": ""One-Way"", ""Type of Program"": ""Full Immersion"", ""Year of Launch"": ""2020-2021""}, ""source"": ""se_nc_csv"", ""verification"": ""documented""}",,,not_reported,,documented,source_record,source-5d2722643e7a5af7bbbbba81f63c5778,SE-NC-P-e5e83a049c32:observation:0; CSV row 145,source-d4afd699458454538d882b017544119a,"Raw composite cells, language/model caveats and differing grade scopes are retained; not every listed language is an immersion track.",live state directory; school row launch 2020-2021; retrieved 2026-11-05
 claim-2d4081cec3a2537a98d64b9ff9ee583c,school,WP-UT-S-1f690177530d,elementary_audit_school_grade_context,"{""fips"": 49, ""highest_grade_offered"": 8, ""lea_name"": ""Uintah District"", ""lowest_grade_offered"": 6, ""match_method"": ""exact_normalized_school_and_district"", ""ncessch"": ""490108000786"", ""school_level"": 2, ""school_name"": ""Vernal Middle"", ""school_status"": 1, ""seasch"": ""31-31310"", ""snapshot_path"": ""data/raw/elementary_audit_2026_11_04/ccd_2024_ut.json"", ""state_leaid"": ""UT-31"", ""year"": 2024}",2024-25,2024-25,not_reported,,documented,source_record,source-7e74397245805f7fad95a055dacd4dc8,ncessch=490108000786,,Dated school-grade context only. Match method: exact_normalized_school_and_district. No new official identity crosswalk or DL programme confirmation inferred.,
@@ -82519,6 +82549,23 @@ claim-610819da62255eaabb0762954045c595,program,program_candidate-e8c87c09362d5e6
 ",2024-25,2024-25,not_reported,,metadata_only,reference_applicability_review,source-904e0fe055995ae19f2d757bc2a90fc9,97bddfba-a3b1-47f4-95f2-eb79c32dfb1e:site_candidate-b8717eaa9369508cb1af52c69f68e5d3:delivery_structure:reference_scope,,The source observation retains its actual year/undated status. This review does not authorize use before the reviewed reference.,
 claim-6108f8cf955d5e7c9e7ffa447de68449,program,WP-UT-P-76227b24e757,reviewed_reference_year_assessment,"{""eligibility"": ""candidate_directory_scope_requires_review"", ""funding"": ""public_program_directory_listing"", ""locator"": ""PDF page 3; text block 14"", ""method"": ""source_year_does_not_establish_reference_year"", ""notes"": ""Source listing retained at its own period; target status requires temporal evidence or a reviewed continuity assessment."", ""period"": ""2026-27"", ""scope"": ""academic_content_scope_requires_review"", ""source"": ""wp_ut_roster26"", ""status"": ""unconfirmed_reference_year"", ""year"": ""2025-26""}",2025-26,2025-26,not_reported,,metadata_only,source_record,source-4b58be2a81c65883b2452c9dd618333a,WP-UT-P-76227b24e757:reference,,,2025-26 research assessment; evidence periods remain separate
 claim-6108f91bf06356f8a4964be8764d5a61,program,CA-P-a1b6a649b4aa,program_type,one_way,,,not_reported,,documented,source_record,source-c5fcd698e1c2504f88c1d7cd34b1aa9c,CA-P-a1b6a649b4aa-25-E-6,source-6ec4360156295981bb8407b21f1e6fb3,"{""classification"": ""undated_official_district_explicit_campus"", ""conflicting_or_unresolved"": """", ""excerpt_or_paraphrase"": ""LAUSD public Dual Language Schools Online Directory row(s) recBD5SeFvlTmNcZn: school Gompers MS; program Spanish Dual Language One-Way Immersion Program; Elementary Model N/A; source grade span 6-8; campus configuration MS."", ""source_date"": """"}",
+claim-610a76c1f9275812b0fc8f229692f40f,program,program_candidate-975dbd0b576f564ab52a7b81dad872ec,hand_coded_structural_field_selection,"{
+  ""batch_record_index"": 0,
+  ""evidence_ids"": [
+    ""hand_coded_evidence-38e190d2e75a5c2683ac49cd2b534541""
+  ],
+  ""hand_coded"": true,
+  ""issue_number"": 318,
+  ""program_id"": ""program_candidate-975dbd0b576f564ab52a7b81dad872ec"",
+  ""reason"": ""Hand-coded field selection by ChatGPT (AI-assisted research); researcher_interpretation. Review dce50918-2bac-4493-9910-dbc3562e4af9"",
+  ""review_id"": ""dce50918-2bac-4493-9910-dbc3562e4af9"",
+  ""school_id"": ""TX-S101921116"",
+  ""selection_year"": ""2025-26"",
+  ""site_id"": ""site_candidate-23af94d5aa1a5ea69f8f498acd383f56"",
+  ""submitted_at"": ""2026-12-22T21:31:42Z"",
+  ""variable"": ""delivery_structure""
+}
+",2025-26,2025-26,not_reported,,metadata_only,researcher_hand_coding,source-67ae2e4be4e1525fbcbbcc7e8784739a,dce50918-2bac-4493-9910-dbc3562e4af9:site_candidate-23af94d5aa1a5ea69f8f498acd383f56:delivery_structure:selection,,HAND-CODED by ChatGPT (AI-assisted research). Review dce50918-2bac-4493-9910-dbc3562e4af9. Evidence: https://resources.finalsite.net/images/v1760977059/tomballisdnet/krh0zol1u3zm7qwyh6iv/OakcrestIntermediateCIP2025-2026.pdf#page=15. Reviewed grades: elementary. Full notes and quotation retained in the hand_coded_review claim and source journal.,
 claim-610d9306c8bb5367b5b5d646fe1b78cc,program,M6-NY-P-5a4e0a794705,source_structural_observation,"{""delivery"": ""unknown"", ""grade"": ""elementary"", ""label"": null, ""language_role"": ""instruction_language"", ""languages"": [""Chinese"", ""English""], ""locator"": ""programme description"", ""notes"": ""Additional official service-model cell for the same school-language strand. Service model is not a new language programme or observed individual dosage."", ""period"": ""2025-26"", ""population"": ""unknown"", ""raw"": {""Borough"": ""Brooklyn"", ""District"": ""15"", ""General/Special Education"": ""Special Education"", ""Language"": ""Chinese"", ""Language (Translated)"": ""中文"", ""Program"": ""Dual Language Bilingual Education"", ""School"": ""15K094"", ""School Address"": ""5010 6 AVENUE, BROOKLYN, NY, 11220"", ""School Category"": ""Elementary"", ""School Name"": ""P.S. 094 The Henry Longfellow"", ""Special Education Model"": ""12:1:1""}, ""source"": ""m6_nyc_csv25"", ""verification"": ""documented""}",2025-26,2025-26,not_reported,,documented,source_record,source-f5dddc2159d551228a7492ce6d5f0509,M6-NY-P-5a4e0a794705:observation:1; programme description,source-6fbbca273fbb5d5ab213e9a0fd795aaa,"Raw composite cells, language/model caveats and differing grade scopes are retained; not every listed language is an immersion track.",2025-26
 claim-610e8a0fc54c5038903bf52ac543cb04,state,CO,western_plains_screening_observation,"{""decision"": ""retained_source_row; aliases reviewed separately"", ""district"": ""Boulder Valley School District"", ""locator"": ""List row 8"", ""period"": ""undated voluntary state directory"", ""raw"": {""district"": ""Boulder Valley School District"", ""school"": ""Pioneer Bilingual""}, ""school"": ""Escuela Bilingüe Pioneer"", ""source"": ""wp_co_roster""}",,,not_reported,,metadata_only,source_record,source-232b638cf8605a3cb9cc7018865ce157,CO:screening:7; List row 8,source-87423f39bd445739b560c02d416ea1a7,"Screening observation only. This row does not create a DL programme, assign a language pair or establish reference-year operation.",undated voluntary state directory
 claim-610ee87327ea5d7aa7677d1c3ee26c41,school,CA-S19752916022453,historical_CDE_school_screening,"{""district_id"": ""1975291"", ""district_name"": ""San Gabriel Unified"", ""grade_span_in_source"": ""K-5"", ""lip_offered_indicator_in_source"": ""Y"", ""notes"": ""School-level category indicators do not identify instructional languages, campus-specific kindergarten models, school structure, distinct language tracks, or current-year operation."", ""operating_status_2026_27"": ""historical_status_unknown"", ""reference_school_year"": ""2026-27"", ""reported_program_categories"": ""dual_language_immersion"", ""school_id"": ""19752916022453"", ""school_id_namespace"": ""CA_CDS"", ""school_name"": ""McKinley Elementary"", ""screening_status"": ""historical_school_candidate_not_resolved_program_tracks"", ""source_publication_date"": ""2025-07"", ""source_school_year"": ""2024-25"", ""source_sha256"": ""f221b2d3266ef3aecbfc6ccc9bdbd49a9cb75196778f9f7733d4b049cdd75215"", ""source_title"": ""CDE List of Schools Offering Multilingual Programs 2024–25"", ""source_url"": ""https://www.cde.ca.gov/sp/ml/documents/mlprograms2425.xlsx"", ""state"": ""CA""}",2024-25,2024-25,not_reported,,metadata_only,source_record,source-8a5ada9f396d51a69d94124b6bb65545,19752916022453,source-693a6f43d64c5fb2b704b49f31b551a3,"Historical school lead only. No language track, K schedule, structure or current program identity is created; transitional-only rows remain screening evidence.",2024-25 school-category listing; published 2025-07
@@ -124060,6 +124107,41 @@ claim-9173bfc976965bf7a9154c1a54153b91,program,program_candidate-b916bf835e8b523
 ",2026-27,2026-27,not_reported,,metadata_only,reference_applicability_review,source-b772470df56e5318afd87a73cc20e83c,9e4e26dd-87ed-43dc-9f3b-2658bfa7bf4f:site_candidate-a1d4a86fda855990ab4ec8aafed219b3:instruction_languages:reference_scope,,The source observation retains its actual year/undated status. This review does not authorize use before the reviewed reference.,
 claim-917871d3be4253bb8e9306784d968569,school,TX-S057914131,campus_grade_range_context,"{""ObjectID"": 2742, ""USER_District_Number"": ""'057914"", ""USER_Grade_Range"": ""'EE-05"", ""USER_School_Name"": ""MACKEY EL"", ""USER_School_Number"": ""'057914131""}",2024-25,2024-25,not_reported,,documented,source_record,source-ac779a10d9bc5a929ed71688f9a9aa6c,ObjectID=2742,,"Campus directory range only. A K-serving campus is an eligibility proxy, not proof of a kindergarten DL programme. The 2024–25 range is not assigned to the 2023–24 TAPR reporting group.",
 claim-917c0a766e9d53f9a675f158db0afe73,program,program_candidate-b85726dfaab85480af4e834c690a8ffd,language_pair,Spanish–English,,,not_reported,,district_policy_only,source_record,citation-3f039be43f8c5955af5f3b1f0a6d0552,071902146:2023-24:one_way|language_track_01,source-e125597b05015146845b99314f2d0771,Existing explicit Spanish label corroborated by a district instructional-language definition. This is not fresh campus/year confirmation. Mesita third-language role checked separately; district policy is not a secondary-campus confirmation. Source scope: DISTRICT_POLICY_ONLY,
+claim-917ccf29238a516aaa26e82a913f9017,school,TX-S101921116,hand_coded_review,"{
+  ""batch_id"": ""800828fa-1f6c-4280-84be-f4fd532a37ba"",
+  ""changes"": {
+    ""delivery_structure"": {
+      ""site_ids"": [
+        ""site_candidate-23af94d5aa1a5ea69f8f498acd383f56""
+      ],
+      ""value"": ""strand""
+    }
+  },
+  ""coded_at"": ""2026-12-22T21:31:38.772272+00:00"",
+  ""coding_method"": ""researcher_interpretation"",
+  ""disposition"": ""coded"",
+  ""entry_method"": ""hand_coded"",
+  ""evidence_url"": ""https://resources.finalsite.net/images/v1760977059/tomballisdnet/krh0zol1u3zm7qwyh6iv/OakcrestIntermediateCIP2025-2026.pdf#page=15"",
+  ""github_actor"": ""bklawrence"",
+  ""grade_scope"": ""elementary"",
+  ""hand_coded"": true,
+  ""issue_number"": 318,
+  ""issue_url"": ""https://github.com/bklawrence/dual-language-outcomes/issues/318"",
+  ""notes"": ""Oakcrest lists its one-way bilingual program among specialized programs for different student needs. Page 16 separately reports bilingual and ESL groups in the preceding fall 2024 PEIMS snapshot. Infer strand from the campus program description and the one-way model for identified emergent bilingual students (19 TAC 89.1210, https://www.law.cornell.edu/regulations/texas/19-Tex-Admin-Code-SS-89-1210). Prior-year demographics are context only. District roster: https://www.tomballisd.net/about-tisd/departments/academics/multilingual."",
+  ""received_at"": ""2026-12-22T21:32:22.954014+00:00"",
+  ""reference_year"": ""2025-26"",
+  ""review_id"": ""dce50918-2bac-4493-9910-dbc3562e4af9"",
+  ""reviewer"": ""ChatGPT (AI-assisted research)"",
+  ""school_id"": ""TX-S101921116"",
+  ""school_name"": ""OAKCREST INT"",
+  ""selected_site_id"": ""site_candidate-23af94d5aa1a5ea69f8f498acd383f56"",
+  ""source_locator"": ""2025–26 Campus Improvement Plan, Campus and Program Description, p. 15"",
+  ""source_quote"": ""OIS implements the Tomball ISD One-Way Dual Language Program"",
+  ""source_school_year"": ""2025-26"",
+  ""submitted_at"": ""2026-12-22T21:31:42Z"",
+  ""supersedes_review_id"": null
+}
+",2025-26,2025-26,not_reported,,metadata_only,researcher_hand_coding,source-67ae2e4be4e1525fbcbbcc7e8784739a,dce50918-2bac-4493-9910-dbc3562e4af9,,"Human-authored coding. Reference year, source year, reviewer, authenticated author, evidence URL, notes and inference status are separate.",
 claim-917eac17d77d5717b52c3958e20c7ad7,program,M6-DE-P-fc7135984ec0,source_structural_observation,"{""delivery"": ""strand"", ""grade"": ""elementary"", ""label"": null, ""language_role"": ""instruction_language"", ""languages"": [""Spanish"", ""English""], ""locator"": ""Townsend Elementary School / Spanish immersion"", ""notes"": ""Dated official map row, including original language label and raw establishment cell. TWI footnote classifies population, not instructional allocation. Older source plus bounded district/change review supports reference continuity unless reconfiguration is flagged. Chinese variety is not inferred; a source typo such as Maple Lane 2107 is not used as a launch date."", ""period"": ""2021-22"", ""population"": ""unknown"", ""raw"": {""district"": ""Appoquinimink"", ""established_raw"": ""2016"", ""language"": ""Spanish"", ""phone"": ""302-378-5020"", ""school"": ""Townsend Elementary""}, ""source"": ""m6_de_map21"", ""verification"": ""documented""}",2021-22,2021-22,not_reported,,documented,source_record,source-1a9352312745503fa5f4f0abc5764999,M6-DE-P-fc7135984ec0:observation:0; Townsend Elementary School / Spanish immersion,source-2a422343d26c575cafded296de7e1642,"Raw composite cells, language/model caveats and differing grade scopes are retained; not every listed language is an immersion track.",2021-22
 claim-9181365763d354cdaa312e5f6e75d36c,program,program_candidate-5fc3c06e0e0858a5a9107e73e4150c2e,language_pair,UNVERIFIED,,,not_reported,,unverified,source_record,source-e125597b05015146845b99314f2d0771,101915108:2023-24:one_way|language_track_01,source-e125597b05015146845b99314f2d0771,No affirmative campus/group language-pair evidence; no Spanish default applied. Source scope: UNVERIFIED,
 claim-91822d61ecb1544a9f3b7d476f56391b,school,CA-S30664236027247,historical_CDE_school_screening,"{""district_id"": ""3066423"", ""district_name"": ""Anaheim Elementary"", ""grade_span_in_source"": ""K-6"", ""lip_offered_indicator_in_source"": ""Y"", ""notes"": ""School-level category indicators do not identify instructional languages, campus-specific kindergarten models, school structure, distinct language tracks, or current-year operation."", ""operating_status_2026_27"": ""historical_status_unknown"", ""reference_school_year"": ""2026-27"", ""reported_program_categories"": ""dual_language_immersion"", ""school_id"": ""30664236027247"", ""school_id_namespace"": ""CA_CDS"", ""school_name"": ""Stoddard (Alexander J.) Elementary"", ""screening_status"": ""historical_school_candidate_not_resolved_program_tracks"", ""source_publication_date"": ""2025-07"", ""source_school_year"": ""2024-25"", ""source_sha256"": ""f221b2d3266ef3aecbfc6ccc9bdbd49a9cb75196778f9f7733d4b049cdd75215"", ""source_title"": ""CDE List of Schools Offering Multilingual Programs 2024–25"", ""source_url"": ""https://www.cde.ca.gov/sp/ml/documents/mlprograms2425.xlsx"", ""state"": ""CA""}",2024-25,2024-25,not_reported,,metadata_only,source_record,source-8a5ada9f396d51a69d94124b6bb65545,30664236027247,source-693a6f43d64c5fb2b704b49f31b551a3,"Historical school lead only. No language track, K schedule, structure or current program identity is created; transitional-only rows remain screening evidence.",2024-25 school-category listing; published 2025-07
@@ -126076,6 +126158,19 @@ claim-93e34e087de958048b14701cca557e6b,program,program_candidate-1a2a1a490eae5f0
 }
 ",2025-26,2025-26,not_reported,,metadata_only,reference_applicability_review,source-33a8388ba6785e9a94041a20b5dcd13d,ded2573f-4994-419f-85a7-11d13e33ef63:site_candidate-922af45a7af055cba5525f39f69d9adf:delivery_structure:reference_scope,,The source observation retains its actual year/undated status. This review does not authorize use before the reviewed reference.,
 claim-93e452693cab5157b3193e089d0017c8,program,CA-P-80378ab336dd,instruction_languages,Spanish | English,,,not_reported,,documented,source_record,source-c5fcd698e1c2504f88c1d7cd34b1aa9c,CA-P-80378ab336dd-25-E-4,source-6ec4360156295981bb8407b21f1e6fb3,"{""classification"": ""undated_official_district_explicit_campus"", ""conflicting_or_unresolved"": """", ""excerpt_or_paraphrase"": ""LAUSD public Dual Language Schools Online Directory row(s) rec1y4REpUSL9DZM3: school Lizarraga ES; program Spanish Dual Language Two-Way Immersion Program; Elementary Model 50/50; source grade span K-1; campus configuration ES."", ""source_date"": """"}",
+claim-93e4879ac52f5654922bde809a58109b,program,program_candidate-2f0754c09cd753b8a0f4a613c98263c0,reviewed_record_reference_scope,"{
+  ""earliest_reviewed_selection_year"": ""2025-26"",
+  ""evidence_ids"": [
+    ""hand_coded_evidence-4a74149863295545b0b45b78103ad5f9""
+  ],
+  ""evidence_table"": ""program_configurations"",
+  ""interpretation"": ""Reference-use bound, not a source date or a policy start date. The upper review bound does not establish a programme or policy end date."",
+  ""latest_reviewed_selection_year"": ""2025-26"",
+  ""program_id"": ""program_candidate-2f0754c09cd753b8a0f4a613c98263c0"",
+  ""school_id"": ""TX-S101921111"",
+  ""site_id"": ""site_candidate-73dd6d2781975849bf8f6db71dd3dd03""
+}
+",2025-26,2025-26,not_reported,,metadata_only,reference_applicability_review,source-67ae2e4be4e1525fbcbbcc7e8784739a,3960a424-1433-44c2-b23e-a50c613a4c06:site_candidate-73dd6d2781975849bf8f6db71dd3dd03:delivery_structure:reference_scope,,The source observation retains its actual year/undated status. This review does not authorize use before the reviewed reference.,
 claim-93e5391cdab05050b7088fdfe4432150,program,program_candidate-1bb0f8d49e5b564db680a8c2e755f096,reviewed_record_reference_scope,"{
   ""earliest_reviewed_selection_year"": ""2025-26"",
   ""evidence_ids"": [
@@ -142215,6 +142310,41 @@ claim-a66e9f2eec5b54d2ab73cb91f9cbd970,program,program_candidate-a0d5fa58de17581
   ""site_id"": ""site_candidate-475f1b9036e351b59cbcc0f7c3f8f3a6""
 }
 ",2025-26,2025-26,not_reported,,metadata_only,reference_applicability_review,source-9ddd735767ea59cba5425f3de5f9ebfa,6e32e117-a481-4aff-b88e-179dcaf895b7:site_candidate-475f1b9036e351b59cbcc0f7c3f8f3a6:delivery_structure:reference_scope,,The source observation retains its actual year/undated status. This review does not authorize use before the reviewed reference.,
+claim-a670737f51645c00a8b4724c14d3efd7,school,TX-S101921111,hand_coded_review,"{
+  ""batch_id"": ""800828fa-1f6c-4280-84be-f4fd532a37ba"",
+  ""changes"": {
+    ""delivery_structure"": {
+      ""site_ids"": [
+        ""site_candidate-73dd6d2781975849bf8f6db71dd3dd03""
+      ],
+      ""value"": ""strand""
+    }
+  },
+  ""coded_at"": ""2026-12-22T21:31:38.772858+00:00"",
+  ""coding_method"": ""researcher_interpretation"",
+  ""disposition"": ""coded"",
+  ""entry_method"": ""hand_coded"",
+  ""evidence_url"": ""https://resources.finalsite.net/images/v1760976959/tomballisdnet/nuqxb9xc3uhuwf2adawu/CanyonPointeESCIP2025-2026.pdf#page=15"",
+  ""github_actor"": ""bklawrence"",
+  ""grade_scope"": ""elementary"",
+  ""hand_coded"": true,
+  ""issue_number"": 318,
+  ""issue_url"": ""https://github.com/bklawrence/dual-language-outcomes/issues/318"",
+  ""notes"": ""Page 15 identifies the one-way program, separate ESL provision and general education teams. Page 41 describes support for the one-way dual language classes. Page 17 separately lists bilingual and ESL groups for fall 2024. Infer strand from the campus program description and the one-way model for identified emergent bilingual students (19 TAC 89.1210, https://www.law.cornell.edu/regulations/texas/19-Tex-Admin-Code-SS-89-1210). Prior-year demographics are context only. District roster: https://www.tomballisd.net/about-tisd/departments/academics/multilingual."",
+  ""received_at"": ""2026-12-22T21:32:22.954014+00:00"",
+  ""reference_year"": ""2025-26"",
+  ""review_id"": ""3960a424-1433-44c2-b23e-a50c613a4c06"",
+  ""reviewer"": ""ChatGPT (AI-assisted research)"",
+  ""school_id"": ""TX-S101921111"",
+  ""school_name"": ""CANYON POINTE EL"",
+  ""selected_site_id"": ""site_candidate-73dd6d2781975849bf8f6db71dd3dd03"",
+  ""source_locator"": ""2025–26 Campus Improvement Plan, Campus and Program Description, p. 15"",
+  ""source_quote"": ""Special programs include Structured Learning Lab, Specialized Support, ESL, Dual Language and GT programs."",
+  ""source_school_year"": ""2025-26"",
+  ""submitted_at"": ""2026-12-22T21:31:42Z"",
+  ""supersedes_review_id"": null
+}
+",2025-26,2025-26,not_reported,,metadata_only,researcher_hand_coding,source-67ae2e4be4e1525fbcbbcc7e8784739a,3960a424-1433-44c2-b23e-a50c613a4c06,,"Human-authored coding. Reference year, source year, reviewer, authenticated author, evidence URL, notes and inference status are separate.",
 claim-a670dbf9dd41560bbfb2675bf80e5c79,program,program_candidate-48bc4f24122850d6bafd17e2ce3fd062,TAPR_reporting_category,two_way,2023-24,2023-24,not_reported,,provisional,source_record,source-e125597b05015146845b99314f2d0771,108808107:2023-24:two_way|language_track_01:category,,"Reporting-category association, not independent proof that this campus hosted that instructional model.",
 claim-a672204898045d64a76875baffe474ec,school,TX-S188901108,elementary_audit_school_grade_context,"{""fips"": 48, ""highest_grade_offered"": 5, ""lea_name"": ""AMARILLO ISD"", ""lowest_grade_offered"": -1, ""match_method"": ""exact_state_school_id"", ""ncessch"": ""480813000157"", ""school_level"": 1, ""school_name"": ""GLENWOOD EL"", ""school_status"": 1, ""seasch"": ""188901-188901108"", ""snapshot_path"": ""data/raw/elementary_audit_2026_11_04/ccd_2024_tx.json"", ""state_leaid"": ""TX-188901"", ""year"": 2024}",2024-25,2024-25,not_reported,,documented,source_record,source-02971d0ea56655cdbfe90cb0b7289f10,ncessch=480813000157,,Dated school-grade context only. Match method: exact_state_school_id. No new official identity crosswalk or DL programme confirmation inferred.,
 claim-a674abf029715d3a90e411bad216fd70,program,WP-NE-P-ffdbe866113b,reviewed_reference_year_assessment,"{""eligibility"": ""documented_public_academic_immersion"", ""funding"": ""public_program_directory_listing"", ""locator"": ""Marrs Middle"", ""method"": ""source_year_does_not_establish_reference_year"", ""notes"": ""Source listing retained at its own period; target status requires temporal evidence or a reviewed continuity assessment."", ""period"": ""undated"", ""scope"": ""academic_content_immersion"", ""source"": ""wp_ne_ops"", ""status"": ""unconfirmed_reference_year"", ""year"": ""2025-26""}",2025-26,2025-26,not_reported,,metadata_only,source_record,source-400d6c6047425d66bd23b063cb87a845,WP-NE-P-ffdbe866113b:reference,,,2025-26 research assessment; evidence periods remain separate
