@@ -1,0 +1,41 @@
+{
+  "batch_id": "1fa87b64-d73d-4bf0-a73a-d2c552d3b18d",
+  "records": [
+    {
+      "changes": {
+        "elementary_allocation_model": {
+          "kindergarten_partner_language_pct": 70,
+          "site_ids": [
+            "site_candidate-7cfea75bb6ec57c2ba27f2f139beb4c1"
+          ],
+          "value": "70/30"
+        }
+      },
+      "coded_at": "2026-12-22T14:36:58.314096+00:00",
+      "coding_method": "researcher_interpretation",
+      "disposition": "coded",
+      "evidence_url": "https://www.boerneisd.net/dual-language",
+      "grade_scope": "K",
+      "notes": "Fabra’s 2026–27 plan identifies students served by Dual Language (p. 4) and explicitly lists its biliteracy program for PreK–5 (p. 18), including K. https://drive.google.com/file/d/1rfnes_TdjElujyIGg01bTdazWPe_8iLp/view#page=18 via https://www.boerneisd.net/260829_3. Apply Boerne’s explicit kindergarten policy to this existing two-way site for 2026–27 only. https://www.boerneisd.net/multilingual-programs also distinguishes K–5 two-way from grades 1–5 Spanish immersion. No inference of historical allocation or measured classroom exposure.",
+      "reference_year": "2026-27",
+      "review_id": "77683ef5-410b-48a5-b4ec-589e5bd578b5",
+      "reviewer": "ChatGPT (AI-assisted research)",
+      "school_id": "TX-S130901102",
+      "school_name": "FABRA EL",
+      "selected_site_id": "site_candidate-7cfea75bb6ec57c2ba27f2f139beb4c1",
+      "source_locator": "Language Allocation Model, Kindergarten. Fabra Elementary 2026-2027 Campus Improvement Plan, pp. 4 and 18.",
+      "source_quote": "Kindergarten: 70% Spanish / 30% English",
+      "source_school_year": "2026-27",
+      "supersedes_review_id": null
+    }
+  ],
+  "submission": {
+    "github_actor": "bklawrence",
+    "hand_coded": true,
+    "issue_number": 309,
+    "issue_url": "https://github.com/bklawrence/dual-language-outcomes/issues/309",
+    "received_at": "2026-12-22T14:37:46.405965+00:00",
+    "submitted_at": "2026-12-22T14:37:02Z"
+  },
+  "version": 1
+}
