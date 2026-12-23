@@ -1,0 +1,66 @@
+{
+  "batch_id": "e71b95a5-e5a3-4d20-b470-7fa9f4dd5f0d",
+  "records": [
+    {
+      "changes": {
+        "delivery_structure": {
+          "site_ids": [
+            "site_candidate-203270704db35f98b0cb37036df25f78"
+          ],
+          "value": "strand"
+        }
+      },
+      "coded_at": "2026-12-23T01:07:52.474062+00:00",
+      "coding_method": "researcher_interpretation",
+      "disposition": "coded",
+      "evidence_url": "https://prairieview.nisdtx.org/our-staff",
+      "grade_scope": "elementary",
+      "notes": "The school lists separate regular and DL teacher assignments in both 2nd and 3rd grade. Northwest ISD names the campus under Campus Contacts for the one-way Spanish bilingual program at https://www.nisdtx.org/departments/academics/language-and-cultural-services/bilingual. Parallel teaching roles support strand delivery. Undated pages observed in 2026–27 only. No change to operational status or prior years.",
+      "reference_year": "2026-27",
+      "review_id": "a170db97-6aea-4109-9d51-797d101f1330",
+      "reviewer": "ChatGPT (AI-assisted research)",
+      "school_id": "TX-S061911111",
+      "school_name": "PRAIRIE VIEW EL",
+      "selected_site_id": "site_candidate-203270704db35f98b0cb37036df25f78",
+      "source_locator": "Our Staff, 2nd and 3rd grade classroom assignments",
+      "source_quote": "Teacher 2nd Grade DL",
+      "source_school_year": "2026-27",
+      "supersedes_review_id": null
+    },
+    {
+      "changes": {
+        "delivery_structure": {
+          "site_ids": [
+            "site_candidate-54fb233a119c56649db1081a7b2232c4"
+          ],
+          "value": "strand"
+        }
+      },
+      "coded_at": "2026-12-23T01:07:52.705944+00:00",
+      "coding_method": "researcher_interpretation",
+      "disposition": "coded",
+      "evidence_url": "https://roanoke.nisdtx.org/our-staff",
+      "grade_scope": "elementary",
+      "notes": "The school lists separate regular and DL teacher assignments in both 1st and 5th grade. Northwest ISD names the campus under Campus Contacts for the one-way Spanish bilingual program at https://www.nisdtx.org/departments/academics/language-and-cultural-services/bilingual. Parallel teaching roles support strand delivery. Undated pages observed in 2026–27 only. No change to operational status or prior years.",
+      "reference_year": "2026-27",
+      "review_id": "315b824d-8c5d-4aad-b16d-de8e9e8c1ebd",
+      "reviewer": "ChatGPT (AI-assisted research)",
+      "school_id": "TX-S061911107",
+      "school_name": "ROANOKE EL",
+      "selected_site_id": "site_candidate-54fb233a119c56649db1081a7b2232c4",
+      "source_locator": "Our Staff, 1st and 5th grade classroom assignments",
+      "source_quote": "Teacher 1st Grade DL",
+      "source_school_year": "2026-27",
+      "supersedes_review_id": null
+    }
+  ],
+  "submission": {
+    "github_actor": "bklawrence",
+    "hand_coded": true,
+    "issue_number": 321,
+    "issue_url": "https://github.com/bklawrence/dual-language-outcomes/issues/321",
+    "received_at": "2026-12-23T01:08:34.038751+00:00",
+    "submitted_at": "2026-12-23T01:07:57Z"
+  },
+  "version": 1
+}
