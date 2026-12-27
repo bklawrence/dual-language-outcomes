@@ -10380,6 +10380,19 @@ claim-0c43dd8421ba53cd81fbb57119f40cf9,program,program_candidate-60b0b5d8e79d533
   ""site_id"": ""site_candidate-577663288daa5d2aa43c28370a11706c""
 }
 ",2024-25,2024-25,not_reported,,metadata_only,reference_applicability_review,source-2d8f03b06b125f4e8df7fcabae284476,dfcf08da-fdc1-45bb-ad4e-3336ad8a4421:site_candidate-577663288daa5d2aa43c28370a11706c:elementary_allocation_model:reference_scope,,The source observation retains its actual year/undated status. This review does not authorize use before the reviewed reference.,
+claim-0c49e231beaf5de58d8db2ee3baf356c,program,M6-NY-P-97820da10766,reviewed_record_reference_scope,"{
+  ""earliest_reviewed_selection_year"": ""2025-26"",
+  ""evidence_ids"": [
+    ""hand_coded_evidence-d429b311951b5a72aa0b3acbbecf7856""
+  ],
+  ""evidence_table"": ""program_configurations"",
+  ""interpretation"": ""Reference-use bound, not a source date or a policy start date. The upper review bound does not establish a programme or policy end date."",
+  ""latest_reviewed_selection_year"": ""2025-26"",
+  ""program_id"": ""M6-NY-P-97820da10766"",
+  ""school_id"": ""M6-NY-S-110ad3991026"",
+  ""site_id"": ""site-877104238f0c573b844fb847e71a63d8""
+}
+",2025-26,2025-26,not_reported,,metadata_only,reference_applicability_review,source-96eac4db55a256e9beb7178c4b42dac8,45e34a48-d595-46a7-a948-e533b135b7e1:site-877104238f0c573b844fb847e71a63d8:delivery_structure:reference_scope,,The source observation retains its actual year/undated status. This review does not authorize use before the reviewed reference.,
 claim-0c5072ed6da454fe90c13d85200eeee9,school,MT-S-d91a72ff8cb7,elementary_audit_school_grade_context,"{""fips"": 30, ""highest_grade_offered"": 2, ""lea_name"": ""Hardin Elem"", ""lowest_grade_offered"": -1, ""match_method"": ""reviewed_grade_context_alias"", ""ncessch"": ""301331000396"", ""school_level"": 1, ""school_name"": ""Hardin Primary"", ""school_status"": 1, ""seasch"": ""0023-0031"", ""snapshot_path"": ""data/raw/elementary_audit_2026_11_04/ccd_2024_mt.json"", ""state_leaid"": ""MT-0023"", ""year"": 2024}",2024-25,2024-25,not_reported,,documented,source_record,source-cd8a0730978c5be9a89fa548fe2fa9f9,ncessch=301331000396,,Dated school-grade context only. Match method: reviewed_grade_context_alias. No new official identity crosswalk or DL programme confirmation inferred.,
 claim-0c51501839585597aa83e0c67c74514c,program,program_candidate-421bacf949075be2978902a53fde1c52,language_pair,UNVERIFIED,,,not_reported,,unverified,source_record,source-e125597b05015146845b99314f2d0771,071903103:2023-24:one_way|language_track_01,source-e125597b05015146845b99314f2d0771,No affirmative campus/group language-pair evidence; no Spanish default applied. Source scope: UNVERIFIED,
 claim-0c562e2063665a5abcf5a070be05ec37,program,WP-AZ-P-90143c72fde1,source_structural_observation,"{""delivery"": ""unknown"", ""grade"": ""6-8"", ""label"": null, ""language_role"": ""instruction_language"", ""languages"": [""English"", ""Mandarin Chinese""], ""locator"": ""Desert Canyon Middle School"", ""notes"": """", ""period"": ""undated"", ""population"": ""unknown"", ""source"": ""wp_az_scottsdale"", ""verification"": ""documented""}",,,not_reported,,documented,source_record,source-5100b32792d05b0ea41a629132050f5e,WP-AZ-P-90143c72fde1:observation:0; Desert Canyon Middle School,source-6c5a96dafdbb566a9c842fcbd1079545,"Raw composite cells, language/model caveats and differing grade scopes are retained; not every listed language is an immersion track.",undated
@@ -15810,6 +15823,23 @@ claim-129d99fd140751cf9a1320e81f8c6c3e,program,program_candidate-63971f33a0b8529
 }
 ",2025-26,2025-26,not_reported,,metadata_only,reference_applicability_review,source-b977228329f054269524416ae63b9968,5b61bfef-4dbb-440a-b148-6e4ab5aa25e7:site_candidate-17da2d11918f5026b7a590f3e7f2c1fc:instruction_languages:reference_scope,,The source observation retains its actual year/undated status. This review does not authorize use before the reviewed reference.,
 claim-129dc870c83c50cd8060236365f99b6f,program,WP-NM-P-09e5b71ce812,source_structural_observation,"{""delivery"": ""unknown"", ""grade"": ""K-5th"", ""label"": ""DL"", ""language_role"": ""reported_instruction_language"", ""languages"": [""Spanish""], ""locator"": ""Appendix F; PDF p126; table row 8"", ""notes"": ""DL flag is separate from H/M/E/T. Multiple languages and models do not establish a DL track for every language."", ""period"": ""2024-25"", ""population"": ""unknown"", ""raw"": {""DL"": ""1"", ""E"": """", ""H"": """", ""M"": """", ""T"": """", ""district"": ""State Charter Schools"", ""grade"": ""K-5th"", ""language"": ""Spanish"", ""page"": 126, ""school"": ""Raices del Saber Xinachtli Community School"", ""table_row"": 8}, ""source"": ""wp_nm_eric_pdf"", ""verification"": ""documented""}",2024-25,2024-25,not_reported,,documented,source_record,source-4f98895b989e5c92a7639ab2317d8769,WP-NM-P-09e5b71ce812:observation:0; Appendix F; PDF p126; table row 8,source-3aa9c9d2cb695552b7bbac8c60ae9441,"Raw composite cells, language/model caveats and differing grade scopes are retained; not every listed language is an immersion track.",2024-25
+claim-12a44d4214b854e485f79737eaa605e8,program,M6-NY-P-24ae2c2b8cb9,hand_coded_structural_field_selection,"{
+  ""batch_record_index"": 0,
+  ""evidence_ids"": [
+    ""hand_coded_evidence-25c2dbaac0cc5bb9bc51f42bbeec21c4""
+  ],
+  ""hand_coded"": true,
+  ""issue_number"": 332,
+  ""program_id"": ""M6-NY-P-24ae2c2b8cb9"",
+  ""reason"": ""Hand-coded field selection by ChatGPT (AI-assisted research); explicit_source_statement. Review d7a13a97-f547-4a2b-8acf-b86b4a751250"",
+  ""review_id"": ""d7a13a97-f547-4a2b-8acf-b86b4a751250"",
+  ""school_id"": ""M6-NY-S-023699d9884b"",
+  ""selection_year"": ""2025-26"",
+  ""site_id"": ""site-b6b0ec5e1b545915aaf332500190257a"",
+  ""submitted_at"": ""2026-12-27T13:19:05Z"",
+  ""variable"": ""delivery_structure""
+}
+",2025-26,2025-26,not_reported,,metadata_only,researcher_hand_coding,source-96eac4db55a256e9beb7178c4b42dac8,d7a13a97-f547-4a2b-8acf-b86b4a751250:site-b6b0ec5e1b545915aaf332500190257a:delivery_structure:selection,,HAND-CODED by ChatGPT (AI-assisted research). Review d7a13a97-f547-4a2b-8acf-b86b4a751250. Evidence: https://www.nycenet.edu/documents/oaosi/cep/2025-26/cep_K124.pdf#page=177. Reviewed grades: elementary. Full notes and quotation retained in the hand_coded_review claim and source journal.,
 claim-12a4955e132a5f6b907dfca8749bd653,program,program_candidate-e5c0d0b9033b5b2296570ead1f3adf76,TAPR_reporting_category,one_way,2023-24,2023-24,not_reported,,provisional,source_record,source-e125597b05015146845b99314f2d0771,071905148:2023-24:one_way|language_track_01:category,,"Reporting-category association, not independent proof that this campus hosted that instructional model.",
 claim-12a4bb9d7ac15b64b8dc07ed3da622d5,program,CA-P-057670ec311c,kindergarten_allocation,50/50,,,not_reported,,documented,source_record,source-c5fcd698e1c2504f88c1d7cd34b1aa9c,CA-P-057670ec311c-25-E-6,source-6ec4360156295981bb8407b21f1e6fb3,"{""classification"": ""undated_official_district_explicit_campus"", ""conflicting_or_unresolved"": """", ""excerpt_or_paraphrase"": ""LAUSD public Dual Language Schools Online Directory row(s) recMdfkraGzkDNPPD: school Hobart Blvd. ES; program Spanish Dual Language Two-Way Immersion Program; Elementary Model 50/50; source grade span K-2; campus configuration ES."", ""source_date"": """"}",
 claim-12a54922a27250ecb68b2fea6b7653ec,program,WP-NM-P-05735e740aa8,continuity_review,"{""limitations"": ""The university map is non-exhaustive, not independently phone-verified for many entries, and does not establish exact source applicability dates. Unmatched/contradictory rows are not confirmed by silence."", ""outcome"": ""2024–25 report reconciles to 137 DL flags. December 2025 public university map supplies continuity for matched DLI entries. Model/language/grade conflicts remain; directory descriptions are not observed schedules."", ""program_ids"": [""WP-NM-P-6259ad0ba911"", ""WP-NM-P-303e7d54ab39"", ""WP-NM-P-6614a72432e4"", ""WP-NM-P-e5e01cea7e63"", ""WP-NM-P-d34b0d4a931a"", ""WP-NM-P-5dd6bd90a5a9"", ""WP-NM-P-b3ee68a84e0f"", ""WP-NM-P-b3f31bcef589"", ""WP-NM-P-7e422ab0dd18"", ""WP-NM-P-68633bc474a9"", ""WP-NM-P-5ce34df8810d"", ""WP-NM-P-079149ca2748"", ""WP-NM-P-63565c48872a"", ""WP-NM-P-75594d7d59bf"", ""WP-NM-P-74827d00667c"", ""WP-NM-P-a17392153b90"", ""WP-NM-P-315a5474b484"", ""WP-NM-P-443d5a172b62"", ""WP-NM-P-64a610d92c3b"", ""WP-NM-P-9ed5d1f6dede"", ""WP-NM-P-f5e846a5c0cd"", ""WP-NM-P-803b57aed00c"", ""WP-NM-P-f3de5cd35590"", ""WP-NM-P-d5f8830bdc14"", ""WP-NM-P-c96b825a3f8a"", ""WP-NM-P-c56c91dbaf3d"", ""WP-NM-P-c265c189d1e9"", ""WP-NM-P-fbe47bf50c16"", ""WP-NM-P-c81acb66dc03"", ""WP-NM-P-37ae18fb6e0f"", ""WP-NM-P-7389b299e975"", ""WP-NM-P-8c92e7247723"", ""WP-NM-P-157d2319dc35"", ""WP-NM-P-36fe6c61fb2c"", ""WP-NM-P-3db6e0ab4ed5"", ""WP-NM-P-bd5593c354c1"", ""WP-NM-P-ec6d5567f66b"", ""WP-NM-P-1af1c21582bd"", ""WP-NM-P-3403a6c2a93b"", ""WP-NM-P-3dd20b770583"", ""WP-NM-P-7388dc8c408e"", ""WP-NM-P-bbf42f36cc3e"", ""WP-NM-P-95274baec366"", ""WP-NM-P-6820e6c7706b"", ""WP-NM-P-e05e32e4dc46"", ""WP-NM-P-f40ba13e8b8d"", ""WP-NM-P-5af6cd7da814"", ""WP-NM-P-4ffaa982d3ea"", ""WP-NM-P-12a24f54860c"", ""WP-NM-P-8fa6fd72f25d"", ""WP-NM-P-19c0f84135f3"", ""WP-NM-P-86cf211f8512"", ""WP-NM-P-746e7feea574"", ""WP-NM-P-3323172568d8"", ""WP-NM-P-c0d476f1630e"", ""WP-NM-P-b6ff50eb0287"", ""WP-NM-P-cfa12a32fe3d"", ""WP-NM-P-17b04bec57aa"", ""WP-NM-P-50198b94a630"", ""WP-NM-P-a8dfe3a757f4"", ""WP-NM-P-defc6eb55a45"", ""WP-NM-P-1baa15d71805"", ""WP-NM-P-461864c79f8e"", ""WP-NM-P-a0374f33c221"", ""WP-NM-P-da5a1089edff"", ""WP-NM-P-699f35b2481a"", ""WP-NM-P-c4369092f57c"", ""WP-NM-P-86a96de381ec"", ""WP-NM-P-63bb485f9d00"", ""WP-NM-P-f9b7915114aa"", ""WP-NM-P-d42b7bf3946d"", ""WP-NM-P-94c670dc966a"", ""WP-NM-P-f31cf0698aff"", ""WP-NM-P-ae9687983375"", ""WP-NM-P-91a2cf1a1926"", ""WP-NM-P-05735e740aa8"", ""WP-NM-P-56bb9ddd39a3"", ""WP-NM-P-d0a031762d91"", ""WP-NM-P-a7e7047fa851"", ""WP-NM-P-16a81da12919"", ""WP-NM-P-2e9af3243562"", ""WP-NM-P-41b35e02d0c0"", ""WP-NM-P-50194af31011"", ""WP-NM-P-110bb875cffd"", ""WP-NM-P-7209866261a2"", ""WP-NM-P-b68e717ff123"", ""WP-NM-P-6b66e642579c"", ""WP-NM-P-091970b5209a"", ""WP-NM-P-779426dab6bf"", ""WP-NM-P-97de431b34cd"", ""WP-NM-P-4621139fde37"", ""WP-NM-P-e53a47b74fc1"", ""WP-NM-P-7b1993b1c8f5"", ""WP-NM-P-52410fa49ecd"", ""WP-NM-P-c40b2c82db5e"", ""WP-NM-P-25aabe6bf7ef"", ""WP-NM-P-a6faeaa79fb0"", ""WP-NM-P-709f15309f9b"", ""WP-NM-P-8d70b8c4cbf4"", ""WP-NM-P-c00b10c5c777"", ""WP-NM-P-206ac7025172"", ""WP-NM-P-e772d63916c5"", ""WP-NM-P-2ef058094b19"", ""WP-NM-P-0c80086e1d01"", ""WP-NM-P-62efc0d9c19e"", ""WP-NM-P-492d37ff0143"", ""WP-NM-P-d5440ec6174c"", ""WP-NM-P-d01030bef09b"", ""WP-NM-P-a8e1f8e94411"", ""WP-NM-P-85e384c7d48f"", ""WP-NM-P-e4e6fecd46a2"", ""WP-NM-P-74416ff806cd"", ""WP-NM-P-89f10c0421af"", ""WP-NM-P-81e547964d8d"", ""WP-NM-P-b133ddee9685"", ""WP-NM-P-09e5b71ce812"", ""WP-NM-P-e719fc945109"", ""WP-NM-P-b2f74e0618d8"", ""WP-NM-P-368f72b4bd6c"", ""WP-NM-P-6a0f1c751d9b""], ""query_keys"": [""wp_b_nm26"", ""wp_q_nm_continuity"", ""wp_q_nm_tres"", ""wp_q_nm_apache""], ""review_id"": ""NM_REPORT_MAP"", ""source_keys"": [""wp_nm_eric_pdf"", ""wp_nm_features"", ""wp_nm_unm"", ""wp_nm_farmington"", ""wp_nm_corrales"", ""wp_nm_armijo"", ""wp_nm_asla_story""], ""state"": ""NM""}",2025-26,2025-26,not_reported,,continuity_review,continuity_review,source-1c660150d23e5a21b0b33ac5bc3b9d3c,WP-NM-P-05735e740aa8:NM_REPORT_MAP,source-3aa9c9d2cb695552b7bbac8c60ae9441,"User-authorized continuity assessment, not government certification or a newly observed annual configuration.",2025-26
@@ -15956,6 +15986,23 @@ claim-12d72d3035105e99b1ae0a8690c50529,program,program_candidate-09da172fb00c599
   ""variable"": ""delivery_structure""
 }
 ",2023-24,2023-24,not_reported,,metadata_only,researcher_hand_coding,source-f5dd23feb47e5ffb997a5ab3afec3249,777829b3-fc26-48dc-9603-5cb8c02536d3:site_candidate-4db24f0a59aa5882a1119695fae5f3ff:delivery_structure:selection,,HAND-CODED by ChatGPT (AI-assisted research). Review 777829b3-fc26-48dc-9603-5cb8c02536d3. Evidence: https://s3.amazonaws.com/scschoolfiles/1556/2020_district_improvement_plan_united_independent_school_district_20201006_5_najera.pdf#page=9. Reviewed grades: K-5. Full notes and quotation retained in the hand_coded_review claim and source journal.,
+claim-12d82cda891b5a1793f93897e977fee0,program,M6-NY-P-97820da10766,hand_coded_structural_field_selection,"{
+  ""batch_record_index"": 4,
+  ""evidence_ids"": [
+    ""hand_coded_evidence-d429b311951b5a72aa0b3acbbecf7856""
+  ],
+  ""hand_coded"": true,
+  ""issue_number"": 332,
+  ""program_id"": ""M6-NY-P-97820da10766"",
+  ""reason"": ""Hand-coded field selection by ChatGPT (AI-assisted research); researcher_interpretation. Review 45e34a48-d595-46a7-a948-e533b135b7e1"",
+  ""review_id"": ""45e34a48-d595-46a7-a948-e533b135b7e1"",
+  ""school_id"": ""M6-NY-S-110ad3991026"",
+  ""selection_year"": ""2025-26"",
+  ""site_id"": ""site-877104238f0c573b844fb847e71a63d8"",
+  ""submitted_at"": ""2026-12-27T13:19:05Z"",
+  ""variable"": ""delivery_structure""
+}
+",2025-26,2025-26,not_reported,,metadata_only,researcher_hand_coding,source-96eac4db55a256e9beb7178c4b42dac8,45e34a48-d595-46a7-a948-e533b135b7e1:site-877104238f0c573b844fb847e71a63d8:delivery_structure:selection,,HAND-CODED by ChatGPT (AI-assisted research). Review 45e34a48-d595-46a7-a948-e533b135b7e1. Evidence: https://www.nycenet.edu/documents/oaosi/cep/2025-26/cep_K939.pdf#page=132. Reviewed grades: elementary. Full notes and quotation retained in the hand_coded_review claim and source journal.,
 claim-12d99ac24f52573ab5bee1091b12737f,school,IL-S009,reviewed_source_school_name,Lincoln-Irving Elementary School,,,not_reported,,documented,source_record,source-629d0f8d70ad565ea77357ea3d631030,IL-P009:school_name,,Reviewed name match reuses the existing identity; original registry fields and source claims remain.,
 claim-12da399b12e25b32af9b214a8686a34f,school,WA-S101283,school_name,Cascade Middle School,2023-24,2023-24,not_reported,,documented,source_record,source-1ab7fbefe73754aa8f43aebc6c1b7cb7,rowid=1004:name,,,
 claim-12da925d660051329922837cc57a822f,program,SE-FL-P-3196dc9c5520,continuity_review,"{""checked_source_types"": [""official programme/pathway page""], ""decision"": ""no_end_indication_in_checked_sources"", ""limitations"": ""Bounded source review. No claim to a complete district-board or news archive search; named source periods are not backdated."", ""program_ids"": [""SE-FL-P-3196dc9c5520""], ""rationale"": ""Reference-year continuity assessment from cited established-programme sources and bounded programme/change review. No confirmed ending before the reference year was found in the checked sources. Actual source periods and later changes remain separate; not annual certification or statewide completeness."", ""reference_year"": ""2025-26"", ""review_date"": ""2026-11-05"", ""review_id"": ""SE-FL-P-3196dc9c5520-CONTINUITY-2025-26"", ""source_keys"": [""se_fl_palm""], ""state"": ""FL""}",2025-26,2025-26,not_reported,,continuity_review,continuity_review,source-65e6fe89ce785c3298a3f43750d8d899,SE-FL-P-3196dc9c5520:SE-FL-P-3196dc9c5520-CONTINUITY-2025-26,source-48b8dd722790582e83c3e190352911a2,"User-authorized continuity assessment, not government certification or a newly observed annual configuration.",2025-26
@@ -21996,6 +22043,41 @@ claim-19cee6b2dfd155bd902fca19037df557,program,M6-NY-P-635e0c7a0e07,reviewed_rec
   ""site_id"": ""site-548f883619e55ae6972c4e7a1792d76c""
 }
 ",2025-26,2025-26,not_reported,,metadata_only,reference_applicability_review,source-477b53d7929a5ccdbfcd3b993334e3da,b44ecb34-d494-45fd-ae3b-b9210dce64ef:site-548f883619e55ae6972c4e7a1792d76c:delivery_structure:reference_scope,,The source observation retains its actual year/undated status. This review does not authorize use before the reviewed reference.,
+claim-19d030e8cbde5bf18596981821429d3c,school,M6-NY-S-17af19e9f276,hand_coded_review,"{
+  ""batch_id"": ""326c9141-1aab-4f26-a6b2-d90588322674"",
+  ""changes"": {
+    ""delivery_structure"": {
+      ""site_ids"": [
+        ""site-fedb8c280a135ae68fec62a6da0e7f94""
+      ],
+      ""value"": ""strand""
+    }
+  },
+  ""coded_at"": ""2026-12-27T13:14:06.665491+00:00"",
+  ""coding_method"": ""researcher_interpretation"",
+  ""disposition"": ""coded"",
+  ""entry_method"": ""hand_coded"",
+  ""evidence_url"": ""https://www.nycenet.edu/documents/oaosi/cep/2025-26/cep_Q398.pdf#page=137"",
+  ""github_actor"": ""bklawrence"",
+  ""grade_scope"": ""elementary"",
+  ""hand_coded"": true,
+  ""issue_number"": 332,
+  ""issue_url"": ""https://github.com/bklawrence/dual-language-outcomes/issues/332"",
+  ""notes"": ""NYCPS June 2025–26 K-5 Average, DBN 30Q398, worksheet rows 9277–9288. Grade: planned bilingual classes (all programs, including TBE) / reported classes summed across program types: K: 1/3, 1: 1/3, 2: 1/3, 3: 1/3, 4: 1/3, 5: 1/3. More sections than planned bilingual classes supports strand. Plans can differ from actual enrollment. https://infohub.nyced.org/docs/default-source/default-document-library/june-2025-26-class-size---school.xlsx"",
+  ""received_at"": ""2026-12-27T13:19:15.996515+00:00"",
+  ""reference_year"": ""2025-26"",
+  ""review_id"": ""12fe72a0-141e-43a5-bed4-f4a421851ed4"",
+  ""reviewer"": ""ChatGPT (AI-assisted research)"",
+  ""school_id"": ""M6-NY-S-17af19e9f276"",
+  ""school_name"": ""The Hector Figueroa School"",
+  ""selected_site_id"": ""site-fedb8c280a135ae68fec62a6da0e7f94"",
+  ""source_locator"": ""30Q398, 2025–26 CEP, Language Allocation Policy Part II, bilingual classroom counts p. 137"",
+  ""source_quote"": """",
+  ""source_school_year"": ""2025-26"",
+  ""submitted_at"": ""2026-12-27T13:19:05Z"",
+  ""supersedes_review_id"": null
+}
+",2025-26,2025-26,not_reported,,metadata_only,researcher_hand_coding,source-96eac4db55a256e9beb7178c4b42dac8,12fe72a0-141e-43a5-bed4-f4a421851ed4,,"Human-authored coding. Reference year, source year, reviewer, authenticated author, evidence URL, notes and inference status are separate.",
 claim-19d1e8f902745a9b94dea264fbe58bd6,program,program_candidate-76767589376e52368a3c551cd516fd16,TAPR_reporting_category,one_way,2023-24,2023-24,not_reported,,provisional,source_record,source-e125597b05015146845b99314f2d0771,170902124:2023-24:one_way|language_track_01:category,,"Reporting-category association, not independent proof that this campus hosted that instructional model.",
 claim-19d2138aeb9a5a779d4730381a7e1373,school,WA-S103195,school_name,Robertson Elementary,2025-26,2025-26,not_reported,,documented,source_record,source-1ab7fbefe73754aa8f43aebc6c1b7cb7,rowid=3980:name,,,
 claim-19d4a0f6a2305e679c5b10c9ebc6f1f9,program,program_candidate-8ff2a694df6a5dc4a481fd36d9fc1545,language_pair,Spanish–English,,,not_reported,,district_policy_only,source_record,source-e477641c0d1c5ea3869b7f1863aa836c,071905132:2023-24:one_way|language_track_01,source-e125597b05015146845b99314f2d0771,The recovered April 2024 case study pp.7-8/figure 1 separately describes Spanish/English PK-5 one-way and two-way models. District-level model evidence only; third languages are not core replacements. Secondary reporting groups remain unresolved. Source scope: DISTRICT_POLICY_ONLY,
@@ -22599,6 +22681,19 @@ claim-1a45f13f95c0596db84fca4fbfe99798,program,program_candidate-4cf3a59ff91c56a
   ""site_id"": ""site_candidate-eff98469e73a5c768ba596da908da9ad""
 }
 ",2025-26,2025-26,not_reported,,metadata_only,reference_applicability_review,source-46b7548d902255298333053e7bbfa83f,cd885a53-207d-4814-a948-7ab1f9373a2f:site_candidate-eff98469e73a5c768ba596da908da9ad:delivery_structure:reference_scope,,The source observation retains its actual year/undated status. This review does not authorize use before the reviewed reference.,
+claim-1a494852ac055638b485be592ef04ac6,program,M6-NY-P-cd3a4218fd82,reviewed_record_reference_scope,"{
+  ""earliest_reviewed_selection_year"": ""2025-26"",
+  ""evidence_ids"": [
+    ""hand_coded_evidence-76681660247754e4ba1ddd3a9c744c43""
+  ],
+  ""evidence_table"": ""program_configurations"",
+  ""interpretation"": ""Reference-use bound, not a source date or a policy start date. The upper review bound does not establish a programme or policy end date."",
+  ""latest_reviewed_selection_year"": ""2025-26"",
+  ""program_id"": ""M6-NY-P-cd3a4218fd82"",
+  ""school_id"": ""M6-NY-S-162678832daf"",
+  ""site_id"": ""site-cd3e80b99b035e428f930761c9ba5cce""
+}
+",2025-26,2025-26,not_reported,,metadata_only,reference_applicability_review,source-96eac4db55a256e9beb7178c4b42dac8,2d549476-04ba-4777-b4ba-079591cc50e6:site-cd3e80b99b035e428f930761c9ba5cce:delivery_structure:reference_scope,,The source observation retains its actual year/undated status. This review does not authorize use before the reviewed reference.,
 claim-1a50c8be2fa752a8811fe9b4c9b8b391,program,program_candidate-62367d003860500c80eeb82952b80f42,TAPR_reporting_category,one_way,2023-24,2023-24,not_reported,,provisional,source_record,source-e125597b05015146845b99314f2d0771,227901054:2023-24:one_way|language_track_01:category,,"Reporting-category association, not independent proof that this campus hosted that instructional model.",
 claim-1a51c9b4bdc35cd09ef36b6a04a9c54f,program,program_candidate-8972fe44ab96518d8a2c54fc8e87b786,hand_coded_structural_field_selection,"{
   ""batch_record_index"": 1,
@@ -24273,6 +24368,42 @@ claim-1cb8a0c174d45b28a2cc0c5e63425271,program,program_candidate-5d6cd01ceaba559
 }
 ",2025-26,2025-26,not_reported,,metadata_only,field_specific_reference_selection,source-ecec0afd60f45b878ae6e92f2a37f4a0,site_candidate-b39ad0058e0b5956bcadb2ff227a7d80:2025-26:population_model,,Selects source-scoped evidence without converting undated policies into new annual observations.,
 claim-1cbc2c456bd55792bc74ddf71460b3fa,program,program_candidate-cccffd86231d5770a491324fb2c35b59,language_pair,UNVERIFIED,,,not_reported,,unverified,source_record,source-e125597b05015146845b99314f2d0771,015917104:2023-24:two_way|language_track_01,source-e125597b05015146845b99314f2d0771,No affirmative campus/group language-pair evidence; no Spanish default applied. Source scope: UNVERIFIED,
+claim-1cbca5207f39511ea71bd5e0612a20f8,school,M6-NY-S-0595254c0d7c,hand_coded_review,"{
+  ""batch_id"": ""326c9141-1aab-4f26-a6b2-d90588322674"",
+  ""changes"": {
+    ""delivery_structure"": {
+      ""site_ids"": [
+        ""site-1494c0e1f3b65461ac3e27f92af841cc"",
+        ""site-e90e710749bd51c0906c75f4ffe9f2d4""
+      ],
+      ""value"": ""strand""
+    }
+  },
+  ""coded_at"": ""2026-12-27T13:14:06.565183+00:00"",
+  ""coding_method"": ""researcher_interpretation"",
+  ""disposition"": ""coded"",
+  ""entry_method"": ""hand_coded"",
+  ""evidence_url"": ""https://www.nycenet.edu/documents/oaosi/cep/2025-26/cep_Q007.pdf#page=170"",
+  ""github_actor"": ""bklawrence"",
+  ""grade_scope"": ""elementary"",
+  ""hand_coded"": true,
+  ""issue_number"": 332,
+  ""issue_url"": ""https://github.com/bklawrence/dual-language-outcomes/issues/332"",
+  ""notes"": ""NYCPS June 2025–26 K-5 Average, DBN 24Q007, worksheet rows 6460–6474. Grade: planned bilingual classes (all programs, including TBE) / reported classes summed across program types: K: 2/8, 1: 2/9, 2: 2/8, 3: 2/9, 4: 2/8, 5: 2/8. More sections than planned bilingual classes supports strand. Plans can differ from actual enrollment. https://infohub.nyced.org/docs/default-source/default-document-library/june-2025-26-class-size---school.xlsx"",
+  ""received_at"": ""2026-12-27T13:19:15.996515+00:00"",
+  ""reference_year"": ""2025-26"",
+  ""review_id"": ""48e309c2-7376-473c-a29e-2f23ce64b4bc"",
+  ""reviewer"": ""ChatGPT (AI-assisted research)"",
+  ""school_id"": ""M6-NY-S-0595254c0d7c"",
+  ""school_name"": ""P.S. 007 Louis F. Simeone"",
+  ""selected_site_id"": ""site-1494c0e1f3b65461ac3e27f92af841cc"",
+  ""source_locator"": ""24Q007, 2025–26 CEP, Language Allocation Policy Part II, bilingual classroom counts p. 170"",
+  ""source_quote"": """",
+  ""source_school_year"": ""2025-26"",
+  ""submitted_at"": ""2026-12-27T13:19:05Z"",
+  ""supersedes_review_id"": null
+}
+",2025-26,2025-26,not_reported,,metadata_only,researcher_hand_coding,source-96eac4db55a256e9beb7178c4b42dac8,48e309c2-7376-473c-a29e-2f23ce64b4bc,,"Human-authored coding. Reference year, source year, reviewer, authenticated author, evidence URL, notes and inference status are separate.",
 claim-1cbca9d196a158e090ef9d266d6bebbf,program,M6-NJ-P-b967aa349667,source_structural_observation,"{""delivery"": ""strand"", ""grade"": ""K"", ""label"": null, ""language_role"": ""instruction_language"", ""languages"": [""Spanish"", ""English""], ""locator"": ""Joseph F. Brandt Elementary School / Spanish immersion"", ""notes"": ""Official plan describes investigation/parent sessions in 2022–23 and five kindergarten classrooms across three named schools; current 2026–27 lottery and FAQ confirm continuation. Earlier 90/10 proposal was revised to 50/50 before implementation; it is not a historical implemented model."", ""period"": ""undated public programme page; retrieved 2026-11-05"", ""population"": ""two_way"", ""source"": ""m6_nj_hoboken_plan"", ""verification"": ""documented""}",,,not_reported,,documented,source_record,source-cea994cd21c3551a98d5ea30a3342b35,M6-NJ-P-b967aa349667:observation:0; Joseph F. Brandt Elementary School / Spanish immersion,source-9df102933632584e93e4f7679675f818,"Raw composite cells, language/model caveats and differing grade scopes are retained; not every listed language is an immersion track.",undated public programme page; retrieved 2026-11-05
 claim-1cbd0833e5a250eeb1db58a36170b229,program,program_candidate-08939140a17755b39965874ac5cb0f46,language_pair,UNVERIFIED,,,not_reported,,unverified,source_record,source-e125597b05015146845b99314f2d0771,015912111:2023-24:one_way|language_track_01,source-e125597b05015146845b99314f2d0771,No affirmative campus/group language-pair evidence; no Spanish default applied. Source scope: UNVERIFIED,
 claim-1cbd8c71ccf652ddb584ffe9815844d5,program,CA-P-d8732a859f9a,reviewed_inventory_snapshot,"{""allocation_applicability_2025_26"": ""undated_or_older_policy_not_independently_year_verified"", ""allocation_change_notes"": """", ""allocation_conflict_notes"": """", ""allocation_evidence_type"": """", ""allocation_source_url"": """", ""change_findings"": """", ""confirmation_basis"": ""not_confirmed_implementation_or_content_scope"", ""continuity_review_ids"": ""CA-LAUSD"", ""district_id"": """", ""district_name"": ""Los Angeles Unified School District"", ""evidence_level"": ""undated_official_district_explicit_campus"", ""grade_span"": ""9-11"", ""identifier_match_method"": """", ""inclusion_status"": ""candidate_secondary_content_scope_unconfirmed"", ""instruction_languages"": ""Spanish | English"", ""instructional_scope"": ""secondary_content_scope_requires_campus_courses"", ""kindergarten_allocation"": ""unknown"", ""kindergarten_english_pct"": """", ""kindergarten_language_shares_json"": ""{}"", ""kindergarten_partner_language_pct"": """", ""kindergarten_share_ranges_json"": """", ""later_allocation_evidence_year"": """", ""later_documented_kindergarten_allocation"": """", ""notes"": "" The 2025 Master Plan permits a one-elective secondary pathway; content-course scope needs campus-specific evidence."", ""operating_evidence_school_year"": """", ""operating_status_2025_26"": ""probable_current_unconfirmed"", ""operation_source_url"": ""https://mmed.lausd.org/apps/pages/index.jsp?uREC_ID=4411232&type=d&pREC_ID=2642668"", ""partner_language"": ""Spanish"", ""previous_inventory_notes"": ""Undated district-linked directory; source records were created in 2021 and grades may be stale. Start Year is not evidence of 2026–27 operation. Elementary Model is retained as a conventional starting-model designation, subject to explicit kindergarten-schedule override. Secondary entries require verification of sustained academic content beyond language electives."", ""previous_inventory_status_2026_27"": ""probable_current_unconfirmed"", ""previous_kindergarten_allocation"": ""unknown"", ""program_id"": ""CA-P-d8732a859f9a"", ""program_name"": ""Spanish Dual Language Two-Way Immersion Program"", ""program_name_is_working_label"": ""no"", ""program_type"": ""two_way"", ""public_funding_status"": ""public_school_or_public_charter"", ""published_model_label"": """", ""reference_school_year"": ""2025-26"", ""school_id"": """", ""school_id_namespace"": """", ""school_name"": ""Narbonne HS"", ""school_research_id"": ""CA-S-b0c1cf567183"", ""school_structure"": ""unknown"", ""source_row_ids"": ""recRBzOPDumLvWPf2"", ""source_title"": ""Dual Language Schools Online Directory – Dual Language/Bilingual Programs Office – Multilingual Multicultural Education Department (MMED)"", ""source_url"": ""https://mmed.lausd.org/apps/pages/index.jsp?uREC_ID=4411232&type=d&pREC_ID=2642668"", ""source_year"": """", ""state"": ""CA"", ""structure_source_url"": """", ""verification_status"": ""candidate_requires_implementation_or_content_scope_review""}",,,not_reported,,metadata_only,source_record,source-2ab6fbabefd55523bb6bb2c086b51afe,CA-P-d8732a859f9a,,,2025-26 reference review; attribute dates remain separate
@@ -35418,6 +35549,19 @@ claim-2a3e1309688e542a8170a3464e1f02ea,program,SE-NC-P-e8bfe19feea4,reviewed_rec
 }
 ",2025-26,2025-26,not_reported,,metadata_only,reference_applicability_review,source-017ccf5c70905aae920a7e38a42fc073,gap_pilot-6805beaeb5be5bfe9a85d194c2893d74:reference_scope,,The source observation retains its actual year/undated status. This review does not authorize use before the reviewed reference.,
 claim-2a3f2616500951a5a35992f9d9fa7f19,program,E4-VA-P-543338979433,source_structural_observation,"{""delivery"": ""strand"", ""grade"": ""6-8"", ""label"": null, ""language_role"": ""instruction_language"", ""languages"": [""Spanish"", ""English""], ""locator"": ""Gildersleeve Middle School / Spanish immersion"", ""notes"": ""Official current roster; historical family handbook already lists this academic host."", ""period"": ""undated public programme page; retrieved 2026-11-05"", ""population"": ""two_way"", ""source"": ""e4_va_newport_sites"", ""verification"": ""documented""}",,,not_reported,,documented,source_record,source-1866776511eb505abc2196e7a371a470,E4-VA-P-543338979433:observation:0; Gildersleeve Middle School / Spanish immersion,source-b7b85f33248e5f5b8988d88f3aa1cf4a,"Raw composite cells, language/model caveats and differing grade scopes are retained; not every listed language is an immersion track.",undated public programme page; retrieved 2026-11-05
+claim-2a3f989df57755ed85dea6ae2e103fce,program,M6-NY-P-24ae2c2b8cb9,reviewed_record_reference_scope,"{
+  ""earliest_reviewed_selection_year"": ""2025-26"",
+  ""evidence_ids"": [
+    ""hand_coded_evidence-25c2dbaac0cc5bb9bc51f42bbeec21c4""
+  ],
+  ""evidence_table"": ""program_configurations"",
+  ""interpretation"": ""Reference-use bound, not a source date or a policy start date. The upper review bound does not establish a programme or policy end date."",
+  ""latest_reviewed_selection_year"": ""2025-26"",
+  ""program_id"": ""M6-NY-P-24ae2c2b8cb9"",
+  ""school_id"": ""M6-NY-S-023699d9884b"",
+  ""site_id"": ""site-b6b0ec5e1b545915aaf332500190257a""
+}
+",2025-26,2025-26,not_reported,,metadata_only,reference_applicability_review,source-96eac4db55a256e9beb7178c4b42dac8,d7a13a97-f547-4a2b-8acf-b86b4a751250:site-b6b0ec5e1b545915aaf332500190257a:delivery_structure:reference_scope,,The source observation retains its actual year/undated status. This review does not authorize use before the reviewed reference.,
 claim-2a3fc92d72b35d56afff8f65c4db51f1,school,WP-NM-S-3478fd60f1ee,operator_or_source_reporting_group_not_verified_LEA,State Charter Schools,2024-25,2024-25,not_reported,,metadata_only,source_record,source-4f98895b989e5c92a7639ab2317d8769,"NM:screening:415; PDF p127, table row 1:reporting_group",,Actual district/LEA identity is unresolved; no district membership manufactured.,
 claim-2a42d7e254a15222abd6cd45ac33495b,program,program_candidate-e13edb2fe4015ba1a6cfd98d9444a545,language_pair,UNVERIFIED,,,not_reported,,unverified,source_record,source-e125597b05015146845b99314f2d0771,037904043:2023-24:two_way|language_track_01,source-e125597b05015146845b99314f2d0771,No affirmative campus/group language-pair evidence; no Spanish default applied. Source scope: UNVERIFIED,
 claim-2a461ecc76d1585d9ce32feb3c5df55a,program,M6-NY-P-be822073df69,source_structural_observation,"{""delivery"": ""unknown"", ""grade"": ""elementary"", ""label"": null, ""language_role"": ""instruction_language"", ""languages"": [""Spanish"", ""English""], ""locator"": ""Language Allocation Policy, Part II programme table; Part III DLBE model/subjects; Part V core content"", ""notes"": ""School-specific 2025–26 annual plan reviewed; classroom counts, pupil integration percentages, ENL minutes and separate TBE ratios are not used as DL time shares."", ""period"": ""2025-26"", ""population"": ""unknown"", ""programme_model_source_text"": ""The DL program follows the 50/50 self-contain models. The students and teacher remain in the same class and the teacher plans for both English and Spanish lessons. Instruction is taught in English and Spanish on alternating days and all content areas are taught in both languages. Lessons are continued from the previous day. PS 73 is a Dual Language school. The language of instruction in the DL classes are Spanish and English All DL classes (grades K--5) receive their instruction from certified bilingual teachers. The DL program follows the Self- Contained DL model. The students and teacher remain in the same class and the teacher plans for both English and Spanish lessons. Instruction is taught in English and Spanish on alternating days and all content areas are taught in both languages. Lessons are continued from the previous day. "", ""source"": ""nyf_cep_09X073"", ""subject_language_source_text"": "" All content areas are taught in English and Spanish, alternating day by day. Reading, Math, Social Studies and Science are taught in both languages . (Spanish and English). DBN: 09X073 School: P.S. 073 Bronx 138 of 184"", ""verification"": ""documented""}",2025-26,2025-26,not_reported,,documented,source_record,source-cd7322aacafb5b7280f110f49eea7c26,"M6-NY-P-be822073df69:observation:1; Language Allocation Policy, Part II programme table; Part III DLBE model/subjects; Part V core content",source-6fbbca273fbb5d5ab213e9a0fd795aaa,"Raw composite cells, language/model caveats and differing grade scopes are retained; not every listed language is an immersion track.",2025-26
@@ -36618,6 +36762,19 @@ claim-2ba2ab79ad9658dc8bc1707800312aa4,program,program_candidate-1037f157767552a
 }
 ",2025-26,2025-26,not_reported,,metadata_only,reference_applicability_review,source-8b4700dbae275d6599beb59d64f7f41e,b6ef4f61-a821-42c1-b5ce-1ba2682d9763:site_candidate-15ea30a6e1c45bc3b3d80f8910b81831:delivery_structure:reference_scope,,The source observation retains its actual year/undated status. This review does not authorize use before the reviewed reference.,
 claim-2ba3b8c9636b5729823b94fc594aa823,program,CA-P-4e9fbf5af0a7,partner_language,Spanish,,,not_reported,,documented,source_record,source-c5fcd698e1c2504f88c1d7cd34b1aa9c,CA-P-4e9fbf5af0a7-25-E-3,source-6ec4360156295981bb8407b21f1e6fb3,"{""classification"": ""undated_official_district_explicit_campus"", ""conflicting_or_unresolved"": """", ""excerpt_or_paraphrase"": ""LAUSD public Dual Language Schools Online Directory row(s) recsEADfZDWEm4TTi: school Logan Academy of Global Ecology; program Spanish Dual Language Two-Way Immersion Program; Elementary Model N/A; source grade span 6-8; campus configuration MS."", ""source_date"": """"}",
+claim-2ba4878139505838a55c3d3f3880c419,program,M6-NY-P-c06d76444c61,reviewed_record_reference_scope,"{
+  ""earliest_reviewed_selection_year"": ""2025-26"",
+  ""evidence_ids"": [
+    ""hand_coded_evidence-41cbb53521c357d2839a6bc94fb462aa""
+  ],
+  ""evidence_table"": ""program_configurations"",
+  ""interpretation"": ""Reference-use bound, not a source date or a policy start date. The upper review bound does not establish a programme or policy end date."",
+  ""latest_reviewed_selection_year"": ""2025-26"",
+  ""program_id"": ""M6-NY-P-c06d76444c61"",
+  ""school_id"": ""M6-NY-S-04effc9091c9"",
+  ""site_id"": ""site-b3c9ff4f222255ecb6946cdc49746a00""
+}
+",2025-26,2025-26,not_reported,,metadata_only,reference_applicability_review,source-96eac4db55a256e9beb7178c4b42dac8,37ab4d8a-aafa-4785-a2e2-1a1cb8ff5281:site-b3c9ff4f222255ecb6946cdc49746a00:delivery_structure:reference_scope,,The source observation retains its actual year/undated status. This review does not authorize use before the reviewed reference.,
 claim-2ba6ca61765d584c9ef9e02635f9cd67,school,WP-NM-S-f0e00ca0d7ea,elementary_audit_school_grade_context,"{""fips"": 35, ""highest_grade_offered"": 6, ""lea_name"": ""GADSDEN"", ""lowest_grade_offered"": -1, ""match_method"": ""exact_normalized_school_and_district"", ""ncessch"": ""350108000656"", ""school_level"": 1, ""school_name"": ""LOMA LINDA ELEMENTARY"", ""school_status"": 1, ""seasch"": ""35019000-35019086"", ""snapshot_path"": ""data/raw/elementary_audit_2026_11_04/ccd_2024_nm.json"", ""state_leaid"": ""NM-35019000"", ""year"": 2024}",2024-25,2024-25,not_reported,,documented,source_record,source-490c0ca5face5fab8a068317288dd450,ncessch=350108000656,,Dated school-grade context only. Match method: exact_normalized_school_and_district. No new official identity crosswalk or DL programme confirmation inferred.,
 claim-2ba72751b7805924bca12d0f595971ac,school,TX-S101902123,elementary_audit_school_grade_context,"{""fips"": 48, ""highest_grade_offered"": 5, ""lea_name"": ""ALDINE ISD"", ""lowest_grade_offered"": 1, ""match_method"": ""exact_state_school_id"", ""ncessch"": ""480771005634"", ""school_level"": 1, ""school_name"": ""CONLEY EL"", ""school_status"": 1, ""seasch"": ""101902-101902123"", ""snapshot_path"": ""data/raw/elementary_audit_2026_11_04/ccd_2024_tx.json"", ""state_leaid"": ""TX-101902"", ""year"": 2024}",2024-25,2024-25,not_reported,,documented,source_record,source-02971d0ea56655cdbfe90cb0b7289f10,ncessch=480771005634,,Dated school-grade context only. Match method: exact_state_school_id. No new official identity crosswalk or DL programme confirmation inferred.,
 claim-2ba7e46523fd569090e78ee3c71a0e27,school,WA-S101186,school_name,Federal Way High School,2024-25,2024-25,not_reported,,documented,source_record,source-1ab7fbefe73754aa8f43aebc6c1b7cb7,rowid=2279:name,,,
@@ -40237,6 +40394,19 @@ claim-2fd7456f0364515d9c13601cd7e42f8e,state,NY,mid_atlantic_ct_screening_observ
 claim-2fd89fcbbc3a56b1be71134b98d79d03,program,CA-P-caab10a625d9,program_type,two_way,,,not_reported,,documented,source_record,source-c5fcd698e1c2504f88c1d7cd34b1aa9c,CA-P-caab10a625d9-25-E-7,source-6ec4360156295981bb8407b21f1e6fb3,"{""classification"": ""undated_official_district_explicit_campus"", ""conflicting_or_unresolved"": """", ""excerpt_or_paraphrase"": ""LAUSD public Dual Language Schools Online Directory row(s) recHXzpMD1OJ8UjS9: school Harmony  ES; program Spanish Dual Language Two-Way Immersion Program; Elementary Model 50/50; source grade span K-3; campus configuration ES."", ""source_date"": """"}",
 claim-2fd9eb5097935cbeafe4010c22ff0d3e,school,CA-S-11536d96dfc9,elementary_audit_school_grade_context,"{""fips"": 6, ""highest_grade_offered"": 3, ""lea_name"": ""Klamath-Trinity Joint Unified"", ""lowest_grade_offered"": 0, ""match_method"": ""exact_normalized_school_and_district"", ""ncessch"": ""061995002394"", ""school_level"": 1, ""school_name"": ""Weitchpec Elementary"", ""school_status"": 1, ""seasch"": ""1262901-6008007"", ""snapshot_path"": ""data/raw/elementary_audit_2026_11_04/ccd_2024_ca.json"", ""state_leaid"": ""CA-1262901"", ""year"": 2024}",2024-25,2024-25,not_reported,,documented,source_record,source-7080fabd9d585d5e93a0e73661d299c6,ncessch=061995002394,,Dated school-grade context only. Match method: exact_normalized_school_and_district. No new official identity crosswalk or DL programme confirmation inferred.,
 claim-2fdaad48edb95a60a6ae704e6d28fb85,school,WA-S106183,school_name,Yakama Nation Tribal School,2024-25,2024-25,not_reported,,documented,source_record,source-1ab7fbefe73754aa8f43aebc6c1b7cb7,rowid=2530:name,,,
+claim-2fdac2a6460d5337934e72b937a949de,program,M6-NY-P-4e62a4cdcedf,reviewed_record_reference_scope,"{
+  ""earliest_reviewed_selection_year"": ""2025-26"",
+  ""evidence_ids"": [
+    ""hand_coded_evidence-79c98a85796a5beb88201346d6aa03d8""
+  ],
+  ""evidence_table"": ""program_configurations"",
+  ""interpretation"": ""Reference-use bound, not a source date or a policy start date. The upper review bound does not establish a programme or policy end date."",
+  ""latest_reviewed_selection_year"": ""2025-26"",
+  ""program_id"": ""M6-NY-P-4e62a4cdcedf"",
+  ""school_id"": ""M6-NY-S-15355e72ce1f"",
+  ""site_id"": ""site-2cc02fb7f52052c2b6f6ab1b679e4b7e""
+}
+",2025-26,2025-26,not_reported,,metadata_only,reference_applicability_review,source-96eac4db55a256e9beb7178c4b42dac8,ccf0df06-cdd7-45ca-aa86-0621768909c3:site-2cc02fb7f52052c2b6f6ab1b679e4b7e:delivery_structure:reference_scope,,The source observation retains its actual year/undated status. This review does not authorize use before the reviewed reference.,
 claim-2fdca70085d251129e63078f4d21b82b,school,TX-S015907144,elementary_audit_school_grade_context,"{""fips"": 48, ""highest_grade_offered"": 5, ""lea_name"": ""SAN ANTONIO ISD"", ""lowest_grade_offered"": -1, ""match_method"": ""exact_state_school_id"", ""ncessch"": ""483873004394"", ""school_level"": 1, ""school_name"": ""SARAH S KING EL"", ""school_status"": 1, ""seasch"": ""015907-015907144"", ""snapshot_path"": ""data/raw/elementary_audit_2026_11_04/ccd_2024_tx.json"", ""state_leaid"": ""TX-015907"", ""year"": 2024}",2024-25,2024-25,not_reported,,documented,source_record,source-02971d0ea56655cdbfe90cb0b7289f10,ncessch=483873004394,,Dated school-grade context only. Match method: exact_state_school_id. No new official identity crosswalk or DL programme confirmation inferred.,
 claim-2fdfeb48c05a533ebaeded7d5eabe56d,program,program_candidate-8214179f40105db1af6aabfac63217a1,hand_coded_structural_field_selection,"{
   ""batch_record_index"": 2,
@@ -51344,6 +51514,41 @@ claim-3bf8e17f3dea5351854d7d2dff50a306,school,TX-S220907114,hand_coded_review,"{
 }
 ",2025-26,2025-26,not_reported,,metadata_only,researcher_hand_coding,source-9ddd735767ea59cba5425f3de5f9ebfa,9443bd3b-4fe1-411b-8bcb-66007654a3f8,,"Human-authored coding. Reference year, source year, reviewer, authenticated author, evidence URL, notes and inference status are separate.",
 claim-3bfcfe23049559cfb6e35a044f08223e,school,WA-S101274,school_name,Midway Elementary,2025-26,2025-26,not_reported,,documented,source_record,source-1ab7fbefe73754aa8f43aebc6c1b7cb7,rowid=3741:name,,,
+claim-3bfe65753a0c56c2968a6c5e3a8850c6,school,M6-NY-S-023699d9884b,hand_coded_review,"{
+  ""batch_id"": ""326c9141-1aab-4f26-a6b2-d90588322674"",
+  ""changes"": {
+    ""delivery_structure"": {
+      ""site_ids"": [
+        ""site-b6b0ec5e1b545915aaf332500190257a""
+      ],
+      ""value"": ""strand""
+    }
+  },
+  ""coded_at"": ""2026-12-27T13:14:06.525301+00:00"",
+  ""coding_method"": ""explicit_source_statement"",
+  ""disposition"": ""coded"",
+  ""entry_method"": ""hand_coded"",
+  ""evidence_url"": ""https://www.nycenet.edu/documents/oaosi/cep/2025-26/cep_K124.pdf#page=177"",
+  ""github_actor"": ""bklawrence"",
+  ""grade_scope"": ""elementary"",
+  ""hand_coded"": true,
+  ""issue_number"": 332,
+  ""issue_url"": ""https://github.com/bklawrence/dual-language-outcomes/issues/332"",
+  ""notes"": ""The plan identifies a separate non-DL pathway alongside DL. NYCPS June 2025–26 K-5 Average, DBN 15K124, worksheet rows 4111–4118. Grade: planned bilingual classes (all programs, including TBE) / reported classes summed across program types: K: 1/2, 1: 1/2, 2: 1/2, 3: 1/2, 4: 1/2, 5: 1/2. More sections than planned bilingual classes supports strand. Plans can differ from actual enrollment. https://infohub.nyced.org/docs/default-source/default-document-library/june-2025-26-class-size---school.xlsx"",
+  ""received_at"": ""2026-12-27T13:19:15.996515+00:00"",
+  ""reference_year"": ""2025-26"",
+  ""review_id"": ""d7a13a97-f547-4a2b-8acf-b86b4a751250"",
+  ""reviewer"": ""ChatGPT (AI-assisted research)"",
+  ""school_id"": ""M6-NY-S-023699d9884b"",
+  ""school_name"": ""P.S. 124 Silas B. Dutcher"",
+  ""selected_site_id"": ""site-b6b0ec5e1b545915aaf332500190257a"",
+  ""source_locator"": ""15K124, 2025–26 CEP, Language Allocation Policy Part II, bilingual classroom counts p. 159, narrative p. 177"",
+  ""source_quote"": ""For ELLs in non-Dual Language classrooms"",
+  ""source_school_year"": ""2025-26"",
+  ""submitted_at"": ""2026-12-27T13:19:05Z"",
+  ""supersedes_review_id"": null
+}
+",2025-26,2025-26,not_reported,,metadata_only,researcher_hand_coding,source-96eac4db55a256e9beb7178c4b42dac8,d7a13a97-f547-4a2b-8acf-b86b4a751250,,"Human-authored coding. Reference year, source year, reviewer, authenticated author, evidence URL, notes and inference status are separate.",
 claim-3bff6d24c503589b97a204545a05ecc7,school,WA-S106061,related_language_program_screening,"{""instructionallanguage"": ""Spanish"", ""programdesign"": ""Heritage Language Program"", ""programdesigntype"": ""Heritage Language Program"", ""programmodel"": ""Multiliteracy""}",2024-25,2024-25,not_reported,,unverified,eligibility_requires_review,source-1ab7fbefe73754aa8f43aebc6c1b7cb7,rowid=2371,,Heritage/tribal categories retained for review. This is neither confirmation nor permanent exclusion of immersion eligibility.,
 claim-3c05b16f5cfd51c8ba9b68e115e59bfd,school,CA-S43695836047948,historical_CDE_school_screening,"{""district_id"": ""4369583"", ""district_name"": ""Morgan Hill Unified"", ""grade_span_in_source"": ""K-8"", ""lip_offered_indicator_in_source"": ""Y"", ""notes"": ""School-level category indicators do not identify instructional languages, campus-specific kindergarten models, school structure, distinct language tracks, or current-year operation."", ""operating_status_2026_27"": ""historical_status_unknown"", ""reference_school_year"": ""2026-27"", ""reported_program_categories"": ""dual_language_immersion"", ""school_id"": ""43695836047948"", ""school_id_namespace"": ""CA_CDS"", ""school_name"": ""San Martin Gwinn Environmental Science Academy"", ""screening_status"": ""historical_school_candidate_not_resolved_program_tracks"", ""source_publication_date"": ""2025-07"", ""source_school_year"": ""2024-25"", ""source_sha256"": ""f221b2d3266ef3aecbfc6ccc9bdbd49a9cb75196778f9f7733d4b049cdd75215"", ""source_title"": ""CDE List of Schools Offering Multilingual Programs 2024–25"", ""source_url"": ""https://www.cde.ca.gov/sp/ml/documents/mlprograms2425.xlsx"", ""state"": ""CA""}",2024-25,2024-25,not_reported,,metadata_only,source_record,source-8a5ada9f396d51a69d94124b6bb65545,43695836047948,source-693a6f43d64c5fb2b704b49f31b551a3,"Historical school lead only. No language track, K schedule, structure or current program identity is created; transitional-only rows remain screening evidence.",2024-25 school-category listing; published 2025-07
 claim-3c0690ff415251f399c89b8e62846439,program,M6-NY-P-4176421841b5,reviewed_record_reference_scope,"{
@@ -52901,6 +53106,23 @@ claim-3dd274052c4955c38280d60d81a4e4c0,program,CA-P-329b9f714434,hand_coded_stru
 ",2025-26,2025-26,not_reported,,metadata_only,researcher_hand_coding,source-64bf9d7bc38856b5837d8c5270c56734,ca1524ba-009c-4d7b-bf5d-8ac12c11ea7d:site-05a81974aabc517cb5b3168f52cf951c:delivery_structure:selection,,HAND-CODED by bklawrence. Review ca1524ba-009c-4d7b-bf5d-8ac12c11ea7d. Evidence: http://www.lausd.k12.ca.us/lausd/offices/bulletins/lausdk12.tab. Reviewed grades: . Full notes and quotation retained in the hand_coded_review claim and source journal.,
 claim-3dd72c1149d75545aebfd469b0b3ad74,school,WA-S102370,school_name,Lucille Umbarger Elementary,2024-25,2024-25,not_reported,,documented,source_record,source-1ab7fbefe73754aa8f43aebc6c1b7cb7,rowid=2246:name,,,
 claim-3dd72deca2de5f25a8e269811ed26a4c,program,NE5-MA-P-f01e851a7523,source_structural_observation,"{""delivery"": ""unknown"", ""grade"": ""K-5"", ""label"": null, ""language_role"": ""instruction_language"", ""languages"": [""Portuguese"", ""English""], ""locator"": ""Potter Road Elementary School / reviewed programme section"", ""notes"": ""Current DME table distinguishes Spanish/English DLBE,Portuguese/English DLBEand TBE. Latercurrent staffing rosterdoesnotbackdate 2026 newmiddlehosts."", ""period"": ""district staff/programme list revised August18,2026"", ""population"": ""unknown"", ""source"": ""ne5_doc_e1a46f9540414b0a"", ""verification"": ""documented""}",,,not_reported,,documented,source_record,source-7c38b86abc62528dbd341e354a658ed7,NE5-MA-P-f01e851a7523:observation:1; Potter Road Elementary School / reviewed programme section,source-f0ccc42e47cf5a38b2032377a807757c,"Raw composite cells, language/model caveats and differing grade scopes are retained; not every listed language is an immersion track.","district staff/programme list revised August18,2026"
+claim-3dd84f40ef6a572dbe5709466aa4ed88,program,M6-NY-P-ac393a9ff0d6,hand_coded_structural_field_selection,"{
+  ""batch_record_index"": 2,
+  ""evidence_ids"": [
+    ""hand_coded_evidence-b217726472015347a0d0be7cd25c5863""
+  ],
+  ""hand_coded"": true,
+  ""issue_number"": 332,
+  ""program_id"": ""M6-NY-P-ac393a9ff0d6"",
+  ""reason"": ""Hand-coded field selection by ChatGPT (AI-assisted research); researcher_interpretation. Review 48e309c2-7376-473c-a29e-2f23ce64b4bc"",
+  ""review_id"": ""48e309c2-7376-473c-a29e-2f23ce64b4bc"",
+  ""school_id"": ""M6-NY-S-0595254c0d7c"",
+  ""selection_year"": ""2025-26"",
+  ""site_id"": ""site-1494c0e1f3b65461ac3e27f92af841cc"",
+  ""submitted_at"": ""2026-12-27T13:19:05Z"",
+  ""variable"": ""delivery_structure""
+}
+",2025-26,2025-26,not_reported,,metadata_only,researcher_hand_coding,source-96eac4db55a256e9beb7178c4b42dac8,48e309c2-7376-473c-a29e-2f23ce64b4bc:site-1494c0e1f3b65461ac3e27f92af841cc:delivery_structure:selection,,HAND-CODED by ChatGPT (AI-assisted research). Review 48e309c2-7376-473c-a29e-2f23ce64b4bc. Evidence: https://www.nycenet.edu/documents/oaosi/cep/2025-26/cep_Q007.pdf#page=170. Reviewed grades: elementary. Full notes and quotation retained in the hand_coded_review claim and source journal.,
 claim-3dd8e03bb9635e0d9f43e5c8017068a1,schedule,schedule-78778341076c5797888d7aee73cf0bd1,allocation_source_selection,"{""basis"": ""instructional_policy_not_observed_exposure"", ""classification_method"": ""documented"", ""evidence_type"": ""documented_plan"", ""grade"": ""K-5"", ""grade_support"": ""EXPLICIT_GRADE"", ""label"": ""50/50"", ""locator"": ""NY follow-up decision 53; CEP Language Allocation Policy Part II DLBE rows; Part III Q1/Q4; Part V Q3"", ""notes"": ""Explicit documented DL language-allocation policy for the stated grades; not observed exposure."", ""period"": ""2025-26"", ""review_status"": ""NAMED_LANGUAGE_POLICY_NOT_OBSERVED_EXPOSURE"", ""service_scope"": null, ""shares"": {""English"": 50, ""Spanish"": 50}, ""source"": ""nyf_cep_09X073"", ""source_passage"": ""Part II: Bilingual Programs Does your school have a bilingual program (Transitional Bilingual Education (TBE) or Dual Language Bilingual Education (DLBE)? Yes Provide the number of classrooms for each bilingual program, by grade, at your school for the 2025-26 school year. If submitted before the 2025-26 school year begins, this should be the anticipated number of classrooms based on anticipated enrollment. Each language and program model--Transitional Bilingual Education (TBE) or Dual Language Bilingual Education (DLBE)--is considered a separate program. In the second column, please indicate if the program is General Education (GE), Integrated Co-Teaching (ICT) special education, Special Class (SC), or Mixed-Group Class (MGC) special education. If a classroom bridges two grades, list as 0.5 classrooms for both grades. Please include the total number of classrooms for each bilingual program in the last column. Program Language School k 1 2 3 4 5 6 7 8 9 10 11 12 Totals Type Yr Opened TBE DLBE Spanish 1 1 1 1 1 1 6 TBE 0 TBE 0 DLBE 0 DLBE 0 DLBE 0 total: total: total: total: total: total: total: total: total: total: total: total: total: 1 1 1 1 1 1 0 0 0 0 0 0 0 DBN: 09X073 School: P.S. 073 Bronx 133 of 184 Part III: ML/ELL Programming  The DL program follows the 50/50 self-contain models. The students and teacher remain in the same class and the teacher plans for both English and Spanish lessons. Instruction is taught in English and Spanish on alternating days and all content areas are taught in both languages. Lessons are continued from the previous day. PS 73 is a Dual Language school. The language of instruction in the DL classes are Spanish and English All DL classes (grades K--5) receive their instruction from certified bilingual teachers. The DL program follows the Self- Contained DL model. The students and teacher remain in the same class and the teacher plans for both English and Spanish lessons. Instruction is taught in English and Spanish on alternating days and all content areas are taught in both languages. Lessons are continued from the previous day.   All content areas are taught in English and Spanish, alternating day by day. Reading, Math, Social Studies and Science are taught in both languages . (Spanish and English). DBN: 09X073 School: P.S. 073 Bronx 138 of 184"", ""subject_language_distribution"": null}",2025-26,2025-26,not_reported,,documented,source_record,source-cd7322aacafb5b7280f110f49eea7c26,M6-NY-P-be822073df69:allocation:0; NY follow-up decision 53; CEP Language Allocation Policy Part II DLBE rows; Part III Q1/Q4; Part V Q3,source-6fbbca273fbb5d5ab213e9a0fd795aaa,Explicit documented DL language-allocation policy for the stated grades; not observed exposure.,2025-26
 claim-3dd9ca240c005994a68dc527d4a9e8d9,program,CA-P-9b7e964f53e3,school_name,Terronez Middle School,,,not_reported,,documented,source_record,source-b8fe75d2f04c5f1abbdc27dab567b941,CA-P-9b7e964f53e3-25-E-2,source-6ec4360156295981bb8407b21f1e6fb3,"{""classification"": ""official_campus_or_named_district_evidence"", ""conflicting_or_unresolved"": """", ""excerpt_or_paraphrase"": ""The official 2025–2026 DLI roster names this school. District Spanish DLI materials establish the Spanish–English academic pathway. Kindergarten ratio and full school structure are not inferred from roster inclusion."", ""source_date"": """"}",
 claim-3dda8c8b1727546497ae3a81de2268fa,program,program_candidate-8ff2a694df6a5dc4a481fd36d9fc1545,hand_coded_structural_field_selection,"{
@@ -57149,6 +57371,19 @@ claim-42ba04a987da55efb0e65b2488045805,school,SE-FL-S-4f566e6e06b3,elementary_au
 claim-42ba476b07bc5d4cb5d70e4e5fd2531f,program,M6-MD-P-081e52e657fd,source_structural_observation,"{""delivery"": ""whole_school"", ""grade"": ""K-8"", ""label"": null, ""language_role"": ""instruction_language"", ""languages"": [""French"", ""English""], ""locator"": ""Baltimore International Academy East / French immersion"", ""notes"": ""Public academic immersion academy; all academic-core subjects in target language in K/1, English language arts begins grade 2. West has three implemented languages; its five-option aspiration does not add Russian/Arabic tracks."", ""period"": ""undated public programme page; retrieved 2026-11-05"", ""population"": ""unknown"", ""source"": ""m6_md_biae"", ""verification"": ""documented""}",,,not_reported,,documented,source_record,source-485d6fe401a457108ec925fd7c7f3717,M6-MD-P-081e52e657fd:observation:0; Baltimore International Academy East / French immersion,source-97a3bc0bc76e52abac2465eba5e32dad,"Raw composite cells, language/model caveats and differing grade scopes are retained; not every listed language is an immersion track.",undated public programme page; retrieved 2026-11-05
 claim-42bc047f50e5524b99ef5c63d4da9b9f,program,CA-P-3f8ddad4ce33,program_name,Mandarin Dual Language Two-Way Immersion Program,,,not_reported,,documented,source_record,source-c5fcd698e1c2504f88c1d7cd34b1aa9c,CA-P-3f8ddad4ce33-25-E-5,source-6ec4360156295981bb8407b21f1e6fb3,"{""classification"": ""undated_official_district_explicit_campus"", ""conflicting_or_unresolved"": """", ""excerpt_or_paraphrase"": ""LAUSD public Dual Language Schools Online Directory row(s) recxEpZvf8kEAMIz9: school Gates St. ES; program Mandarin Dual Language Two-Way Immersion Program; Elementary Model 50/50; source grade span K-1; campus configuration ES."", ""source_date"": """"}",
 claim-42bdf267482f572cb3ffea7caa7d5816,school,M6-NY-S-e2cfd5e625a6,elementary_audit_school_grade_context,"{""highest_grade_offered"": 5, ""lowest_grade_offered"": -1, ""match_method"": ""unique_normalized_school_or_reviewed_name_alias_and_district"", ""ncessch"": ""360008602073"", ""snapshot_path"": ""data/raw/mid_atlantic_ct_2026_11_05/m6_ccd2024_NY.json"", ""source_lea_name"": ""NEW YORK CITY GEOGRAPHIC DISTRICT # 9"", ""source_school_name"": ""PS 11 HIGHBRIDGE""}",2024-25,2024-25,not_reported,,documented,source_record,source-93f6421367ef5852b549b7ff0d4d034b,ncessch=360008602073,,"School-grade context only; not evidence of programme operation, an official NCES programme crosswalk or individual/cohort exposure.",2024-25 NCES CCD school directory
+claim-42bec78cebd8508cbdc05bb00dd9739d,program,M6-NY-P-dcff4a085158,reviewed_record_reference_scope,"{
+  ""earliest_reviewed_selection_year"": ""2025-26"",
+  ""evidence_ids"": [
+    ""hand_coded_evidence-0bd4dc4d4c22595f8d565db23f54b7d6""
+  ],
+  ""evidence_table"": ""program_configurations"",
+  ""interpretation"": ""Reference-use bound, not a source date or a policy start date. The upper review bound does not establish a programme or policy end date."",
+  ""latest_reviewed_selection_year"": ""2025-26"",
+  ""program_id"": ""M6-NY-P-dcff4a085158"",
+  ""school_id"": ""M6-NY-S-103ab62a0b2c"",
+  ""site_id"": ""site-f18b3c1918165a4e99568bbd9b3140cf""
+}
+",2025-26,2025-26,not_reported,,metadata_only,reference_applicability_review,source-96eac4db55a256e9beb7178c4b42dac8,f06ff71b-e94a-49f5-b711-611fb9cf4be1:site-f18b3c1918165a4e99568bbd9b3140cf:delivery_structure:reference_scope,,The source observation retains its actual year/undated status. This review does not authorize use before the reviewed reference.,
 claim-42c113119d0f5b4f9221f20e814bb6b2,program,CA-P-8a3cacdf2b7e,prior_inventory_snapshot_2026_27,"{""allocation_conflict_notes"": """", ""allocation_evidence_type"": ""published_model_designation"", ""allocation_source_url"": ""https://mmed.lausd.org/apps/pages/index.jsp?uREC_ID=4411232&type=d&pREC_ID=2642668"", ""district_id"": ""1964733"", ""district_name"": ""Los Angeles Unified School District"", ""evidence_level"": ""undated_official_district_explicit_campus"", ""grade_span"": ""K"", ""identifier_match_method"": ""unique_normalized_name_and_district_with_school_level_retained"", ""inclusion_status"": ""documented_content_instruction"", ""instruction_languages"": ""Japanese | English"", ""kindergarten_allocation"": ""50/50"", ""kindergarten_english_pct"": ""50"", ""kindergarten_language_shares_json"": ""{\""English\"": 50, \""Japanese\"": 50}"", ""kindergarten_partner_language_pct"": ""50"", ""notes"": ""Undated district-linked directory; source records were created in 2021 and grades may be stale. Start Year is not evidence of 2026–27 operation. Elementary Model is retained as a conventional starting-model designation, subject to explicit kindergarten-schedule override. Secondary entries require verification of sustained academic content beyond language electives."", ""operating_evidence_school_year"": """", ""operating_status_2026_27"": ""probable_current_unconfirmed"", ""operation_source_url"": ""https://mmed.lausd.org/apps/pages/index.jsp?uREC_ID=4411232&type=d&pREC_ID=2642668"", ""partner_language"": ""Japanese"", ""program_id"": ""CA-P-8a3cacdf2b7e"", ""program_name"": ""Japanese Dual Language Two-Way Immersion Program"", ""program_name_is_working_label"": ""no"", ""program_type"": ""two_way"", ""published_model_label"": ""50/50"", ""reference_school_year"": ""2026-27"", ""school_id"": ""19647336015762"", ""school_id_namespace"": ""CA_CDS"", ""school_name"": ""Amestoy ES"", ""school_research_id"": ""CA-S-d92627612295"", ""school_structure"": ""unknown"", ""source_row_ids"": ""recWt9goF9f7e88fO"", ""source_title"": ""Dual Language Schools Online Directory – Dual Language/Bilingual Programs Office – Multilingual Multicultural Education Department (MMED)"", ""source_url"": ""https://mmed.lausd.org/apps/pages/index.jsp?uREC_ID=4411232&type=d&pREC_ID=2642668"", ""source_year"": """", ""state"": ""CA"", ""structure_source_url"": """", ""verification_status"": ""official_program_documented_current_year_unconfirmed""}",,,not_reported,,metadata_only,source_record,source-9635c2e1116d565e93d7617f4c158529,CA-P-8a3cacdf2b7e,,"Retained research history, not an independently confirmed annual observation or a new program.",superseded research vintage targeting 2026-27
 claim-42c22f4e9bf958c79e7b872fbc76b5e5,program,reviewed_program-2462a781695a5cc38707d75cbc530cb5,hand_coded_structural_field_selection,"{
   ""batch_record_index"": 1,
@@ -70445,6 +70680,41 @@ claim-52a108a464ea5651bd94d671521ecd4d,program,SE-NC-P-901555b5a7c1,reviewed_rec
   ""site_id"": ""site-16a3cfdf136d53d49f1f3d3cab20046d""
 }
 ",2025-26,2025-26,not_reported,,metadata_only,reference_applicability_review,source-017ccf5c70905aae920a7e38a42fc073,gap_pilot-de408bb8e7055af08b7bdb9179518ee6:reference_scope,,The source observation retains its actual year/undated status. This review does not authorize use before the reviewed reference.,
+claim-52a351cc70f8592383423752a10630a0,school,M6-NY-S-162354188c14,hand_coded_review,"{
+  ""batch_id"": ""326c9141-1aab-4f26-a6b2-d90588322674"",
+  ""changes"": {
+    ""delivery_structure"": {
+      ""site_ids"": [
+        ""site-d2db397357c0530a824b986e83800b26""
+      ],
+      ""value"": ""strand""
+    }
+  },
+  ""coded_at"": ""2026-12-27T13:14:06.632583+00:00"",
+  ""coding_method"": ""researcher_interpretation"",
+  ""disposition"": ""coded"",
+  ""entry_method"": ""hand_coded"",
+  ""evidence_url"": ""https://www.nycenet.edu/documents/oaosi/cep/2025-26/cep_M098.pdf#page=148"",
+  ""github_actor"": ""bklawrence"",
+  ""grade_scope"": ""elementary"",
+  ""hand_coded"": true,
+  ""issue_number"": 332,
+  ""issue_url"": ""https://github.com/bklawrence/dual-language-outcomes/issues/332"",
+  ""notes"": ""NYCPS June 2025–26 K-5 Average, DBN 06M098, worksheet rows 1199–1206. Grade: planned bilingual classes (all programs, including TBE) / reported classes summed across program types: K: 1/2, 1: 1/2, 2: 1/2, 3: 1/2, 5: 1/2. More sections than planned bilingual classes supports strand. Plans can differ from actual enrollment. https://infohub.nyced.org/docs/default-source/default-document-library/june-2025-26-class-size---school.xlsx"",
+  ""received_at"": ""2026-12-27T13:19:15.996515+00:00"",
+  ""reference_year"": ""2025-26"",
+  ""review_id"": ""f072b6b1-5ce2-49e8-a124-b05c7e9274a9"",
+  ""reviewer"": ""ChatGPT (AI-assisted research)"",
+  ""school_id"": ""M6-NY-S-162354188c14"",
+  ""school_name"": ""P.S. 098 Shorac Kappock"",
+  ""selected_site_id"": ""site-d2db397357c0530a824b986e83800b26"",
+  ""source_locator"": ""06M098, 2025–26 CEP, Language Allocation Policy Part II, bilingual classroom counts p. 148"",
+  ""source_quote"": """",
+  ""source_school_year"": ""2025-26"",
+  ""submitted_at"": ""2026-12-27T13:19:05Z"",
+  ""supersedes_review_id"": null
+}
+",2025-26,2025-26,not_reported,,metadata_only,researcher_hand_coding,source-96eac4db55a256e9beb7178c4b42dac8,f072b6b1-5ce2-49e8-a124-b05c7e9274a9,,"Human-authored coding. Reference year, source year, reviewer, authenticated author, evidence URL, notes and inference status are separate.",
 claim-52a5eda3c2745ca287412ead1eb49c23,program,program_candidate-73907c256fe3565bbe20eff14b719791,language_pair,UNVERIFIED,,,not_reported,,unverified,source_record,source-e125597b05015146845b99314f2d0771,021902108:2023-24:two_way|language_track_01,source-e125597b05015146845b99314f2d0771,No affirmative campus/group language-pair evidence; no Spanish default applied. Source scope: UNVERIFIED,
 claim-52a93a3c26c45431b9ce2578ca6f9188,program,CA-P-8308ef917bde,instruction_languages,Korean | English,,,not_reported,,documented,source_record,citation-b09d932b31eb56e195f6a49bebe7ebbb,CA-P-8308ef917bde-25-E-4,source-6ec4360156295981bb8407b21f1e6fb3,"{""classification"": ""undated_official_district_explicit_campus"", ""conflicting_or_unresolved"": """", ""excerpt_or_paraphrase"": ""Official Glendale Korean program page identifies Eleanor J. Toll Middle School as a middle-school DLI continuation offered as a language elective; no additional core-content subject in Korean is specified on that language-specific page."", ""source_date"": """"}",
 claim-52afb5f131e65c4686b16ab98d7d1d0a,school,IL-S008,hand_coded_review,"{
@@ -75263,6 +75533,19 @@ claim-582815f82099569784c516370214b90d,program,CA-P-d7d7f91aeb5b,hand_coded_stru
   ""variable"": ""delivery_structure""
 }
 ",2025-26,2025-26,not_reported,,metadata_only,researcher_hand_coding,source-7f27681c1378573e9a219dc58b23630e,9cbe9d64-74a6-487f-9ad9-6f6485e75e46:site-608e72fc60f9540591029da41235119a:delivery_structure:selection,,HAND-CODED by bklawrence. Review 9cbe9d64-74a6-487f-9ad9-6f6485e75e46. Evidence: http://www.lausd.k12.ca.us/lausd/offices/bulletins/lausdk12.tab. Reviewed grades: . Full notes and quotation retained in the hand_coded_review claim and source journal.,
+claim-58299fac084d564b963ca61337d1faec,program,M6-NY-P-7d4992129717,reviewed_record_reference_scope,"{
+  ""earliest_reviewed_selection_year"": ""2025-26"",
+  ""evidence_ids"": [
+    ""hand_coded_evidence-e718ccc571ee5bb28fb4453ddc472c1a""
+  ],
+  ""evidence_table"": ""program_configurations"",
+  ""interpretation"": ""Reference-use bound, not a source date or a policy start date. The upper review bound does not establish a programme or policy end date."",
+  ""latest_reviewed_selection_year"": ""2025-26"",
+  ""program_id"": ""M6-NY-P-7d4992129717"",
+  ""school_id"": ""M6-NY-S-1be5994fe931"",
+  ""site_id"": ""site-76c6d85606f75aa3b344301e48ade7f2""
+}
+",2025-26,2025-26,not_reported,,metadata_only,reference_applicability_review,source-96eac4db55a256e9beb7178c4b42dac8,78d0402c-833e-4572-8555-652fb4bc060c:site-76c6d85606f75aa3b344301e48ade7f2:delivery_structure:reference_scope,,The source observation retains its actual year/undated status. This review does not authorize use before the reviewed reference.,
 claim-582a6cd2421c5a469b26c4fc56da1244,program,program_candidate-27f1d73e6ccb5c958bd57b9e028d0f1b,TAPR_reporting_category,one_way,2023-24,2023-24,not_reported,,provisional,source_record,source-e125597b05015146845b99314f2d0771,101903122:2023-24:one_way|language_track_01:category,,"Reporting-category association, not independent proof that this campus hosted that instructional model.",
 claim-582b6be6e75d5deab52c6be42d4620a9,program,M6-NY-P-171316d39809,source_structural_observation,"{""delivery"": ""unknown"", ""grade"": ""K-8"", ""label"": null, ""language_role"": ""instruction_language"", ""languages"": [""Spanish"", ""English""], ""locator"": ""P.S. X643 / Spanish immersion"", ""notes"": ""Official NYC 2025–26 DLBE school-language strand. General education and special education service-model cells are preserved as source observations within this strand, not counted as independent language programmes. Chinese is retained without assuming Mandarin. No numerical allocation, directionality or strand/whole-school type is inferred from directory membership. English in an ASL programme may be written English; no spoken-English requirement inferred."", ""period"": ""2025-26"", ""population"": ""unknown"", ""raw"": {""Borough"": ""Bronx"", ""District"": ""75"", ""General/Special Education"": ""Special Education"", ""Language"": ""Spanish"", ""Language (Translated)"": ""Español"", ""Program"": ""Dual Language Bilingual Education"", ""School"": ""75X643"", ""School Address"": ""639 ST ANNS AVENUE, BRONX, NY, 10455"", ""School Category"": ""K-8"", ""School Name"": ""P.S. X643"", ""Special Education Model"": ""6:1:1""}, ""source"": ""m6_nyc_csv25"", ""verification"": ""documented""}",2025-26,2025-26,not_reported,,documented,source_record,source-f5dddc2159d551228a7492ce6d5f0509,M6-NY-P-171316d39809:observation:0; P.S. X643 / Spanish immersion,source-6fbbca273fbb5d5ab213e9a0fd795aaa,"Raw composite cells, language/model caveats and differing grade scopes are retained; not every listed language is an immersion track.",2025-26
 claim-582b8bbac68c5e248a70b773fd820c7b,school,OR-S410474001858,elementary_audit_school_grade_context,"{""fips"": 41, ""highest_grade_offered"": 5, ""lea_name"": ""Eugene SD 4J"", ""lowest_grade_offered"": 0, ""match_method"": ""existing_nces_id"", ""ncessch"": ""410474001858"", ""school_level"": 1, ""school_name"": ""Chinese Language Immersion School"", ""school_status"": 1, ""seasch"": ""00000000002082-00000000000000005408"", ""snapshot_path"": ""data/raw/elementary_audit_2026_11_04/ccd_2024_or.json"", ""state_leaid"": ""OR-00000000002082"", ""year"": 2024}",2024-25,2024-25,not_reported,,documented,source_record,source-4c8f5c7a692951d5aecf3fb5cbf27bdd,ncessch=410474001858,,Dated school-grade context only. Match method: existing_nces_id. No new official identity crosswalk or DL programme confirmation inferred.,
@@ -76012,6 +76295,41 @@ claim-58d7b0fabd035f0797e1d3535d6f0d54,program,program_candidate-e70c3fbe284c53f
 claim-58d963bdc19850418e06296535c500fb,school,TX-S070911102,allocation_review_case_resolution,"{""campus_ids"": [""070911102"", ""070911107""], ""case_id"": ""TX52-R02-RED_OAK"", ""district"": ""RED OAK ISD"", ""district_id"": ""070911"", ""resolution"": ""Confirm one-way programme type at both campuses. Overall allocation and kindergarten allocation remain unknown; literacy-only percentages are not a full-day model."", ""resolution_status"": ""type_confirmed_allocation_unknown"", ""source_keys"": [""tx_policy_070911_1""]}",,,not_reported,,provisional,user_review_rule_applied,source-65a1bb60fd3d55a3b7f57ff23d48b2f1,TX52-R02-RED_OAK,,Supersedes the pending decision request for this review round; earlier source claims remain historical evidence.,
 claim-58d9bedc3522595e8ff487d945c4e182,school,SE-NC-S-5ea7bb86d0d1,elementary_audit_school_grade_context,"{""highest_grade_offered"": 5, ""lowest_grade_offered"": -1, ""match_method"": ""exact_normalized_school_and_reviewed_district_alias"", ""ncessch"": ""370111002088"", ""snapshot_path"": ""data/raw/southeast_2026_11_05/se_ccd2024_NC.json"", ""source_lea_name"": ""Dare County Schools"", ""source_school_name"": ""Cape Hatteras Elementary School""}",2024-25,2024-25,not_reported,,documented,source_record,source-33db62c14e1551f780731667bcc1cb22,ncessch=370111002088,,"Dated school grade/funding context only, matched by school and reviewed district-name alias. Does not establish programme operation, annual grade rollout, a durable NCES programme crosswalk or cohort exposure.",2024-25 NCES CCD school directory
 claim-58d9df9e49bd54b8b81dcf8ba4b1e32c,school,CA-S30666706061741,historical_CDE_school_screening,"{""district_id"": ""3066670"", ""district_name"": ""Santa Ana Unified"", ""grade_span_in_source"": ""K-8"", ""lip_offered_indicator_in_source"": ""Y"", ""notes"": ""School-level category indicators do not identify instructional languages, campus-specific kindergarten models, school structure, distinct language tracks, or current-year operation."", ""operating_status_2026_27"": ""historical_status_unknown"", ""reference_school_year"": ""2026-27"", ""reported_program_categories"": ""dual_language_immersion"", ""school_id"": ""30666706061741"", ""school_id_namespace"": ""CA_CDS"", ""school_name"": ""McFadden Institute of Technology"", ""screening_status"": ""historical_school_candidate_not_resolved_program_tracks"", ""source_publication_date"": ""2025-07"", ""source_school_year"": ""2024-25"", ""source_sha256"": ""f221b2d3266ef3aecbfc6ccc9bdbd49a9cb75196778f9f7733d4b049cdd75215"", ""source_title"": ""CDE List of Schools Offering Multilingual Programs 2024–25"", ""source_url"": ""https://www.cde.ca.gov/sp/ml/documents/mlprograms2425.xlsx"", ""state"": ""CA""}",2024-25,2024-25,not_reported,,metadata_only,source_record,source-8a5ada9f396d51a69d94124b6bb65545,30666706061741,source-693a6f43d64c5fb2b704b49f31b551a3,"Historical school lead only. No language track, K schedule, structure or current program identity is created; transitional-only rows remain screening evidence.",2024-25 school-category listing; published 2025-07
+claim-58db336e336957139c189f46518234d4,school,M6-NY-S-1be5994fe931,hand_coded_review,"{
+  ""batch_id"": ""326c9141-1aab-4f26-a6b2-d90588322674"",
+  ""changes"": {
+    ""delivery_structure"": {
+      ""site_ids"": [
+        ""site-76c6d85606f75aa3b344301e48ade7f2""
+      ],
+      ""value"": ""strand""
+    }
+  },
+  ""coded_at"": ""2026-12-27T13:14:06.679199+00:00"",
+  ""coding_method"": ""researcher_interpretation"",
+  ""disposition"": ""coded"",
+  ""entry_method"": ""hand_coded"",
+  ""evidence_url"": ""https://www.nycenet.edu/documents/oaosi/cep/2025-26/cep_X463.pdf#page=141"",
+  ""github_actor"": ""bklawrence"",
+  ""grade_scope"": ""elementary"",
+  ""hand_coded"": true,
+  ""issue_number"": 332,
+  ""issue_url"": ""https://github.com/bklawrence/dual-language-outcomes/issues/332"",
+  ""notes"": ""NYCPS June 2025–26 K-5 Average, DBN 12X463, worksheet rows 3500–3509. Grade: planned bilingual classes (all programs, including TBE) / reported classes summed across program types: K: 1/2, 1: 1/2, 2: 1/2, 3: 1/2, 4: 1/2. More sections than planned bilingual classes supports strand. Plans can differ from actual enrollment. https://infohub.nyced.org/docs/default-source/default-document-library/june-2025-26-class-size---school.xlsx"",
+  ""received_at"": ""2026-12-27T13:19:15.996515+00:00"",
+  ""reference_year"": ""2025-26"",
+  ""review_id"": ""78d0402c-833e-4572-8555-652fb4bc060c"",
+  ""reviewer"": ""ChatGPT (AI-assisted research)"",
+  ""school_id"": ""M6-NY-S-1be5994fe931"",
+  ""school_name"": ""Urban Scholars Community School"",
+  ""selected_site_id"": ""site-76c6d85606f75aa3b344301e48ade7f2"",
+  ""source_locator"": ""12X463, 2025–26 CEP, Language Allocation Policy Part II, bilingual classroom counts p. 141"",
+  ""source_quote"": """",
+  ""source_school_year"": ""2025-26"",
+  ""submitted_at"": ""2026-12-27T13:19:05Z"",
+  ""supersedes_review_id"": null
+}
+",2025-26,2025-26,not_reported,,metadata_only,researcher_hand_coding,source-96eac4db55a256e9beb7178c4b42dac8,78d0402c-833e-4572-8555-652fb4bc060c,,"Human-authored coding. Reference year, source year, reviewer, authenticated author, evidence URL, notes and inference status are separate.",
 claim-58dc085ef7435da1bff8c672b9ee77b0,program,program_candidate-4b3e7c48e06e50cca08adcf7681aab17,TAPR_reporting_category,one_way,2023-24,2023-24,not_reported,,provisional,source_record,source-e125597b05015146845b99314f2d0771,070903101:2023-24:one_way|language_track_01:category,,"Reporting-category association, not independent proof that this campus hosted that instructional model.",
 claim-58e0ec31a9455ab48357fef542ee0ce0,program,program_candidate-d5026efb558a5ad993fb3cf58116fe19,reviewed_record_reference_scope,"{
   ""earliest_reviewed_selection_year"": ""2025-26"",
@@ -76946,6 +77264,41 @@ claim-5a360e81c97e518a9cdc237f538ba03f,program,program_candidate-023ddcd6394d569
 claim-5a37524abb825af4ab823df9037f8427,school,OR-S411317000058,elementary_audit_school_grade_context,"{""fips"": 41, ""highest_grade_offered"": 12, ""lea_name"": ""West Linn-Wilsonville SD 3J"", ""lowest_grade_offered"": 9, ""match_method"": ""existing_nces_id"", ""ncessch"": ""411317000058"", ""school_level"": 3, ""school_name"": ""West Linn High School"", ""school_status"": 1, ""seasch"": ""00000000001922-00000000000000000051"", ""snapshot_path"": ""data/raw/elementary_audit_2026_11_04/ccd_2024_or.json"", ""state_leaid"": ""OR-00000000001922"", ""year"": 2024}",2024-25,2024-25,not_reported,,documented,source_record,source-4c8f5c7a692951d5aecf3fb5cbf27bdd,ncessch=411317000058,,Dated school-grade context only. Match method: existing_nces_id. No new official identity crosswalk or DL programme confirmation inferred.,
 claim-5a3a6eff6d605798b855cf4612ab07c8,school,TX-S084910112,allocation_followup_model,"{""campus_ids"": [""084910112""], ""decision_id"": ""TX52_CLEAR_CREEK_LANDOLT"", ""district"": ""CLEAR CREEK ISD"", ""district_id"": ""084910"", ""evidence_period_raw"": ""undated public programme description; captured 2026-11-05"", ""evidence_scope"": ""campus_documented"", ""grade_scope"": ""K-5 two-way programme; entry model"", ""model_label"": ""80/20"", ""percentage_basis"": ""Published instructional allocation model; language ordering and grade scope only as stated in the source"", ""rationale"": ""Campus-specific Landolt brochure states its instructional model separately from its half/half student composition. Later-grade content language assignments do not give a complete numerical progression."", ""school_year"": null, ""source_keys"": [""tx_detail_084910_5922ab88""], ""source_locator"": ""Programme description: Dual Language Program follows an 80/20"", ""source_quote"": ""ng: speakers and 1/2 native English speakers. language assessment, participating in an orienta- The Dual Language Program follows an 80/20 tion, and interviewing with the Landolt staff. \uf04eCommit to their child participating in the model, as illustrated below: Students whose parents sign the Dual Language Dual Language Program through the end of Compact Commitment and whose oral language fifth grade Grade Literacy Math, Science, skills are adequate to participate in the Dual Lan- Grado (Reading,"", ""status"": ""accepted""}",,,not_reported,,documented,source_record,source-9342d0fa44e0502689cc2e1dd42d1c21,TX52_CLEAR_CREEK_LANDOLT,,Model information at its stated evidence scope; no instructional-language pair or cohort allocation invented.,undated public programme description; captured 2026-11-05
 claim-5a3a8521aed256adbdba074362d78718,program,SE-FL-P-e21a7289713e,source_structural_observation,"{""delivery"": ""unknown"", ""grade"": ""K-5"", ""label"": null, ""language_role"": ""instruction_language"", ""languages"": [""Spanish"", ""English""], ""locator"": ""Eastbrook Elementary School / Spanish immersion"", ""notes"": ""Official eight-school academic dual-language list, revised August 2022, remains linked from current district programme page. No closure indication in checked sources; numerical allocation not supplied."", ""period"": ""August 2022 brochure; undated current district page retrieved 2026-11-05"", ""population"": ""unknown"", ""source"": ""se_fl_seminole_brochure"", ""verification"": ""documented""}",,,not_reported,,documented,source_record,source-4c64c466795852d8bac958104b2b0ae3,SE-FL-P-e21a7289713e:observation:0; Eastbrook Elementary School / Spanish immersion,source-48b8dd722790582e83c3e190352911a2,"Raw composite cells, language/model caveats and differing grade scopes are retained; not every listed language is an immersion track.",August 2022 brochure; undated current district page retrieved 2026-11-05
+claim-5a3aeb50ac3b550c953d9e5344bafea2,school,M6-NY-S-110ad3991026,hand_coded_review,"{
+  ""batch_id"": ""326c9141-1aab-4f26-a6b2-d90588322674"",
+  ""changes"": {
+    ""delivery_structure"": {
+      ""site_ids"": [
+        ""site-877104238f0c573b844fb847e71a63d8""
+      ],
+      ""value"": ""strand""
+    }
+  },
+  ""coded_at"": ""2026-12-27T13:14:06.599238+00:00"",
+  ""coding_method"": ""researcher_interpretation"",
+  ""disposition"": ""coded"",
+  ""entry_method"": ""hand_coded"",
+  ""evidence_url"": ""https://www.nycenet.edu/documents/oaosi/cep/2025-26/cep_K939.pdf#page=132"",
+  ""github_actor"": ""bklawrence"",
+  ""grade_scope"": ""elementary"",
+  ""hand_coded"": true,
+  ""issue_number"": 332,
+  ""issue_url"": ""https://github.com/bklawrence/dual-language-outcomes/issues/332"",
+  ""notes"": ""NYCPS June 2025–26 K-5 Average, DBN 20K939, worksheet rows 5566–5574. Grade: planned bilingual classes (all programs, including TBE) / reported classes summed across program types: K: 1/3, 1: 1/3, 2: 1/3, 3: 1/3, 4: 1/3. More sections than planned bilingual classes supports strand. Plans can differ from actual enrollment. https://infohub.nyced.org/docs/default-source/default-document-library/june-2025-26-class-size---school.xlsx"",
+  ""received_at"": ""2026-12-27T13:19:15.996515+00:00"",
+  ""reference_year"": ""2025-26"",
+  ""review_id"": ""45e34a48-d595-46a7-a948-e533b135b7e1"",
+  ""reviewer"": ""ChatGPT (AI-assisted research)"",
+  ""school_id"": ""M6-NY-S-110ad3991026"",
+  ""school_name"": ""Sunset School of Cultural Learning"",
+  ""selected_site_id"": ""site-877104238f0c573b844fb847e71a63d8"",
+  ""source_locator"": ""20K939, 2025–26 CEP, Language Allocation Policy Part II, bilingual classroom counts p. 132"",
+  ""source_quote"": """",
+  ""source_school_year"": ""2025-26"",
+  ""submitted_at"": ""2026-12-27T13:19:05Z"",
+  ""supersedes_review_id"": null
+}
+",2025-26,2025-26,not_reported,,metadata_only,researcher_hand_coding,source-96eac4db55a256e9beb7178c4b42dac8,45e34a48-d595-46a7-a948-e533b135b7e1,,"Human-authored coding. Reference year, source year, reviewer, authenticated author, evidence URL, notes and inference status are separate.",
 claim-5a3cf695a4995cdbba4bb9572ff41025,program,M6-NY-P-a5a7dc6d0a62,source_structural_observation,"{""delivery"": ""unknown"", ""grade"": ""early childhood school; K scope requires school-grade context"", ""label"": null, ""language_role"": ""instruction_language"", ""languages"": [""Spanish"", ""English""], ""locator"": ""P.S. 319 / Spanish immersion"", ""notes"": ""Official NYC 2025–26 DLBE school-language strand. General education and special education service-model cells are preserved as source observations within this strand, not counted as independent language programmes. Chinese is retained without assuming Mandarin. No numerical allocation, directionality or strand/whole-school type is inferred from directory membership. English in an ASL programme may be written English; no spoken-English requirement inferred."", ""period"": ""2025-26"", ""population"": ""unknown"", ""raw"": {""Borough"": ""Brooklyn"", ""District"": ""14"", ""General/Special Education"": ""General Education"", ""Language"": ""Spanish"", ""Language (Translated)"": ""Español"", ""Program"": ""Dual Language Bilingual Education"", ""School"": ""14K319"", ""School Address"": ""360 KEAP STREET, BROOKLYN, NY, 11211"", ""School Category"": ""Early Childhood"", ""School Name"": ""P.S. 319"", ""Special Education Model"": ""Not Applicable""}, ""source"": ""m6_nyc_csv25"", ""verification"": ""documented""}",2025-26,2025-26,not_reported,,documented,source_record,source-f5dddc2159d551228a7492ce6d5f0509,M6-NY-P-a5a7dc6d0a62:observation:0; P.S. 319 / Spanish immersion,source-6fbbca273fbb5d5ab213e9a0fd795aaa,"Raw composite cells, language/model caveats and differing grade scopes are retained; not every listed language is an immersion track.",2025-26
 claim-5a3d40632b9b57fc9321dfb5f57401a6,program,CA-P-59ec5df8e513,district_id,1964733,2024-25,2024-25,not_reported,,documented,source_record,source-8a5ada9f396d51a69d94124b6bb65545,CA-P-59ec5df8e513-25-E-9,source-6ec4360156295981bb8407b21f1e6fb3,"{""classification"": ""official_historical_identifier_crosswalk"", ""conflicting_or_unresolved"": """", ""excerpt_or_paraphrase"": ""CDE 2024–25 row: Los Angeles Unified; Ambler Avenue Elementary; grade span K-5; CDS 19647336015754. Unique normalized name/district match preserving middle/high school labels."", ""source_date"": ""2025-07""}",2024-25
 claim-5a3f0558130f5a7c9413713f6f964f96,program,SE-FL-P-398b87db31a2,source_structural_observation,"{""delivery"": ""strand"", ""grade"": ""9-12"", ""label"": null, ""language_role"": ""instruction_language"", ""languages"": [""French"", ""English""], ""locator"": ""International Studies Preparatory Academy / French immersion"", ""notes"": ""BISO schoolwide academic content uses 60% English/40% partner language. International Studies is an extended-day academic-content option. Shared campus/language evidence is linked, not counted again as a second school."", ""period"": ""undated public programme page; retrieved 2026-11-05"", ""population"": ""unknown"", ""source"": ""se_fl_is_list"", ""verification"": ""documented""}",,,not_reported,,documented,source_record,source-84911b198d335129bf247cb214ed26fb,SE-FL-P-398b87db31a2:observation:0; International Studies Preparatory Academy / French immersion,source-48b8dd722790582e83c3e190352911a2,"Raw composite cells, language/model caveats and differing grade scopes are retained; not every listed language is an immersion track.",undated public programme page; retrieved 2026-11-05
@@ -93606,6 +93959,41 @@ claim-6cd065be027957f58be281315ff48936,program,program_candidate-cfa60da2b8cf50f
   ""variable"": ""instruction_languages""
 }
 ",2025-26,2025-26,not_reported,,metadata_only,researcher_hand_coding,source-bf6c39b5d99e59e596b2adaa297a1bbe,fdf516a6-d9ef-4859-a15a-e3ef83db2edc:site_candidate-a0cfa8f0cf7d5e4586a6239acefa8d90:instruction_languages:selection,,HAND-CODED by ChatGPT (AI-assisted research). Review fdf516a6-d9ef-4859-a15a-e3ef83db2edc. Evidence: https://docs.google.com/forms/d/e/1FAIpQLSdokac5ZS_Fu-ZlE-RSLQataJ8yuXCQfZoTcFv03FvD0cBCmQ/viewform. Reviewed grades: K-5. Full notes and quotation retained in the hand_coded_review claim and source journal.,
+claim-6cd1fe87dbc4525cbbcdbcc111b2d40e,school,M6-NY-S-04effc9091c9,hand_coded_review,"{
+  ""batch_id"": ""326c9141-1aab-4f26-a6b2-d90588322674"",
+  ""changes"": {
+    ""delivery_structure"": {
+      ""site_ids"": [
+        ""site-b3c9ff4f222255ecb6946cdc49746a00""
+      ],
+      ""value"": ""strand""
+    }
+  },
+  ""coded_at"": ""2026-12-27T13:14:06.538066+00:00"",
+  ""coding_method"": ""researcher_interpretation"",
+  ""disposition"": ""coded"",
+  ""entry_method"": ""hand_coded"",
+  ""evidence_url"": ""https://www.nycenet.edu/documents/oaosi/cep/2025-26/cep_K040.pdf#page=142"",
+  ""github_actor"": ""bklawrence"",
+  ""grade_scope"": ""elementary"",
+  ""hand_coded"": true,
+  ""issue_number"": 332,
+  ""issue_url"": ""https://github.com/bklawrence/dual-language-outcomes/issues/332"",
+  ""notes"": ""NYCPS June 2025–26 K-5 Average, DBN 16K040, worksheet rows 4322–4326. Grade: planned bilingual classes (all programs, including TBE) / reported classes summed across program types: K: 1/4, 1: 1/3, 2: 1/3, 3: 1/3. More sections than planned bilingual classes supports strand. Plans can differ from actual enrollment. https://infohub.nyced.org/docs/default-source/default-document-library/june-2025-26-class-size---school.xlsx"",
+  ""received_at"": ""2026-12-27T13:19:15.996515+00:00"",
+  ""reference_year"": ""2025-26"",
+  ""review_id"": ""37ab4d8a-aafa-4785-a2e2-1a1cb8ff5281"",
+  ""reviewer"": ""ChatGPT (AI-assisted research)"",
+  ""school_id"": ""M6-NY-S-04effc9091c9"",
+  ""school_name"": ""P.S. 040 George W. Carver"",
+  ""selected_site_id"": ""site-b3c9ff4f222255ecb6946cdc49746a00"",
+  ""source_locator"": ""16K040, 2025–26 CEP, Language Allocation Policy Part II, bilingual classroom counts p. 142"",
+  ""source_quote"": """",
+  ""source_school_year"": ""2025-26"",
+  ""submitted_at"": ""2026-12-27T13:19:05Z"",
+  ""supersedes_review_id"": null
+}
+",2025-26,2025-26,not_reported,,metadata_only,researcher_hand_coding,source-96eac4db55a256e9beb7178c4b42dac8,37ab4d8a-aafa-4785-a2e2-1a1cb8ff5281,,"Human-authored coding. Reference year, source year, reviewer, authenticated author, evidence URL, notes and inference status are separate.",
 claim-6cd20a3cbc7c51d7bf232b0f5628ff54,program,CA-P-396d8b736795,program_type,two_way,,,not_reported,,documented,source_record,source-c5fcd698e1c2504f88c1d7cd34b1aa9c,CA-P-396d8b736795-25-E-6,source-6ec4360156295981bb8407b21f1e6fb3,"{""classification"": ""undated_official_district_explicit_campus"", ""conflicting_or_unresolved"": """", ""excerpt_or_paraphrase"": ""LAUSD public Dual Language Schools Online Directory row(s) rechce74llYkSLW4U: school White MS; program Spanish Dual Language Two-Way Immersion Program; Elementary Model N/A; source grade span 6-8; campus configuration MS."", ""source_date"": """"}",
 claim-6cd248d07293559e9fa39ad89c9f5444,program,M6-NY-P-5262025b79c1,reviewed_reference_year_assessment,"{""eligibility"": ""documented_public_academic_immersion"", ""funding"": ""public_district_programme"", ""locator"": ""P.S. 112 Lefferts Park / Italian immersion"", ""method"": ""dated_city_operator_dlbe_roster"", ""notes"": ""Official NYC 2025–26 DLBE school-language strand. General education and special education service-model cells are preserved as source observations within this strand, not counted as independent language programmes. Chinese is retained without assuming Mandarin. No numerical allocation, directionality or strand/whole-school type is inferred from directory membership. English in an ASL programme may be written English; no spoken-English requirement inferred."", ""period"": ""2025-26"", ""scope"": ""academic_content_immersion"", ""source"": ""m6_nyc_csv25"", ""status"": ""confirmed_2025_26"", ""year"": ""2025-26""}",2025-26,2025-26,not_reported,,metadata_only,source_record,source-6fbbca273fbb5d5ab213e9a0fd795aaa,M6-NY-P-5262025b79c1:reference,,,2025-26 research assessment; evidence periods remain separate
 claim-6cd34a47fc3654aa8683041fed7cf20c,program,CA-P-1a99708f7354,continuity_review,"{""finding"": ""District-wide and language-specific searches identified no ending of the curated elementary tracks. Generic closure proposals do not establish a specific track ended. The master plan permits secondary language-only pathways; those require separate eligibility checks."", ""limitations"": ""District-level and selected campus searches; not an exhaustive archive review."", ""outcome"": ""no_end_indication_found"", ""program_ids"": ""CA-P-dc688948b2b0 | CA-P-9129c13cdf45 | CA-P-5c3c32990f52 | CA-P-fa9533506b26 | CA-P-3e92c09d4625 | CA-P-8e4a336ad418 | CA-P-5368ba6580e0 | CA-P-1a99708f7354 | CA-P-3b0d5c2e0a9a | CA-P-85188a27bdb9 | CA-P-7322da335f18 | CA-P-caa4a29dab3e | CA-P-785dad1cc0ca | CA-P-c783a4e8dba3 | CA-P-e62107a175c3 | CA-P-03a70ddabbaf | CA-P-85696722c594 | CA-P-caab10a625d9 | CA-P-057670ec311c | CA-P-26ee08873be9 | CA-P-2b5cabb5e8b0 | CA-P-3b734e5f5f89 | CA-P-0a743f638e1c | CA-P-c4edbe5a5559 | CA-P-80378ab336dd | CA-P-0b93a6f6ac32 | CA-P-4e9fbf5af0a7 | CA-P-a2b6ad487aa8 | CA-P-6234f1c148a7 | CA-P-379507e6de16 | CA-P-fafbeaf66e2a | CA-P-3772c2f51afe | CA-P-971eefcbd61e | CA-P-efe33b4524b4 | CA-P-e8cec9fecfea | CA-P-6daa13774acd | CA-P-2b612fc1a791 | CA-P-12dee67a0e60 | CA-P-631882f08f56 | CA-P-c28a9633cce9 | CA-P-5305c28719c2 | CA-P-023cf8324ce9 | CA-P-2a452104f20a | CA-P-8d00786c22b2 | CA-P-d9b3d109d038 | CA-P-8c843d6c9a8e | CA-P-ba82cbd7ed5d | CA-P-61f3eed1b345 | CA-P-8cd8a6d712f7 | CA-P-6cf1e6b7bb73 | CA-P-bdcfa446a9b0 | CA-P-30d033c2e8fb | CA-P-b73c837d0ca4 | CA-P-6737ed8bb981 | CA-P-fa0d22861bea | CA-P-3403f33964d9 | CA-P-4bff533476fd | CA-P-5e6d6fe93d2d | CA-P-d359f045f947 | CA-P-f2d77483e220 | CA-P-f0b7994e31d0 | CA-P-f959deda28e3 | CA-P-179ff81c6a85 | CA-P-bd3e73185f3e | CA-P-b61bba8c2365 | CA-P-3f8ddad4ce33 | CA-P-a93dc48c6c8f | CA-P-78fff2d4bca4 | CA-P-a9619b099f63 | CA-P-c4c028a70354 | CA-P-f2df40411e61 | CA-P-6b28f684b876 | CA-P-8130ce6ab380 | CA-P-e7e5abea56c6 | CA-P-e9280e9e404a | CA-P-6d326884c38e | CA-P-b2692ca82f80 | CA-P-67a6e203f714 | CA-P-e7c52e140ccb | CA-P-7f62258be3a6 | CA-P-eda6d048dc96 | CA-P-c1a8119156eb | CA-P-5e018086124e | CA-P-ec6b0b6ee74e | CA-P-44f3a2851121 | CA-P-d9c2317a6f0c | CA-P-54f31f6162b2 | CA-P-73a8e73bbe98 | CA-P-8e92792805e0 | CA-P-0a2b963b2b82 | CA-P-8b3b262adb30 | CA-P-4cae0766feb9 | CA-P-1812f23d8a0a | CA-P-8016119400be | CA-P-4582634e7388 | CA-P-fd00f62d7c43 | CA-P-457ea5551409 | CA-P-4b832bb5ff0a | CA-P-0992a48c816e | CA-P-6800df255df6 | CA-P-77eeb77eea6a | CA-P-cc43a4e4e433 | CA-P-462ea3e2a060 | CA-P-2887c9badaff | CA-P-fd0376fca027 | CA-P-258ee7219314 | CA-P-61c1b596323d | CA-P-dcdf9edd4fb1 | CA-P-f6d16a174b57 | CA-P-6c3f1d58510d | CA-P-109f4d792efb | CA-P-d1435a6cfc0b | CA-P-8e15db1fde2e | CA-P-df1416c63e81 | CA-P-9c232d471ea8 | CA-P-a1caf8f02fb5 | CA-P-a0f0dcd18642 | CA-P-6b50338236a1 | CA-P-615bb3a11093 | CA-P-10ceee5d76bd | CA-P-aa8445503c51 | CA-P-23ec071462f1 | CA-P-7e8d2acdaaa6 | CA-P-690af7366226 | CA-P-911e42354d77 | CA-P-01703ad36bf7 | CA-P-e3a7686efb1d | CA-P-45f866b246d4 | CA-P-f079466fa640 | CA-P-8a4ec3b3bbe7 | CA-P-0e3bf0484c0f | CA-P-ad84e89771d0 | CA-P-4613a1d886a9 | CA-P-db094b65af0f | CA-P-03b55e87fb9e | CA-P-27d8e1d08af7 | CA-P-00d655cfc0d5 | CA-P-632e5fb18844 | CA-P-b7bde0923d43 | CA-P-b326614467b2 | CA-P-31c4a9f2d3bd | CA-P-bca8f4a7e327 | CA-P-9a001771bad8 | CA-P-38ae1187cd3c | CA-P-7377f33164bd | CA-P-6ea0903e79d2 | CA-P-59ec5df8e513 | CA-P-8a3cacdf2b7e | CA-P-02d11d3dab1d | CA-P-85a5bc0d7190 | CA-P-38c840fc7e1a | CA-P-84805b0ad4cd | CA-P-6236294744a0 | CA-P-2627d774a3c6 | CA-P-01903d565dd1 | CA-P-a085d2a44b07 | CA-P-960bd128182f | CA-P-06c9d3861056 | CA-P-157aeba3fd0d | CA-P-7adeff2b6b43 | CA-P-a6410048b369 | CA-P-7c7d28e47b34 | CA-P-a1b6a649b4aa | CA-P-c510cca13381 | CA-P-c185344ac0c5 | CA-P-3876a1db951f | CA-P-8934fffe6c86 | CA-P-d8732a859f9a | CA-P-d394c36e6adf | CA-P-b444ff8d205d | CA-P-89851be3ff90 | CA-P-e7ffdca42333 | CA-P-6c8595aa5f21 | CA-P-396d8b736795 | CA-P-e21a817e3223 | CA-P-3a4b6352a9d8 | CA-P-329b9f714434 | CA-P-e6ebf65df250 | CA-P-81cc6cd9e6fd | CA-P-f233d1c5fe80 | CA-P-a1e6a7f7af62 | CA-P-261041c7fa5b | CA-P-99bfcb4bc06e | CA-P-54831f92641a | CA-P-ca3163655bbf | CA-P-bad712fd3fcd | CA-P-3195883ece01 | CA-P-4587a2d5778d | CA-P-437d720a50b3 | CA-P-d7d7f91aeb5b | CA-P-1f48aa5702ca | CA-P-a6d8210fbaa9 | CA-P-1405787b6cd8 | CA-P-42341bc4d726 | CA-P-9389919b62cc | CA-P-2ccd7424de16 | CA-P-491ffe09a32c | CA-P-e50662a38e3c | CA-P-8be5e810cd63 | CA-P-807f36c2070c | CA-P-f72574cec793 | CA-P-47fa335f0c9e | CA-P-e66ad7b75e50 | CA-P-dc0aaf67ee65 | CA-P-f0e0af87e0f2 | CA-P-b483cb579cc7 | CA-P-f1e8230dc8b7 | CA-P-47fe794b031f | CA-P-416c3078db4e"", ""query_count"": ""8"", ""review_id"": ""CA-LAUSD"", ""reviewed_at_utc"": ""2026-11-04T13:01:47.325509+00:00"", ""reviewed_source_urls"": ""https://mmed.lausd.org/apps/pages/index.jsp?uREC_ID=4411232&type=d&pREC_ID=2642668 | https://cdnm.heyzine.com/files/uploaded/5eda0797b7c5e96c56e2ea4de956709765608963-9.pdf | https://venicehs.lausd.org/apps/pages/index.jsp?uREC_ID=4372636&type=d&pREC_ID=2574428 | https://elizabethlc.lausd.org/apps/pages/index.jsp?uREC_ID=3823822&type=d&pREC_ID=2463589"", ""search_queries"": ""LAUSD dual language immersion program discontinued closed 2025 | LAUSD Spanish dual language program closed discontinued 2025 | LAUSD Korean dual language immersion discontinued closed 2025 | LAUSD Mandarin dual language program closed moved 2025 | LAUSD French dual language program ended closed 2025 | LAUSD Armenian dual language immersion ended closed 2025 | LAUSD Japanese dual language immersion ended closed 2025 | LAUSD Arabic dual language immersion ended closed 2025"", ""search_urls"": ""https://search.yahoo.com/search?p=LAUSD+dual+language+immersion+program+discontinued+closed+2025 | https://search.yahoo.com/search?p=LAUSD+Spanish+dual+language+program+closed+discontinued+2025 | https://search.yahoo.com/search?p=LAUSD+Korean+dual+language+immersion+discontinued+closed+2025 | https://search.yahoo.com/search?p=LAUSD+Mandarin+dual+language+program+closed+moved+2025 | https://search.yahoo.com/search?p=LAUSD+French+dual+language+program+ended+closed+2025 | https://search.yahoo.com/search?p=LAUSD+Armenian+dual+language+immersion+ended+closed+2025 | https://search.yahoo.com/search?p=LAUSD+Japanese+dual+language+immersion+ended+closed+2025 | https://search.yahoo.com/search?p=LAUSD+Arabic+dual+language+immersion+ended+closed+2025"", ""usable_query_count"": ""8""}",2025-26,2025-26,not_reported,,continuity_review,continuity_review,source-01cd66029f4a5271bc5c1cb3d638fc50,CA-LAUSD:CA-P-1a99708f7354,,"Bounded documented change/closure review; search snippets are discovery records, not attribute proof.",2025-26 assessment; reviewed_at=2026-11-04T13:01:47.325509+00:00
@@ -95928,6 +96316,41 @@ claim-70551e08959358fa96d9828dfc53a86c,program,program_candidate-14eca288e657582
 claim-7059c38e3c9359d3a98c5e0ced8ce357,school,TX-S199901111,elementary_audit_school_grade_context,"{""fips"": 48, ""highest_grade_offered"": 6, ""lea_name"": ""ROCKWALL ISD"", ""lowest_grade_offered"": -1, ""match_method"": ""exact_state_school_id"", ""ncessch"": ""483765011001"", ""school_level"": 1, ""school_name"": ""OUIDA SPRINGER"", ""school_status"": 1, ""seasch"": ""199901-199901111"", ""snapshot_path"": ""data/raw/elementary_audit_2026_11_04/ccd_2024_tx.json"", ""state_leaid"": ""TX-199901"", ""year"": 2024}",2024-25,2024-25,not_reported,,documented,source_record,source-02971d0ea56655cdbfe90cb0b7289f10,ncessch=483765011001,,Dated school-grade context only. Match method: exact_state_school_id. No new official identity crosswalk or DL programme confirmation inferred.,
 claim-7059ea4ea4b5591da5f316aadd069602,program,program_candidate-0676d62cd67a51e7a9df26e53a107705,TAPR_reporting_category,two_way,2023-24,2023-24,not_reported,,provisional,source_record,source-e125597b05015146845b99314f2d0771,057910131:2023-24:two_way|language_track_01:category,,"Reporting-category association, not independent proof that this campus hosted that instructional model.",
 claim-705b08458dbc54bab3005b8385d9c51e,school,OR-S411082001444,elementary_audit_school_grade_context,"{""fips"": 41, ""highest_grade_offered"": 5, ""lea_name"": ""Salem-Keizer SD 24J"", ""lowest_grade_offered"": 0, ""match_method"": ""existing_nces_id"", ""ncessch"": ""411082001444"", ""school_level"": 1, ""school_name"": ""Hallman Elementary School"", ""school_status"": 1, ""seasch"": ""00000000002142-00000000000000003377"", ""snapshot_path"": ""data/raw/elementary_audit_2026_11_04/ccd_2024_or.json"", ""state_leaid"": ""OR-00000000002142"", ""year"": 2024}",2024-25,2024-25,not_reported,,documented,source_record,source-4c8f5c7a692951d5aecf3fb5cbf27bdd,ncessch=411082001444,,Dated school-grade context only. Match method: existing_nces_id. No new official identity crosswalk or DL programme confirmation inferred.,
+claim-705f7858d8d656d7ada50b8d43ce589d,school,M6-NY-S-162678832daf,hand_coded_review,"{
+  ""batch_id"": ""326c9141-1aab-4f26-a6b2-d90588322674"",
+  ""changes"": {
+    ""delivery_structure"": {
+      ""site_ids"": [
+        ""site-cd3e80b99b035e428f930761c9ba5cce""
+      ],
+      ""value"": ""strand""
+    }
+  },
+  ""coded_at"": ""2026-12-27T13:14:06.651129+00:00"",
+  ""coding_method"": ""researcher_interpretation"",
+  ""disposition"": ""coded"",
+  ""entry_method"": ""hand_coded"",
+  ""evidence_url"": ""https://www.nycenet.edu/documents/oaosi/cep/2025-26/cep_Q330.pdf#page=139"",
+  ""github_actor"": ""bklawrence"",
+  ""grade_scope"": ""elementary"",
+  ""hand_coded"": true,
+  ""issue_number"": 332,
+  ""issue_url"": ""https://github.com/bklawrence/dual-language-outcomes/issues/332"",
+  ""notes"": ""The plan identifies a separate non-DL pathway alongside DL. NYCPS June 2025–26 K-5 Average, DBN 24Q330, worksheet rows 6880–6891. Grade: planned bilingual classes (all programs, including TBE) / reported classes summed across program types: K: 1.5/3, 1: 1.5/3, 2: 1.5/3, 3: 1/3, 4: 1/3, 5: 1/3. More sections than planned bilingual classes supports strand. Plans can differ from actual enrollment. https://infohub.nyced.org/docs/default-source/default-document-library/june-2025-26-class-size---school.xlsx"",
+  ""received_at"": ""2026-12-27T13:19:15.996515+00:00"",
+  ""reference_year"": ""2025-26"",
+  ""review_id"": ""2d549476-04ba-4777-b4ba-079591cc50e6"",
+  ""reviewer"": ""ChatGPT (AI-assisted research)"",
+  ""school_id"": ""M6-NY-S-162678832daf"",
+  ""school_name"": ""Helen M. Marshall School"",
+  ""selected_site_id"": ""site-cd3e80b99b035e428f930761c9ba5cce"",
+  ""source_locator"": ""24Q330, 2025–26 CEP, Language Allocation Policy Part II, bilingual classroom counts p. 129, narrative p. 139"",
+  ""source_quote"": ""Former ELLs who are not in the Dual Language Program"",
+  ""source_school_year"": ""2025-26"",
+  ""submitted_at"": ""2026-12-27T13:19:05Z"",
+  ""supersedes_review_id"": null
+}
+",2025-26,2025-26,not_reported,,metadata_only,researcher_hand_coding,source-96eac4db55a256e9beb7178c4b42dac8,2d549476-04ba-4777-b4ba-079591cc50e6,,"Human-authored coding. Reference year, source year, reviewer, authenticated author, evidence URL, notes and inference status are separate.",
 claim-705ffcf19a455f0998de0811e41fc714,school,TX-S108909101,elementary_audit_school_grade_context,"{""fips"": 48, ""highest_grade_offered"": 5, ""lea_name"": ""PHARR-SAN JUAN-ALAMO ISD"", ""lowest_grade_offered"": -1, ""match_method"": ""exact_state_school_id"", ""ncessch"": ""483486003909"", ""school_level"": 1, ""school_name"": ""JOHN MCKEEVER EL"", ""school_status"": 1, ""seasch"": ""108909-108909101"", ""snapshot_path"": ""data/raw/elementary_audit_2026_11_04/ccd_2024_tx.json"", ""state_leaid"": ""TX-108909"", ""year"": 2024}",2024-25,2024-25,not_reported,,documented,source_record,source-02971d0ea56655cdbfe90cb0b7289f10,ncessch=483486003909,,Dated school-grade context only. Match method: exact_state_school_id. No new official identity crosswalk or DL programme confirmation inferred.,
 claim-7060620151ba5c1c84450c67db9b5031,program,program_candidate-9815cd1a22025f71b779611dd87fd291,reviewed_record_reference_scope,"{
   ""earliest_reviewed_selection_year"": ""2023-24"",
@@ -100436,6 +100859,23 @@ claim-75ba2760b4a65d969fd09e8be03eeb3b,program,SE-NC-P-8383e61f0a2e,continuity_r
 claim-75bca753b5ca5ae6959f03941d9e2374,program,program_candidate-1a0af7af18b45397a6d71d2884309fb5,TAPR_reporting_category,one_way,2023-24,2023-24,not_reported,,provisional,source_record,source-e125597b05015146845b99314f2d0771,101910104:2023-24:one_way|language_track_01:category,,"Reporting-category association, not independent proof that this campus hosted that instructional model.",
 claim-75bde472ed2957dbb4dc74e2bacd0252,school,SE-FL-S-aa62c8a8d983,elementary_audit_school_grade_context,"{""highest_grade_offered"": 8, ""lowest_grade_offered"": 6, ""match_method"": ""exact_normalized_school_and_reviewed_district_alias"", ""ncessch"": ""120150003101"", ""snapshot_path"": ""data/raw/southeast_2026_11_05/se_ccd2024_FL.json"", ""source_lea_name"": ""PALM BEACH"", ""source_school_name"": ""OKEEHEELEE MIDDLE SCHOOL""}",2024-25,2024-25,not_reported,,documented,source_record,source-ee690a2c55eb549887d305af5b5e883c,ncessch=120150003101,,"Dated school grade/funding context only, matched by school and reviewed district-name alias. Does not establish programme operation, annual grade rollout, a durable NCES programme crosswalk or cohort exposure.",2024-25 NCES CCD school directory
 claim-75bfd30c3c5256e5b98b1acabb875da9,school,TX-S101917102,elementary_audit_school_grade_context,"{""fips"": 48, ""highest_grade_offered"": 4, ""lea_name"": ""PASADENA ISD"", ""lowest_grade_offered"": -1, ""match_method"": ""exact_state_school_id"", ""ncessch"": ""483432003822"", ""school_level"": 1, ""school_name"": ""FISHER EL"", ""school_status"": 1, ""seasch"": ""101917-101917102"", ""snapshot_path"": ""data/raw/elementary_audit_2026_11_04/ccd_2024_tx.json"", ""state_leaid"": ""TX-101917"", ""year"": 2024}",2024-25,2024-25,not_reported,,documented,source_record,source-02971d0ea56655cdbfe90cb0b7289f10,ncessch=483432003822,,Dated school-grade context only. Match method: exact_state_school_id. No new official identity crosswalk or DL programme confirmation inferred.,
+claim-75c1476b1e58580fbca296ad52278191,program,M6-NY-P-c9d065f81a12,hand_coded_structural_field_selection,"{
+  ""batch_record_index"": 8,
+  ""evidence_ids"": [
+    ""hand_coded_evidence-e4aedec193e05647a42121e81ff42fad""
+  ],
+  ""hand_coded"": true,
+  ""issue_number"": 332,
+  ""program_id"": ""M6-NY-P-c9d065f81a12"",
+  ""reason"": ""Hand-coded field selection by ChatGPT (AI-assisted research); researcher_interpretation. Review 12fe72a0-141e-43a5-bed4-f4a421851ed4"",
+  ""review_id"": ""12fe72a0-141e-43a5-bed4-f4a421851ed4"",
+  ""school_id"": ""M6-NY-S-17af19e9f276"",
+  ""selection_year"": ""2025-26"",
+  ""site_id"": ""site-fedb8c280a135ae68fec62a6da0e7f94"",
+  ""submitted_at"": ""2026-12-27T13:19:05Z"",
+  ""variable"": ""delivery_structure""
+}
+",2025-26,2025-26,not_reported,,metadata_only,researcher_hand_coding,source-96eac4db55a256e9beb7178c4b42dac8,12fe72a0-141e-43a5-bed4-f4a421851ed4:site-fedb8c280a135ae68fec62a6da0e7f94:delivery_structure:selection,,HAND-CODED by ChatGPT (AI-assisted research). Review 12fe72a0-141e-43a5-bed4-f4a421851ed4. Evidence: https://www.nycenet.edu/documents/oaosi/cep/2025-26/cep_Q398.pdf#page=137. Reviewed grades: elementary. Full notes and quotation retained in the hand_coded_review claim and source journal.,
 claim-75c6faa44bb75dacbac3741c04398d94,program,program_candidate-02f430278c0a5dfdb3c770ff1c27c24f,hand_coded_structural_field_selection,"{
   ""batch_record_index"": 9,
   ""evidence_ids"": [
@@ -134771,6 +135211,19 @@ claim-9c2a5da58f2d56d39f3060ef89c9b4e6,program,program_candidate-74b9b1a2868e5c5
 }
 ",2025-26,2025-26,not_reported,,metadata_only,researcher_hand_coding,source-6bb9d18b74675a16a4bfeab977ce0ed9,b8487a5d-9be0-4cc0-abe3-8e82fbeb6e65:site_candidate-e4ca959538c15340a869e3649dd913a2:instruction_languages:selection,,HAND-CODED by ChatGPT (AI-assisted research). Review b8487a5d-9be0-4cc0-abe3-8e82fbeb6e65. Evidence: https://resources.finalsite.net/images/v1706557043/ccisdnet/vjv0fcfensjstamisw4h/DualLanguageMeetingDates-English.pdf#page=1. Reviewed grades: K-5. Full notes and quotation retained in the hand_coded_review claim and source journal.,
 claim-9c2ae967b9245691912c77a800c8a162,program,CA-P-cc43a4e4e433,grade_span,K-4,,,not_reported,,documented,source_record,source-c5fcd698e1c2504f88c1d7cd34b1aa9c,CA-P-cc43a4e4e433-25-E-8,source-6ec4360156295981bb8407b21f1e6fb3,"{""classification"": ""undated_official_district_explicit_campus"", ""conflicting_or_unresolved"": """", ""excerpt_or_paraphrase"": ""LAUSD public Dual Language Schools Online Directory row(s) rec1yxjZ5I3QmgnVq: school Sunrise ES; program Spanish Dual Language Two-Way Immersion Program; Elementary Model 50/50; source grade span K-4; campus configuration ES."", ""source_date"": """"}",
+claim-9c2df6f6ce0b56f3af1c91d3fbac844b,program,M6-NY-P-556ec3d0cd98,reviewed_record_reference_scope,"{
+  ""earliest_reviewed_selection_year"": ""2025-26"",
+  ""evidence_ids"": [
+    ""hand_coded_evidence-47f049313a0d5ebea68d82d6d42608f4""
+  ],
+  ""evidence_table"": ""program_configurations"",
+  ""interpretation"": ""Reference-use bound, not a source date or a policy start date. The upper review bound does not establish a programme or policy end date."",
+  ""latest_reviewed_selection_year"": ""2025-26"",
+  ""program_id"": ""M6-NY-P-556ec3d0cd98"",
+  ""school_id"": ""M6-NY-S-0595254c0d7c"",
+  ""site_id"": ""site-e90e710749bd51c0906c75f4ffe9f2d4""
+}
+",2025-26,2025-26,not_reported,,metadata_only,reference_applicability_review,source-96eac4db55a256e9beb7178c4b42dac8,48e309c2-7376-473c-a29e-2f23ce64b4bc:site-e90e710749bd51c0906c75f4ffe9f2d4:delivery_structure:reference_scope,,The source observation retains its actual year/undated status. This review does not authorize use before the reviewed reference.,
 claim-9c2e00df493a555c9b82d939f88b9a9c,school,TX-S071902134,campus_grade_range_context,"{""ObjectID"": 3343, ""USER_District_Number"": ""'071902"", ""USER_Grade_Range"": ""'PK-05"", ""USER_School_Name"": ""PARK EL"", ""USER_School_Number"": ""'071902134""}",2024-25,2024-25,not_reported,,documented,source_record,source-ac779a10d9bc5a929ed71688f9a9aa6c,ObjectID=3343,,"Campus directory range only. A K-serving campus is an eligibility proxy, not proof of a kindergarten DL programme. The 2024–25 range is not assigned to the 2023–24 TAPR reporting group.",
 claim-9c2eebc437975197a0140c3c755004ed,program,program_candidate-cc996a5741585d6fbacb16ae5a625de9,language_pair,Spanish–English,,,not_reported,,district_policy_only,source_record,citation-1c79d806493451f28a9f6dbbb4e39066,057914131:2023-24:one_way|language_track_01,source-e125597b05015146845b99314f2d0771,Existing explicit Spanish label corroborated by a district instructional-language definition. This is not fresh campus/year confirmation.  Source scope: DISTRICT_POLICY_ONLY,
 claim-9c328810549254759fa17d065cabf441,program,program_candidate-9a6f96e069625db5a8305bb0999af67b,hand_coded_structural_field_selection,"{
@@ -140892,6 +141345,41 @@ claim-a368071d5d4c586cb6399f3e398f3ba6,school,CA-S-3fcd395176fe,hand_coded_revie
 claim-a368c4066c3b52538647ffeda6651f04,program,SC-LA-P-7963667ef13e,source_structural_observation,"{""delivery"": ""unknown"", ""grade"": ""PK-6; includes K"", ""label"": null, ""language_role"": ""instruction_language"", ""languages"": [""French""], ""locator"": ""Pierre Part Elementary School / French immersion"", ""notes"": ""Government CODOFIL map lists this French immersion provision. Exact source periods and programme-grade proxies remain separate from the 2025–26 operation review. English is not added from a target-only map cell. "", ""period"": ""undated public programme page; retrieved 2026-11-05"", ""population"": ""unknown"", ""source"": ""sc_la_map_2"", ""verification"": ""documented""}",,,not_reported,,documented,source_record,source-07670af7af505dc8965655a030b81a91,SC-LA-P-7963667ef13e:observation:0; Pierre Part Elementary School / French immersion,source-8f12ec35a52a5085b29f4bf604868be7,"Raw composite cells, language/model caveats and differing grade scopes are retained; not every listed language is an immersion track.",undated public programme page; retrieved 2026-11-05
 claim-a36b13c1061d5f51889d577fe0bcd487,program,CA-P-416c3078db4e,reviewed_inventory_snapshot,"{""allocation_applicability_2025_26"": ""undated_or_older_policy_not_independently_year_verified"", ""allocation_change_notes"": """", ""allocation_conflict_notes"": """", ""allocation_evidence_type"": ""published_model_designation"", ""allocation_source_url"": ""https://mmed.lausd.org/apps/pages/index.jsp?uREC_ID=4411232&type=d&pREC_ID=2642668"", ""change_findings"": """", ""confirmation_basis"": ""continuity_no_end_indication"", ""continuity_review_ids"": ""CA-LAUSD"", ""district_id"": """", ""district_name"": ""Los Angeles Unified School District"", ""evidence_level"": ""undated_official_district_explicit_campus"", ""grade_span"": ""K-5"", ""identifier_match_method"": """", ""inclusion_status"": ""documented_content_instruction"", ""instruction_languages"": ""Korean | English"", ""instructional_scope"": ""academic_content_immersion"", ""kindergarten_allocation"": ""50/50"", ""kindergarten_english_pct"": ""50"", ""kindergarten_language_shares_json"": ""{\""English\"": 50, \""Korean\"": 50}"", ""kindergarten_partner_language_pct"": ""50"", ""kindergarten_share_ranges_json"": """", ""later_allocation_evidence_year"": """", ""later_documented_kindergarten_allocation"": """", ""notes"": """", ""operating_evidence_school_year"": ""2025-26"", ""operating_status_2025_26"": ""confirmed_2025_26"", ""operation_source_url"": ""https://mmed.lausd.org/apps/pages/index.jsp?uREC_ID=4411232&type=d&pREC_ID=2642668"", ""partner_language"": ""Korean"", ""previous_inventory_notes"": ""Undated district-linked directory; source records were created in 2021 and grades may be stale. Start Year is not evidence of 2026–27 operation. Elementary Model is retained as a conventional starting-model designation, subject to explicit kindergarten-schedule override. Secondary entries require verification of sustained academic content beyond language electives. Structure classifies this distinct language track alongside another documented language track at the same school; it does not assert the existence of English-only classrooms or verify present-day grade spans."", ""previous_inventory_status_2026_27"": ""probable_current_unconfirmed"", ""previous_kindergarten_allocation"": ""50/50"", ""program_id"": ""CA-P-416c3078db4e"", ""program_name"": ""Korean Dual Language Two-Way Immersion Program"", ""program_name_is_working_label"": ""no"", ""program_type"": ""two_way"", ""public_funding_status"": ""public_school_or_public_charter"", ""published_model_label"": ""50/50"", ""reference_school_year"": ""2025-26"", ""school_id"": """", ""school_id_namespace"": """", ""school_name"": ""Wilton Pl. ES"", ""school_research_id"": ""CA-S-709851b48783"", ""school_structure"": ""strand"", ""source_row_ids"": ""recVLBEnGL8ERFXyy"", ""source_title"": ""Dual Language Schools Online Directory – Dual Language/Bilingual Programs Office – Multilingual Multicultural Education Department (MMED)"", ""source_url"": ""https://mmed.lausd.org/apps/pages/index.jsp?uREC_ID=4411232&type=d&pREC_ID=2642668"", ""source_year"": """", ""state"": ""CA"", ""structure_source_url"": ""https://mmed.lausd.org/apps/pages/index.jsp?uREC_ID=4411232&type=d&pREC_ID=2642668"", ""verification_status"": ""confirmed_2025_26_continuity_no_end_indication""}",,,not_reported,,metadata_only,source_record,source-2ab6fbabefd55523bb6bb2c086b51afe,CA-P-416c3078db4e,,,2025-26 reference review; attribute dates remain separate
 claim-a36d06446b6655779b09d28959edeaad,school,WA-S101280,related_language_program_screening,"{""instructionallanguage"": ""Spanish"", ""programdesign"": ""Heritage Language Program"", ""programdesigntype"": ""Heritage Language Program"", ""programmodel"": ""Extended Day""}",2023-24,2023-24,not_reported,,unverified,eligibility_requires_review,source-1ab7fbefe73754aa8f43aebc6c1b7cb7,rowid=1020,,Heritage/tribal categories retained for review. This is neither confirmation nor permanent exclusion of immersion eligibility.,
+claim-a36d68f0ccd453a0b4abaf9ffd2f741e,school,M6-NY-S-15355e72ce1f,hand_coded_review,"{
+  ""batch_id"": ""326c9141-1aab-4f26-a6b2-d90588322674"",
+  ""changes"": {
+    ""delivery_structure"": {
+      ""site_ids"": [
+        ""site-2cc02fb7f52052c2b6f6ab1b679e4b7e""
+      ],
+      ""value"": ""strand""
+    }
+  },
+  ""coded_at"": ""2026-12-27T13:14:06.615881+00:00"",
+  ""coding_method"": ""researcher_interpretation"",
+  ""disposition"": ""coded"",
+  ""entry_method"": ""hand_coded"",
+  ""evidence_url"": ""https://www.nycenet.edu/documents/oaosi/cep/2025-26/cep_Q329.pdf#page=141"",
+  ""github_actor"": ""bklawrence"",
+  ""grade_scope"": ""elementary"",
+  ""hand_coded"": true,
+  ""issue_number"": 332,
+  ""issue_url"": ""https://github.com/bklawrence/dual-language-outcomes/issues/332"",
+  ""notes"": ""NYCPS June 2025–26 K-5 Average, DBN 30Q329, worksheet rows 9240–9249. Grade: planned bilingual classes (all programs, including TBE) / reported classes summed across program types: K: 1/3, 1: 1/3, 2: 1/3, 3: 1/3, 4: 1/3. More sections than planned bilingual classes supports strand. Plans can differ from actual enrollment. https://infohub.nyced.org/docs/default-source/default-document-library/june-2025-26-class-size---school.xlsx"",
+  ""received_at"": ""2026-12-27T13:19:15.996515+00:00"",
+  ""reference_year"": ""2025-26"",
+  ""review_id"": ""ccf0df06-cdd7-45ca-aa86-0621768909c3"",
+  ""reviewer"": ""ChatGPT (AI-assisted research)"",
+  ""school_id"": ""M6-NY-S-15355e72ce1f"",
+  ""school_name"": ""East Elmhurst Community School"",
+  ""selected_site_id"": ""site-2cc02fb7f52052c2b6f6ab1b679e4b7e"",
+  ""source_locator"": ""30Q329, 2025–26 CEP, Language Allocation Policy Part II, bilingual classroom counts p. 141"",
+  ""source_quote"": """",
+  ""source_school_year"": ""2025-26"",
+  ""submitted_at"": ""2026-12-27T13:19:05Z"",
+  ""supersedes_review_id"": null
+}
+",2025-26,2025-26,not_reported,,metadata_only,researcher_hand_coding,source-96eac4db55a256e9beb7178c4b42dac8,ccf0df06-cdd7-45ca-aa86-0621768909c3,,"Human-authored coding. Reference year, source year, reviewer, authenticated author, evidence URL, notes and inference status are separate.",
 claim-a36dd6ca1d2e541fa3c15c9a471c604a,program,CA-P-d9c2317a6f0c,program_type,two_way,,,not_reported,,documented,source_record,source-c5fcd698e1c2504f88c1d7cd34b1aa9c,CA-P-d9c2317a6f0c-25-E-6,source-6ec4360156295981bb8407b21f1e6fb3,"{""classification"": ""undated_official_district_explicit_campus"", ""conflicting_or_unresolved"": """", ""excerpt_or_paraphrase"": ""LAUSD public Dual Language Schools Online Directory row(s) recLmTjT1pqQm53hn: school Ochard Academies 2C MS; program Spanish Dual Language Two-Way Immersion Program; Elementary Model N/A; source grade span 6; campus configuration MS."", ""source_date"": """"}",
 claim-a36fcf9d91135d9fa12466b22272fe38,program,NE5-MA-P-98cdb4cf82bf,continuity_review,"{""checked_source_types"": [""official programme/pathway page""], ""decision"": ""no_end_indication_in_checked_sources"", ""limitations"": ""Bounded source review. No claim to a complete district-board or news archive search; named source periods are not backdated."", ""program_ids"": [""NE5-MA-P-98cdb4cf82bf""], ""rationale"": ""Reference-year research assessment is distinct from the source date. Established programme sources and bounded change review supply no confirmed ending before the reference year in checked sources; later events remain separate. Not annual certification or statewide completeness."", ""reference_year"": ""2025-26"", ""review_date"": ""2026-11-06"", ""review_id"": ""NE5-MA-P-98cdb4cf82bf-CONTINUITY-2025-26"", ""source_keys"": [""ne5_ma_list""], ""state"": ""MA""}",2025-26,2025-26,not_reported,,continuity_review,continuity_review,source-e89f4d251b9b526aa440d17cf0eeacbb,NE5-MA-P-98cdb4cf82bf:NE5-MA-P-98cdb4cf82bf-CONTINUITY-2025-26,source-f0ccc42e47cf5a38b2032377a807757c,"User-authorized continuity assessment, not government certification or a newly observed annual configuration.",2025-26
 claim-a3706504f6655440a80d12a5343d7f51,program,SE-GA-P-70e7e09254ef,reviewed_record_reference_scope,"{
@@ -148239,6 +148727,19 @@ claim-ac72ccfd1ff6526ba86fec47ffb61bda,program,program_candidate-255d1c94721759d
 ",2025-26,2025-26,not_reported,,metadata_only,researcher_hand_coding,source-eb7779c9067352c39c29b1194d5f3b90,84cc43a7-e843-481d-b4be-1ab42530c381:site_candidate-c6d280b057085a7ea02d9ae0d39dc470:delivery_structure:selection,,HAND-CODED by bklawrence. Review 84cc43a7-e843-481d-b4be-1ab42530c381. Evidence: https://www.aliefisd.net/o/aisd/page/one-way-dual-language-program. Reviewed grades: . Full notes and quotation retained in the hand_coded_review claim and source journal.,
 claim-ac7335dc3a1553e18e5e6b70db63310e,program,SE-FL-P-6b48b3506061,reviewed_reference_year_assessment,"{""eligibility"": ""documented_public_academic_immersion"", ""funding"": ""public_district_programme"", ""locator"": ""Hollywood Hills Elementary School / Spanish immersion"", ""method"": ""dated_district_roster_and_programme_guide"", ""notes"": ""District 2025-26 guide identifies English-Spanish academic programme. It reports 1.5-2.5 daily target-language hours, not a single day percentage. Multiple roster versions remain separately sourced."", ""period"": ""2025-26"", ""scope"": ""academic_content_immersion"", ""source"": ""se_fl_broward25"", ""status"": ""confirmed_2025_26"", ""year"": ""2025-26""}",2025-26,2025-26,not_reported,,metadata_only,source_record,source-48b8dd722790582e83c3e190352911a2,SE-FL-P-6b48b3506061:reference,,,2025-26 research assessment; evidence periods remain separate
 claim-ac75b2fdc3155154b93646ca6e5554ca,school,WA-S100543,school_name,Jason Lee Middle School,2023-24,2023-24,not_reported,,documented,source_record,source-1ab7fbefe73754aa8f43aebc6c1b7cb7,rowid=1200:name,,,
+claim-ac7729a2a86b55e29d972e31bfd1f177,program,M6-NY-P-da4e99ed2780,reviewed_record_reference_scope,"{
+  ""earliest_reviewed_selection_year"": ""2025-26"",
+  ""evidence_ids"": [
+    ""hand_coded_evidence-8fd2470753b15df2af81c7586efce809""
+  ],
+  ""evidence_table"": ""program_configurations"",
+  ""interpretation"": ""Reference-use bound, not a source date or a policy start date. The upper review bound does not establish a programme or policy end date."",
+  ""latest_reviewed_selection_year"": ""2025-26"",
+  ""program_id"": ""M6-NY-P-da4e99ed2780"",
+  ""school_id"": ""M6-NY-S-162354188c14"",
+  ""site_id"": ""site-d2db397357c0530a824b986e83800b26""
+}
+",2025-26,2025-26,not_reported,,metadata_only,reference_applicability_review,source-96eac4db55a256e9beb7178c4b42dac8,f072b6b1-5ce2-49e8-a124-b05c7e9274a9:site-d2db397357c0530a824b986e83800b26:delivery_structure:reference_scope,,The source observation retains its actual year/undated status. This review does not authorize use before the reviewed reference.,
 claim-ac7a2aaca3a25bdc9f3c8c6fe493fc37,school,CA-S36676866101034,historical_CDE_school_screening,"{""district_id"": ""3667686"", ""district_name"": ""Colton Joint Unified"", ""grade_span_in_source"": ""K-6"", ""lip_offered_indicator_in_source"": ""Y"", ""notes"": ""School-level category indicators do not identify instructional languages, campus-specific kindergarten models, school structure, distinct language tracks, or current-year operation."", ""operating_status_2026_27"": ""historical_status_unknown"", ""reference_school_year"": ""2026-27"", ""reported_program_categories"": ""dual_language_immersion"", ""school_id"": ""36676866101034"", ""school_id_namespace"": ""CA_CDS"", ""school_name"": ""Alice Birney Elementary"", ""screening_status"": ""historical_school_candidate_not_resolved_program_tracks"", ""source_publication_date"": ""2025-07"", ""source_school_year"": ""2024-25"", ""source_sha256"": ""f221b2d3266ef3aecbfc6ccc9bdbd49a9cb75196778f9f7733d4b049cdd75215"", ""source_title"": ""CDE List of Schools Offering Multilingual Programs 2024–25"", ""source_url"": ""https://www.cde.ca.gov/sp/ml/documents/mlprograms2425.xlsx"", ""state"": ""CA""}",2024-25,2024-25,not_reported,,metadata_only,source_record,source-8a5ada9f396d51a69d94124b6bb65545,36676866101034,source-693a6f43d64c5fb2b704b49f31b551a3,"Historical school lead only. No language track, K schedule, structure or current program identity is created; transitional-only rows remain screening evidence.",2024-25 school-category listing; published 2025-07
 claim-ac7d5e86929b57cc83e3660f5c44daf0,school,TX-S015910125,hand_coded_review,"{
   ""batch_id"": ""628f27e2-f971-4d75-a19e-5e4730c7538a"",
@@ -154612,6 +155113,23 @@ claim-b3b89c3fdbf95c448c9b69a5f58c367e,program,NC-MN-P-bbdf212c2514,reviewed_ref
 claim-b3b96afe0a0650e593dc1f83527772bd,school,WA-S101271,school_name,Sylvester Middle School,2024-25,2024-25,not_reported,,documented,source_record,source-1ab7fbefe73754aa8f43aebc6c1b7cb7,rowid=2332:name,,,
 claim-b3bc993b7be3502190aff54d8833c54e,school,SE-NC-S-d9c887bccd59,elementary_audit_school_grade_context,"{""highest_grade_offered"": 5, ""lowest_grade_offered"": -1, ""match_method"": ""exact_normalized_school_and_reviewed_district_alias"", ""ncessch"": ""370354001459"", ""snapshot_path"": ""data/raw/southeast_2026_11_05/se_ccd2024_NC.json"", ""source_lea_name"": ""Elizabeth City-Pasquotank Public Schools"", ""source_school_name"": ""Sheep-Harney Elementary""}",2024-25,2024-25,not_reported,,documented,source_record,source-33db62c14e1551f780731667bcc1cb22,ncessch=370354001459,,"Dated school grade/funding context only, matched by school and reviewed district-name alias. Does not establish programme operation, annual grade rollout, a durable NCES programme crosswalk or cohort exposure.",2024-25 NCES CCD school directory
 claim-b3bd1db6e95c5f988c5144b46ac86af2,program,SE-FL-P-f5f456b00668,source_structural_observation,"{""delivery"": ""unknown"", ""grade"": ""9-12"", ""label"": null, ""language_role"": ""instruction_language"", ""languages"": [""Spanish"", ""English""], ""locator"": ""Lake Worth High School / Spanish immersion"", ""notes"": ""Named district programme row and programme-grade scope. Page headline says 24 elementary/8 middle/5 high schools; named list contains 27 elementary/K-8 +8 middle +5 high. Named rows are conserved rather than forcing the headline total."", ""period"": ""undated public programme page; retrieved 2026-11-05"", ""population"": ""two_way"", ""source"": ""se_fl_palm"", ""verification"": ""documented""}",,,not_reported,,documented,source_record,source-27d6cc1a944a51cf94da113ef76ff58e,SE-FL-P-f5f456b00668:observation:0; Lake Worth High School / Spanish immersion,source-48b8dd722790582e83c3e190352911a2,"Raw composite cells, language/model caveats and differing grade scopes are retained; not every listed language is an immersion track.",undated public programme page; retrieved 2026-11-05
+claim-b3bd3110c0215df9a22cbd2c90c4f444,program,M6-NY-P-cd3a4218fd82,hand_coded_structural_field_selection,"{
+  ""batch_record_index"": 7,
+  ""evidence_ids"": [
+    ""hand_coded_evidence-76681660247754e4ba1ddd3a9c744c43""
+  ],
+  ""hand_coded"": true,
+  ""issue_number"": 332,
+  ""program_id"": ""M6-NY-P-cd3a4218fd82"",
+  ""reason"": ""Hand-coded field selection by ChatGPT (AI-assisted research); researcher_interpretation. Review 2d549476-04ba-4777-b4ba-079591cc50e6"",
+  ""review_id"": ""2d549476-04ba-4777-b4ba-079591cc50e6"",
+  ""school_id"": ""M6-NY-S-162678832daf"",
+  ""selection_year"": ""2025-26"",
+  ""site_id"": ""site-cd3e80b99b035e428f930761c9ba5cce"",
+  ""submitted_at"": ""2026-12-27T13:19:05Z"",
+  ""variable"": ""delivery_structure""
+}
+",2025-26,2025-26,not_reported,,metadata_only,researcher_hand_coding,source-96eac4db55a256e9beb7178c4b42dac8,2d549476-04ba-4777-b4ba-079591cc50e6:site-cd3e80b99b035e428f930761c9ba5cce:delivery_structure:selection,,HAND-CODED by ChatGPT (AI-assisted research). Review 2d549476-04ba-4777-b4ba-079591cc50e6. Evidence: https://www.nycenet.edu/documents/oaosi/cep/2025-26/cep_Q330.pdf#page=139. Reviewed grades: elementary. Full notes and quotation retained in the hand_coded_review claim and source journal.,
 claim-b3bde2f88c9a5ee1abbce7c8444ec6f5,school,TX-S170902109,elementary_audit_school_grade_context,"{""fips"": 48, ""highest_grade_offered"": 4, ""lea_name"": ""CONROE ISD"", ""lowest_grade_offered"": -1, ""match_method"": ""exact_state_school_id"", ""ncessch"": ""481500001010"", ""school_level"": 1, ""school_name"": ""OAK RIDGE EL"", ""school_status"": 1, ""seasch"": ""170902-170902109"", ""snapshot_path"": ""data/raw/elementary_audit_2026_11_04/ccd_2024_tx.json"", ""state_leaid"": ""TX-170902"", ""year"": 2024}",2024-25,2024-25,not_reported,,documented,source_record,source-02971d0ea56655cdbfe90cb0b7289f10,ncessch=481500001010,,Dated school-grade context only. Match method: exact_state_school_id. No new official identity crosswalk or DL programme confirmation inferred.,
 claim-b3bfe3600a0c52fcb75c868009912f5b,program,program_candidate-dc930dcde76f542aa3b9c76fb2a16961,reviewed_record_reference_scope,"{
   ""earliest_reviewed_selection_year"": ""2025-26"",
@@ -180479,6 +180997,23 @@ claim-d1ae031f0c1d53958bda4476a787726d,program,M6-NY-P-80e6c3f5481a,hand_coded_s
 ",2025-26,2025-26,not_reported,,metadata_only,researcher_hand_coding,source-4c4fa99a827d591db2f1e22fc26f40ea,23dfa10e-e92a-4c99-ad02-ae9b33999f6c:site-3350ce9c525c51a78158bbbeca1bdab0:delivery_structure:selection,,HAND-CODED by bklawrence. Review 23dfa10e-e92a-4c99-ad02-ae9b33999f6c. Evidence: https://www.publicschoolmatch.com/en/schools/32K145. Reviewed grades: . Full notes and quotation retained in the hand_coded_review claim and source journal.,
 claim-d1b0c8da101657cfb1fca409feaf881b,program,program_candidate-0a04d4e71b575fb5aede26adea42a5ec,language_pair,UNVERIFIED,,,not_reported,,unverified,source_record,citation-79822936883355a59a25f409b8e292e5,015915054:2023-24:two_way|language_track_01,source-e125597b05015146845b99314f2d0771,Prior label lacks recoverable pair evidence for this row: available district definition has a different grade/program scope. Source scope: UNVERIFIED,
 claim-d1b11767cc425494b244dc050ee3acdf,program,NC-MN-P-d6023b192b34,continuity_review,"{""checked_source_types"": [""official programme/pathway page"", ""historical directory or dated report/news""], ""decision"": ""no_end_indication_in_checked_sources"", ""limitations"": ""Bounded source review. No claim to a complete district-board or news archive search; named source periods are not backdated."", ""program_ids"": [""NC-MN-P-d6023b192b34""], ""rationale"": ""Reference-year research assessment is distinct from the source date. Established programme is still listed by its operator; no ending/change indication found in the saved programme/pathway sources. Not annual certification or statewide completeness."", ""reference_year"": ""2025-26"", ""review_date"": ""2026-11-05"", ""review_id"": ""NC-MN-P-d6023b192b34-CONTINUITY-2025-26"", ""source_keys"": [""nc_mn_cc_academic"", ""nc_mn_cc"", ""nc_mn_masterlist""], ""state"": ""MN""}",2025-26,2025-26,not_reported,,continuity_review,continuity_review,source-fe4a56bcc61d5ec8a73a3237d29f9112,NC-MN-P-d6023b192b34:NC-MN-P-d6023b192b34-CONTINUITY-2025-26,source-8914cb43e2545321b4503938790ed631,"User-authorized continuity assessment, not government certification or a newly observed annual configuration.",2025-26
+claim-d1b14dc5971155ce8650fbea60a55239,program,M6-NY-P-4e62a4cdcedf,hand_coded_structural_field_selection,"{
+  ""batch_record_index"": 5,
+  ""evidence_ids"": [
+    ""hand_coded_evidence-79c98a85796a5beb88201346d6aa03d8""
+  ],
+  ""hand_coded"": true,
+  ""issue_number"": 332,
+  ""program_id"": ""M6-NY-P-4e62a4cdcedf"",
+  ""reason"": ""Hand-coded field selection by ChatGPT (AI-assisted research); researcher_interpretation. Review ccf0df06-cdd7-45ca-aa86-0621768909c3"",
+  ""review_id"": ""ccf0df06-cdd7-45ca-aa86-0621768909c3"",
+  ""school_id"": ""M6-NY-S-15355e72ce1f"",
+  ""selection_year"": ""2025-26"",
+  ""site_id"": ""site-2cc02fb7f52052c2b6f6ab1b679e4b7e"",
+  ""submitted_at"": ""2026-12-27T13:19:05Z"",
+  ""variable"": ""delivery_structure""
+}
+",2025-26,2025-26,not_reported,,metadata_only,researcher_hand_coding,source-96eac4db55a256e9beb7178c4b42dac8,ccf0df06-cdd7-45ca-aa86-0621768909c3:site-2cc02fb7f52052c2b6f6ab1b679e4b7e:delivery_structure:selection,,HAND-CODED by ChatGPT (AI-assisted research). Review ccf0df06-cdd7-45ca-aa86-0621768909c3. Evidence: https://www.nycenet.edu/documents/oaosi/cep/2025-26/cep_Q329.pdf#page=141. Reviewed grades: elementary. Full notes and quotation retained in the hand_coded_review claim and source journal.,
 claim-d1b98b765ed453cb9fd1d5977e845a18,school,WA-S101254,school_name,Mount View Elementary,2024-25,2024-25,not_reported,,documented,source_record,source-1ab7fbefe73754aa8f43aebc6c1b7cb7,rowid=2323:name,,,
 claim-d1b9fb120ffa5e20b27e0b17e3150875,program,program_candidate-682119f1d03056b48fb1508f48a04945,language_pair,UNVERIFIED,,,not_reported,,unverified,source_record,source-e125597b05015146845b99314f2d0771,108912118:2023-24:one_way|language_track_01,source-e125597b05015146845b99314f2d0771,No affirmative campus/group language-pair evidence; no Spanish default applied. Source scope: UNVERIFIED,
 claim-d1ba4f12f00d596885973d0ca09e6ec9,school,WP-NM-S-4a6d7d5776f3,operator_or_source_reporting_group_not_verified_LEA,State Charter Schools,2024-25,2024-25,not_reported,,metadata_only,source_record,source-4f98895b989e5c92a7639ab2317d8769,"NM:screening:402; PDF p126, table row 3:reporting_group",,Actual district/LEA identity is unresolved; no district membership manufactured.,
@@ -183382,6 +183917,19 @@ claim-d527638c3edf57d88d4ae1e240abdd88,program,program_candidate-63971f33a0b8529
 }
 ",2025-26,2025-26,not_reported,,metadata_only,researcher_hand_coding,source-b977228329f054269524416ae63b9968,5b61bfef-4dbb-440a-b148-6e4ab5aa25e7:site_candidate-17da2d11918f5026b7a590f3e7f2c1fc:instruction_languages:selection,,HAND-CODED by ChatGPT (AI-assisted research). Review 5b61bfef-4dbb-440a-b148-6e4ab5aa25e7. Evidence: https://resources.finalsite.net/images/v1770062174/pfisdnet/okctyokcwijbrsh6mqtz/CampusProfiles.pdf#page=34. Reviewed grades: elementary. Full notes and quotation retained in the hand_coded_review claim and source journal.,
 claim-d52a0829de3c56f7be17c32b9589fcba,school,TX-S146901102,elementary_audit_school_grade_context,"{""fips"": 48, ""highest_grade_offered"": 5, ""lea_name"": ""CLEVELAND ISD"", ""lowest_grade_offered"": -1, ""match_method"": ""exact_state_school_id"", ""ncessch"": ""481437000928"", ""school_level"": 1, ""school_name"": ""NORTHSIDE EL"", ""school_status"": 1, ""seasch"": ""146901-146901102"", ""snapshot_path"": ""data/raw/elementary_audit_2026_11_04/ccd_2024_tx.json"", ""state_leaid"": ""TX-146901"", ""year"": 2024}",2024-25,2024-25,not_reported,,documented,source_record,source-02971d0ea56655cdbfe90cb0b7289f10,ncessch=481437000928,,Dated school-grade context only. Match method: exact_state_school_id. No new official identity crosswalk or DL programme confirmation inferred.,
+claim-d52b2146ec005084b62734d62a6769df,program,M6-NY-P-c9d065f81a12,reviewed_record_reference_scope,"{
+  ""earliest_reviewed_selection_year"": ""2025-26"",
+  ""evidence_ids"": [
+    ""hand_coded_evidence-e4aedec193e05647a42121e81ff42fad""
+  ],
+  ""evidence_table"": ""program_configurations"",
+  ""interpretation"": ""Reference-use bound, not a source date or a policy start date. The upper review bound does not establish a programme or policy end date."",
+  ""latest_reviewed_selection_year"": ""2025-26"",
+  ""program_id"": ""M6-NY-P-c9d065f81a12"",
+  ""school_id"": ""M6-NY-S-17af19e9f276"",
+  ""site_id"": ""site-fedb8c280a135ae68fec62a6da0e7f94""
+}
+",2025-26,2025-26,not_reported,,metadata_only,reference_applicability_review,source-96eac4db55a256e9beb7178c4b42dac8,12fe72a0-141e-43a5-bed4-f4a421851ed4:site-fedb8c280a135ae68fec62a6da0e7f94:delivery_structure:reference_scope,,The source observation retains its actual year/undated status. This review does not authorize use before the reviewed reference.,
 claim-d52bb4b80f26522799e53320f253ac51,program,program_candidate-5717ae23f0a652aeb46d1b530b68d9be,TAPR_reporting_category,one_way,2023-24,2023-24,not_reported,,provisional,source_record,source-e125597b05015146845b99314f2d0771,057905013:2023-24:one_way|language_track_01:category,,"Reporting-category association, not independent proof that this campus hosted that instructional model.",
 claim-d52cef0c2d6a5d7ca681233b1cb65ba0,program,M6-NY-P-8b21bc3f0852,source_structural_observation,"{""delivery"": ""unknown"", ""grade"": ""elementary"", ""label"": null, ""language_role"": ""instruction_language"", ""languages"": [""Spanish"", ""English""], ""locator"": ""Language Allocation Policy, Part II programme table; Part III DLBE model/subjects; Part V core content"", ""notes"": ""School-specific 2025–26 annual plan reviewed; classroom counts, pupil integration percentages, ENL minutes and separate TBE ratios are not used as DL time shares."", ""period"": ""2025-26"", ""population"": ""two_way"", ""programme_model_source_text"": ""Our school implements the Two-Way Immersion (TWI) Dual Language Bilingual Education model in a self-contained setting. Specifically, we use a 50:50 model, where instruction is delivered equally in English and the partner language (Spanish). Our school's Two-Way Immersion (TWI) Dual Language Bilingual Education model, using a 50:50 language allocation, fully integrates English proficient students and ELLs throughout the instructional day. By alternating the language of instruction on a daily basis within a two-week cycle, we ensure that all students receive equal exposure to both English and Spanish, promoting bilingualism, biliteracy, and academic success for all students. "", ""source"": ""nyf_cep_09X457"", ""subject_language_source_text"": "" On days designated for English instruction, Language Arts is taught entirely in English. This includes reading, writing, listening, and speaking activities. On days designated for Spanish instruction, Language Arts is taught entirely in Spanish, focusing on developing literacy skills in the target language. Mathematics instruction alternates between English and Spanish according to the daily schedule. For example, if Monday is an English day, math is taught in English, and if Tuesday is a Spanish day, math is taught in Spanish. This ensures that students develop the ability to understand and apply mathematical concepts in both languages. For Science and Social Studies instruction will take place in English as we have no Bilingual certified cluster teachers for Science or Social Studies. However, Science and Social Studies is very much embedded within out ELA (HMH) curriculum. So if it is a Spanish day and the topic of the passage from the curriculum is Science, that is how they would gain content in Spanish for that specific core content area.Same for an English day. DBN: 09X457 School: SHERIDAN ACADEMY FOR YOUNG LEADERS 154 of 232"", ""verification"": ""documented""}",2025-26,2025-26,not_reported,,documented,source_record,source-0fca3f04dce051438ac5ff33e841430d,"M6-NY-P-8b21bc3f0852:observation:1; Language Allocation Policy, Part II programme table; Part III DLBE model/subjects; Part V core content",source-6fbbca273fbb5d5ab213e9a0fd795aaa,"Raw composite cells, language/model caveats and differing grade scopes are retained; not every listed language is an immersion track.",2025-26
 claim-d52cf10c15ef5ea2b6c6db02f6b48dc0,school,TX-S084901101,campus_grade_range_context,"{""ObjectID"": 3838, ""USER_District_Number"": ""'084901"", ""USER_Grade_Range"": ""'EE-03"", ""USER_School_Name"": ""KENNETH E LITTLE EL"", ""USER_School_Number"": ""'084901101""}",2024-25,2024-25,not_reported,,documented,source_record,source-ac779a10d9bc5a929ed71688f9a9aa6c,ObjectID=3838,,"Campus directory range only. A K-serving campus is an eligibility proxy, not proof of a kindergarten DL programme. The 2024–25 range is not assigned to the 2023–24 TAPR reporting group.",
@@ -192833,6 +193381,23 @@ claim-df6819507ff7529d8b5918dc58be1556,program,program_candidate-fad2b07cf257576
   ""site_id"": ""site_candidate-600fc1bd64535bf690c73a1217bf5957""
 }
 ",2023-24,2023-24,not_reported,,metadata_only,reference_applicability_review,source-2d8f03b06b125f4e8df7fcabae284476,8c6f2fd7-38b8-4c6c-a12e-3db88e702e20:site_candidate-600fc1bd64535bf690c73a1217bf5957:elementary_allocation_model:reference_scope,,The source observation retains its actual year/undated status. This review does not authorize use before the reviewed reference.,
+claim-df696a30244e53e1848803269a399def,program,M6-NY-P-556ec3d0cd98,hand_coded_structural_field_selection,"{
+  ""batch_record_index"": 2,
+  ""evidence_ids"": [
+    ""hand_coded_evidence-47f049313a0d5ebea68d82d6d42608f4""
+  ],
+  ""hand_coded"": true,
+  ""issue_number"": 332,
+  ""program_id"": ""M6-NY-P-556ec3d0cd98"",
+  ""reason"": ""Hand-coded field selection by ChatGPT (AI-assisted research); researcher_interpretation. Review 48e309c2-7376-473c-a29e-2f23ce64b4bc"",
+  ""review_id"": ""48e309c2-7376-473c-a29e-2f23ce64b4bc"",
+  ""school_id"": ""M6-NY-S-0595254c0d7c"",
+  ""selection_year"": ""2025-26"",
+  ""site_id"": ""site-e90e710749bd51c0906c75f4ffe9f2d4"",
+  ""submitted_at"": ""2026-12-27T13:19:05Z"",
+  ""variable"": ""delivery_structure""
+}
+",2025-26,2025-26,not_reported,,metadata_only,researcher_hand_coding,source-96eac4db55a256e9beb7178c4b42dac8,48e309c2-7376-473c-a29e-2f23ce64b4bc:site-e90e710749bd51c0906c75f4ffe9f2d4:delivery_structure:selection,,HAND-CODED by ChatGPT (AI-assisted research). Review 48e309c2-7376-473c-a29e-2f23ce64b4bc. Evidence: https://www.nycenet.edu/documents/oaosi/cep/2025-26/cep_Q007.pdf#page=170. Reviewed grades: elementary. Full notes and quotation retained in the hand_coded_review claim and source journal.,
 claim-df6b14a1e5905da39fb7e079b41b72b3,program,program_candidate-b6faee386ddb5d169164e94b6267807a,TAPR_reporting_category,one_way,2023-24,2023-24,not_reported,,provisional,source_record,source-e125597b05015146845b99314f2d0771,165901133:2023-24:one_way|language_track_01:category,,"Reporting-category association, not independent proof that this campus hosted that instructional model.",
 claim-df6bf5d2db575a1f847fe0e66fdc22b4,program,M6-NY-P-ac393a9ff0d6,reviewed_reference_year_assessment,"{""eligibility"": ""documented_public_academic_immersion"", ""funding"": ""public_district_programme"", ""locator"": ""P.S. 007 Louis F. Simeone / Spanish immersion"", ""method"": ""dated_city_operator_dlbe_roster"", ""notes"": ""Official NYC 2025–26 DLBE school-language strand. General education and special education service-model cells are preserved as source observations within this strand, not counted as independent language programmes. Chinese is retained without assuming Mandarin. No numerical allocation, directionality or strand/whole-school type is inferred from directory membership. English in an ASL programme may be written English; no spoken-English requirement inferred."", ""period"": ""2025-26"", ""scope"": ""academic_content_immersion"", ""source"": ""m6_nyc_csv25"", ""status"": ""confirmed_2025_26"", ""year"": ""2025-26""}",2025-26,2025-26,not_reported,,metadata_only,source_record,source-6fbbca273fbb5d5ab213e9a0fd795aaa,M6-NY-P-ac393a9ff0d6:reference,,,2025-26 research assessment; evidence periods remain separate
 claim-df6e0ab4dd5451ada777afb5e00f7e04,program,program_candidate-fbaff13bbdb8547988c7c6be1131df03,hand_coded_program_event,"{
@@ -195379,6 +195944,41 @@ claim-e2814be7d73456d2affbaa58e0bdb6fb,program,program_candidate-bef6b084a434575
 }
 ",2025-26,2025-26,not_reported,,metadata_only,reference_applicability_review,source-dbc30481bb6d55cc8443d2682c4218ec,11c22971-07a3-4d4e-9126-5ed980e5af40:site_candidate-c2585f7da6445880b81e7cb4685871d0:delivery_structure:reference_scope,,The source observation retains its actual year/undated status. This review does not authorize use before the reviewed reference.,
 claim-e2861157a8bf5274ae9e30c7109c6cad,school,CA-S49708470127555,historical_CDE_school_screening,"{""district_id"": ""4970847"", ""district_name"": ""Old Adobe Union"", ""grade_span_in_source"": ""P-6"", ""lip_offered_indicator_in_source"": ""Y"", ""notes"": ""School-level category indicators do not identify instructional languages, campus-specific kindergarten models, school structure, distinct language tracks, or current-year operation."", ""operating_status_2026_27"": ""historical_status_unknown"", ""reference_school_year"": ""2026-27"", ""reported_program_categories"": ""dual_language_immersion"", ""school_id"": ""49708470127555"", ""school_id_namespace"": ""CA_CDS"", ""school_name"": ""Loma Vista Immersion Academy"", ""screening_status"": ""historical_school_candidate_not_resolved_program_tracks"", ""source_publication_date"": ""2025-07"", ""source_school_year"": ""2024-25"", ""source_sha256"": ""f221b2d3266ef3aecbfc6ccc9bdbd49a9cb75196778f9f7733d4b049cdd75215"", ""source_title"": ""CDE List of Schools Offering Multilingual Programs 2024–25"", ""source_url"": ""https://www.cde.ca.gov/sp/ml/documents/mlprograms2425.xlsx"", ""state"": ""CA""}",2024-25,2024-25,not_reported,,metadata_only,source_record,source-8a5ada9f396d51a69d94124b6bb65545,49708470127555,source-693a6f43d64c5fb2b704b49f31b551a3,"Historical school lead only. No language track, K schedule, structure or current program identity is created; transitional-only rows remain screening evidence.",2024-25 school-category listing; published 2025-07
+claim-e2888a95b27c50b28e66b3cee46b4b70,school,M6-NY-S-103ab62a0b2c,hand_coded_review,"{
+  ""batch_id"": ""326c9141-1aab-4f26-a6b2-d90588322674"",
+  ""changes"": {
+    ""delivery_structure"": {
+      ""site_ids"": [
+        ""site-f18b3c1918165a4e99568bbd9b3140cf""
+      ],
+      ""value"": ""strand""
+    }
+  },
+  ""coded_at"": ""2026-12-27T13:14:06.585309+00:00"",
+  ""coding_method"": ""explicit_source_statement"",
+  ""disposition"": ""coded"",
+  ""entry_method"": ""hand_coded"",
+  ""evidence_url"": ""https://www.nycenet.edu/documents/oaosi/cep/2025-26/cep_K106.pdf#page=17"",
+  ""github_actor"": ""bklawrence"",
+  ""grade_scope"": ""elementary"",
+  ""hand_coded"": true,
+  ""issue_number"": 332,
+  ""issue_url"": ""https://github.com/bklawrence/dual-language-outcomes/issues/332"",
+  ""notes"": ""The school lists transitional bilingual (TBE) and dual-language classes separately in Part II and describes both in the narrative. "",
+  ""received_at"": ""2026-12-27T13:19:15.996515+00:00"",
+  ""reference_year"": ""2025-26"",
+  ""review_id"": ""f06ff71b-e94a-49f5-b711-611fb9cf4be1"",
+  ""reviewer"": ""ChatGPT (AI-assisted research)"",
+  ""school_id"": ""M6-NY-S-103ab62a0b2c"",
+  ""school_name"": ""P.S. 106 Edward Everett Hale"",
+  ""selected_site_id"": ""site-f18b3c1918165a4e99568bbd9b3140cf"",
+  ""source_locator"": ""32K106, 2025–26 CEP, Language Allocation Policy Part II, bilingual classroom counts p. 139, narrative p. 17"",
+  ""source_quote"": ""Dual Language and Transitional Bilingual programs"",
+  ""source_school_year"": ""2025-26"",
+  ""submitted_at"": ""2026-12-27T13:19:05Z"",
+  ""supersedes_review_id"": null
+}
+",2025-26,2025-26,not_reported,,metadata_only,researcher_hand_coding,source-96eac4db55a256e9beb7178c4b42dac8,f06ff71b-e94a-49f5-b711-611fb9cf4be1,,"Human-authored coding. Reference year, source year, reviewer, authenticated author, evidence URL, notes and inference status are separate.",
 claim-e28947c370875efe970e9b6e2023093b,school,TX-S071907105,campus_grade_range_context,"{""ObjectID"": 3458, ""USER_District_Number"": ""'071907"", ""USER_Grade_Range"": ""'PK-05"", ""USER_School_Name"": ""GONZALO AND SOFIA GARCIA EL"", ""USER_School_Number"": ""'071907105""}",2024-25,2024-25,not_reported,,documented,source_record,source-ac779a10d9bc5a929ed71688f9a9aa6c,ObjectID=3458,,"Campus directory range only. A K-serving campus is an eligibility proxy, not proof of a kindergarten DL programme. The 2024–25 range is not assigned to the 2023–24 TAPR reporting group.",
 claim-e28c0a438e46521a804df86de6d24edc,school,CA-S-4df89a959a09,elementary_audit_school_grade_context,"{""fips"": 6, ""highest_grade_offered"": 5, ""lea_name"": ""Los Angeles Unified"", ""lowest_grade_offered"": 0, ""match_method"": ""exact_state_school_id"", ""ncessch"": ""062271003320"", ""school_level"": 1, ""school_name"": ""Rowan Avenue Elementary"", ""school_status"": 1, ""seasch"": ""1964733-6018998"", ""snapshot_path"": ""data/raw/elementary_audit_2026_11_04/ccd_2024_ca.json"", ""state_leaid"": ""CA-1964733"", ""year"": 2024}",2024-25,2024-25,not_reported,,documented,source_record,source-7080fabd9d585d5e93a0e73661d299c6,ncessch=062271003320,,Dated school-grade context only. Match method: exact_state_school_id. No new official identity crosswalk or DL programme confirmation inferred.,
 claim-e28cfd4a47725af0a04a0e59df806832,schedule,schedule-7f9ef8615db75b4a8dcc9c93f660d047,allocation_source_selection,"{""basis"": ""instructional_policy_not_observed_exposure"", ""grade"": ""K"", ""grade_support"": ""EXPLICIT_GRADE"", ""label"": ""90/10"", ""locator"": ""Merrick-Moore Elementary / Spanish immersion / K"", ""notes"": ""District describes 90-10 entry and transition toward 50/50; no unreported intermediate grade shares assigned."", ""period"": ""undated operator programme policy; retrieved 2026-11-05"", ""shares"": {""English"": 10, ""Spanish"": 90}, ""source"": ""se_nc_district_22""}",,,not_reported,,documented,source_record,source-9ba7bc80d3c157ffa211514ec125f152,SE-NC-P-17b62a0a105d:allocation:0; Merrick-Moore Elementary / Spanish immersion / K,source-d4afd699458454538d882b017544119a,District describes 90-10 entry and transition toward 50/50; no unreported intermediate grade shares assigned.,undated operator programme policy; retrieved 2026-11-05
@@ -196619,6 +197219,23 @@ claim-e43014fbfeae5beb9a71141436e7a826,school,TX-S240903124,elementary_audit_sch
 claim-e4308d9c3c2452e783e4dfd2b9430cca,school,SE-SC-S-5cc787000c17,elementary_audit_school_grade_context,"{""highest_grade_offered"": 5, ""lowest_grade_offered"": -1, ""match_method"": ""exact_normalized_school_and_reviewed_district_alias"", ""ncessch"": ""450111000136"", ""snapshot_path"": ""data/raw/southeast_2026_11_05/se_ccd2024_SC.json"", ""source_lea_name"": ""Beaufort 01"", ""source_school_name"": ""Broad River Elementary""}",2024-25,2024-25,not_reported,,documented,source_record,source-11994454e7445af68ff1acd1637c0c33,ncessch=450111000136,,"Dated school grade/funding context only, matched by school and reviewed district-name alias. Does not establish programme operation, annual grade rollout, a durable NCES programme crosswalk or cohort exposure.",2024-25 NCES CCD school directory
 claim-e431aa0776325e7e8a5c26be6bb1afc8,program,CA-P-8be5e810cd63,instruction_languages,Spanish | English,,,not_reported,,documented,source_record,source-c5fcd698e1c2504f88c1d7cd34b1aa9c,CA-P-8be5e810cd63-25-E-4,source-6ec4360156295981bb8407b21f1e6fb3,"{""classification"": ""undated_official_district_explicit_campus"", ""conflicting_or_unresolved"": """", ""excerpt_or_paraphrase"": ""LAUSD public Dual Language Schools Online Directory row(s) recrZpW9cPChNhSf9: school Mark Twain MS; program Spanish Dual Language Two-Way Immersion Program; Elementary Model N/A; source grade span 6-8; campus configuration MS."", ""source_date"": """"}",
 claim-e434c14e211553e0bd3763820d84a737,school,WA-S101580,school_name,Scenic Hill Elementary School,2023-24,2023-24,not_reported,,documented,source_record,source-1ab7fbefe73754aa8f43aebc6c1b7cb7,rowid=1064:name,,,
+claim-e4357c1909a7508ca16e8b569f5fdeb5,program,M6-NY-P-dcff4a085158,hand_coded_structural_field_selection,"{
+  ""batch_record_index"": 3,
+  ""evidence_ids"": [
+    ""hand_coded_evidence-0bd4dc4d4c22595f8d565db23f54b7d6""
+  ],
+  ""hand_coded"": true,
+  ""issue_number"": 332,
+  ""program_id"": ""M6-NY-P-dcff4a085158"",
+  ""reason"": ""Hand-coded field selection by ChatGPT (AI-assisted research); explicit_source_statement. Review f06ff71b-e94a-49f5-b711-611fb9cf4be1"",
+  ""review_id"": ""f06ff71b-e94a-49f5-b711-611fb9cf4be1"",
+  ""school_id"": ""M6-NY-S-103ab62a0b2c"",
+  ""selection_year"": ""2025-26"",
+  ""site_id"": ""site-f18b3c1918165a4e99568bbd9b3140cf"",
+  ""submitted_at"": ""2026-12-27T13:19:05Z"",
+  ""variable"": ""delivery_structure""
+}
+",2025-26,2025-26,not_reported,,metadata_only,researcher_hand_coding,source-96eac4db55a256e9beb7178c4b42dac8,f06ff71b-e94a-49f5-b711-611fb9cf4be1:site-f18b3c1918165a4e99568bbd9b3140cf:delivery_structure:selection,,HAND-CODED by ChatGPT (AI-assisted research). Review f06ff71b-e94a-49f5-b711-611fb9cf4be1. Evidence: https://www.nycenet.edu/documents/oaosi/cep/2025-26/cep_K106.pdf#page=17. Reviewed grades: elementary. Full notes and quotation retained in the hand_coded_review claim and source journal.,
 claim-e4378a066982578190b7689b2eb77b34,program,program_candidate-7286de2987e6517a8b2d323aa01ae6f7,TAPR_reporting_category,two_way,2023-24,2023-24,not_reported,,provisional,source_record,source-e125597b05015146845b99314f2d0771,015915160:2023-24:two_way|language_track_01:category,,"Reporting-category association, not independent proof that this campus hosted that instructional model.",
 claim-e43ea0a2dbaa50c392da3ad3a526ef17,program,program_candidate-c2cddfcf690f57a0992de855d7be3b2d,hand_coded_structural_field_selection,"{
   ""batch_record_index"": 4,
@@ -202843,6 +203460,19 @@ claim-eb849eb167fe5ef08ac32c9ec3c7b23f,program,program_candidate-78680a6673bd5f7
   ""site_id"": ""site_candidate-50671a3a5b04589a953f0b96332b0687""
 }
 ",2026-27,2026-27,not_reported,,metadata_only,reference_applicability_review,source-05d9022557d15337be6286387a3ce982,1f1fca6e-4cdf-4657-896b-bc1c06ddc6e4:site_candidate-50671a3a5b04589a953f0b96332b0687:delivery_structure:reference_scope,,The source observation retains its actual year/undated status. This review does not authorize use before the reviewed reference.,
+claim-eb863fc13568554c979b4c73ed51d5b7,program,M6-NY-P-ac393a9ff0d6,reviewed_record_reference_scope,"{
+  ""earliest_reviewed_selection_year"": ""2025-26"",
+  ""evidence_ids"": [
+    ""hand_coded_evidence-b217726472015347a0d0be7cd25c5863""
+  ],
+  ""evidence_table"": ""program_configurations"",
+  ""interpretation"": ""Reference-use bound, not a source date or a policy start date. The upper review bound does not establish a programme or policy end date."",
+  ""latest_reviewed_selection_year"": ""2025-26"",
+  ""program_id"": ""M6-NY-P-ac393a9ff0d6"",
+  ""school_id"": ""M6-NY-S-0595254c0d7c"",
+  ""site_id"": ""site-1494c0e1f3b65461ac3e27f92af841cc""
+}
+",2025-26,2025-26,not_reported,,metadata_only,reference_applicability_review,source-96eac4db55a256e9beb7178c4b42dac8,48e309c2-7376-473c-a29e-2f23ce64b4bc:site-1494c0e1f3b65461ac3e27f92af841cc:delivery_structure:reference_scope,,The source observation retains its actual year/undated status. This review does not authorize use before the reviewed reference.,
 claim-eb872700bdbe5e59904291997129c5d6,school,TX-S068901126,hand_coded_review,"{
   ""batch_id"": ""ad39539e-ac7a-461b-86ea-840e4642b913"",
   ""changes"": {
@@ -203305,6 +203935,23 @@ claim-ebe890a3e43c50a18f37cbe3888c4ed3,program,program_candidate-6a80ce860f8b5f9
 }
 ",2023-24,2023-24,not_reported,,metadata_only,researcher_hand_coding,source-b33a987ed1d152c1b076739b17c00a5f,2c5f56ef-5e15-4b21-88b1-1a546400aa53:site_candidate-64de8996eeb95d9ea350f1a39d380281,,HAND-CODED program operating. Evidence: https://resources.finalsite.net/images/v1703783251/galenaparkisdcom/ta6gxhdk7tdvmwjdigfs/woodlandacreselem_2023-2024.pdf#page=2. Board-approved CNA explicitly identifies a one-way DL program distinct from two-way immersion and other campus programs. This supports one-way strand; do not assign the two-way 80/20 schedule to one-way or infer historical instructional languages from the two-way schedule.,
 claim-ebf016e464f8557080f7c74a3191e340,program,CA-P-1a99708f7354,district_name,Los Angeles Unified School District,,,not_reported,,documented,source_record,source-c5fcd698e1c2504f88c1d7cd34b1aa9c,CA-P-1a99708f7354-25-E-1,source-6ec4360156295981bb8407b21f1e6fb3,"{""classification"": ""undated_official_district_explicit_campus"", ""conflicting_or_unresolved"": """", ""excerpt_or_paraphrase"": ""LAUSD public Dual Language Schools Online Directory row(s) recR9d9Vm3wbuZ37z: school Berendo MS; program Spanish Dual Language Two-Way Immersion Program; Elementary Model N/A; source grade span 6-8; campus configuration MS."", ""source_date"": """"}",
+claim-ebf023c3d0a2570e881d03bc0e29446f,program,M6-NY-P-7d4992129717,hand_coded_structural_field_selection,"{
+  ""batch_record_index"": 9,
+  ""evidence_ids"": [
+    ""hand_coded_evidence-e718ccc571ee5bb28fb4453ddc472c1a""
+  ],
+  ""hand_coded"": true,
+  ""issue_number"": 332,
+  ""program_id"": ""M6-NY-P-7d4992129717"",
+  ""reason"": ""Hand-coded field selection by ChatGPT (AI-assisted research); researcher_interpretation. Review 78d0402c-833e-4572-8555-652fb4bc060c"",
+  ""review_id"": ""78d0402c-833e-4572-8555-652fb4bc060c"",
+  ""school_id"": ""M6-NY-S-1be5994fe931"",
+  ""selection_year"": ""2025-26"",
+  ""site_id"": ""site-76c6d85606f75aa3b344301e48ade7f2"",
+  ""submitted_at"": ""2026-12-27T13:19:05Z"",
+  ""variable"": ""delivery_structure""
+}
+",2025-26,2025-26,not_reported,,metadata_only,researcher_hand_coding,source-96eac4db55a256e9beb7178c4b42dac8,78d0402c-833e-4572-8555-652fb4bc060c:site-76c6d85606f75aa3b344301e48ade7f2:delivery_structure:selection,,HAND-CODED by ChatGPT (AI-assisted research). Review 78d0402c-833e-4572-8555-652fb4bc060c. Evidence: https://www.nycenet.edu/documents/oaosi/cep/2025-26/cep_X463.pdf#page=141. Reviewed grades: elementary. Full notes and quotation retained in the hand_coded_review claim and source journal.,
 claim-ebf0d01bd2ca504fa1056fdb6be5f9fe,school,WA-S102450,school_name,Cascade High School,2024-25,2024-25,not_reported,,documented,source_record,source-1ab7fbefe73754aa8f43aebc6c1b7cb7,rowid=2267:name,,,
 claim-ebf1b4102b56575393ad88bd33d7eaab,program,program_candidate-8c91a362d2c259a3beaa247fefa36764,language_pair,UNVERIFIED,,,not_reported,,unverified,source_record,source-e125597b05015146845b99314f2d0771,188901125:2023-24:one_way|language_track_01,source-e125597b05015146845b99314f2d0771,No affirmative campus/group language-pair evidence; no Spanish default applied. Source scope: UNVERIFIED,
 claim-ebf3e42ded8f5f11b2e929465a9c0723,program,CA-P-4582634e7388,operating_status_2025_26,confirmed_2025_26,2025-26,2025-26,not_reported,,continuity_review,continuity_review,source-c5fcd698e1c2504f88c1d7cd34b1aa9c,CA-P-4582634e7388-25-E-13,source-6ec4360156295981bb8407b21f1e6fb3,"{""classification"": ""user_authorized_continuity_assessment"", ""conflicting_or_unresolved"": """", ""excerpt_or_paraphrase"": ""The cited program description establishes prior academic immersion. Targeted district/campus change searches and selected source review found no applicable indication that this program ended; identified changes are retained in the review. Confirmed for 2025–26 under the user-requested continuity rule; this is an assessment, not an independent current-year source statement."", ""source_date"": """"}",2025-26
@@ -218157,6 +218804,23 @@ claim-fbf325482123566d9110067ead6c2fd7,program,program_candidate-80708f8d4212564
 ",2025-26,2025-26,not_reported,,metadata_only,reference_applicability_review,source-4c351435469d5435804f5b930d5f990b,47cea2ef-0e10-44d1-a619-d55fdd1a7f08:site_candidate-9516d6a317fa5738b40b038b08ce6542:delivery_structure:reference_scope,,The source observation retains its actual year/undated status. This review does not authorize use before the reviewed reference.,
 claim-fbf41d179d4a5bbdb116bfb28212729c,program,SE-NC-P-f943b9dd0a21,reviewed_reference_year_assessment,"{""eligibility"": ""documented_public_academic_immersion"", ""funding"": ""public_district_programme"", ""locator"": ""Graham Middle School / Spanish immersion"", ""method"": ""continuity_no_end_indication"", ""notes"": ""Reference-year continuity assessment from cited established-programme sources and bounded programme/change review. No confirmed ending before the reference year was found in the checked sources. Actual source periods and later changes remain separate; not annual certification or statewide completeness."", ""period"": ""live state directory; school row launch 2016-2017; retrieved 2026-11-05"", ""scope"": ""academic_content_immersion"", ""source"": ""se_nc_csv"", ""status"": ""confirmed_2025_26"", ""year"": ""2025-26""}",2025-26,2025-26,not_reported,,metadata_only,source_record,source-d4afd699458454538d882b017544119a,SE-NC-P-f943b9dd0a21:reference,,,2025-26 research assessment; evidence periods remain separate
 claim-fbf62df749fd516bbf5f7cc3d06b383e,program,CA-P-8d00786c22b2,school_name,RFK Community Schls-UCLA,,,not_reported,,documented,source_record,source-c5fcd698e1c2504f88c1d7cd34b1aa9c,CA-P-8d00786c22b2-25-E-2,source-6ec4360156295981bb8407b21f1e6fb3,"{""classification"": ""undated_official_district_explicit_campus"", ""conflicting_or_unresolved"": """", ""excerpt_or_paraphrase"": ""LAUSD public Dual Language Schools Online Directory row(s) receNt2g9BMC9LWWH: school RFK Community Schls-UCLA; program Spanish Dual Language One-Way Immersion Program; Elementary Model 70/30; source grade span TK-5; campus configuration ES."", ""source_date"": """"}",
+claim-fbf905a443bf5a32a33b8ffb59f6e4ab,program,M6-NY-P-c06d76444c61,hand_coded_structural_field_selection,"{
+  ""batch_record_index"": 1,
+  ""evidence_ids"": [
+    ""hand_coded_evidence-41cbb53521c357d2839a6bc94fb462aa""
+  ],
+  ""hand_coded"": true,
+  ""issue_number"": 332,
+  ""program_id"": ""M6-NY-P-c06d76444c61"",
+  ""reason"": ""Hand-coded field selection by ChatGPT (AI-assisted research); researcher_interpretation. Review 37ab4d8a-aafa-4785-a2e2-1a1cb8ff5281"",
+  ""review_id"": ""37ab4d8a-aafa-4785-a2e2-1a1cb8ff5281"",
+  ""school_id"": ""M6-NY-S-04effc9091c9"",
+  ""selection_year"": ""2025-26"",
+  ""site_id"": ""site-b3c9ff4f222255ecb6946cdc49746a00"",
+  ""submitted_at"": ""2026-12-27T13:19:05Z"",
+  ""variable"": ""delivery_structure""
+}
+",2025-26,2025-26,not_reported,,metadata_only,researcher_hand_coding,source-96eac4db55a256e9beb7178c4b42dac8,37ab4d8a-aafa-4785-a2e2-1a1cb8ff5281:site-b3c9ff4f222255ecb6946cdc49746a00:delivery_structure:selection,,HAND-CODED by ChatGPT (AI-assisted research). Review 37ab4d8a-aafa-4785-a2e2-1a1cb8ff5281. Evidence: https://www.nycenet.edu/documents/oaosi/cep/2025-26/cep_K040.pdf#page=142. Reviewed grades: elementary. Full notes and quotation retained in the hand_coded_review claim and source journal.,
 claim-fbf9e993badb5048895c9eb31482c900,program,CA-P-8a4ec3b3bbe7,operating_status_2025_26,probable_current_unconfirmed,,,not_reported,,provisional,source_record,source-c5fcd698e1c2504f88c1d7cd34b1aa9c,CA-P-8a4ec3b3bbe7-25-E-9,source-6ec4360156295981bb8407b21f1e6fb3,"{""classification"": ""research_scope_assessment"", ""conflicting_or_unresolved"": """", ""excerpt_or_paraphrase"": ""The school or pathway is listed, but actual implementation and/or sustained academic-content instruction remains unresolved. This is not solely an older kindergarten-allocation issue."", ""source_date"": """"}",
 claim-fbfbafb75380547797f9c79f688eef8a,program,M6-NY-P-a41cfd6318a1,reviewed_reference_year_assessment,"{""eligibility"": ""documented_public_academic_immersion"", ""funding"": ""public_district_programme"", ""locator"": ""Samara Community School / Spanish immersion"", ""method"": ""dated_city_operator_dlbe_roster"", ""notes"": ""Official NYC 2025–26 DLBE school-language strand. General education and special education service-model cells are preserved as source observations within this strand, not counted as independent language programmes. Chinese is retained without assuming Mandarin. No numerical allocation, directionality or strand/whole-school type is inferred from directory membership. English in an ASL programme may be written English; no spoken-English requirement inferred."", ""period"": ""2025-26"", ""scope"": ""academic_content_immersion"", ""source"": ""m6_nyc_csv25"", ""status"": ""confirmed_2025_26"", ""year"": ""2025-26""}",2025-26,2025-26,not_reported,,metadata_only,source_record,source-6fbbca273fbb5d5ab213e9a0fd795aaa,M6-NY-P-a41cfd6318a1:reference,,,2025-26 research assessment; evidence periods remain separate
 claim-fc00cce8de5f599a94d9c4a52ffafc42,program,program_candidate-513fe056cd0353679bfc6905b04b9023,reviewed_record_reference_scope,"{
@@ -221845,6 +222509,23 @@ claim-ffbe5d96a0105b4b94116db0c70eb459,program,program_candidate-fbdc166f74905c4
   ""variable"": ""delivery_structure""
 }
 ",2025-26,2025-26,not_reported,,metadata_only,researcher_hand_coding,source-881197236574575f988b8eb57f127ce2,d8be6326-c5cf-4e79-a247-16216f16339a:site_candidate-a2268098449a540b981ca99dac638a68:delivery_structure:selection,,HAND-CODED by bklawrence. Review d8be6326-c5cf-4e79-a247-16216f16339a. Evidence: https://sites.google.com/dallasisd.org/dual-language/elementary. Reviewed grades: . Full notes and quotation retained in the hand_coded_review claim and source journal.,
+claim-ffbf1105a5025d66b182fab718b8cce8,program,M6-NY-P-da4e99ed2780,hand_coded_structural_field_selection,"{
+  ""batch_record_index"": 6,
+  ""evidence_ids"": [
+    ""hand_coded_evidence-8fd2470753b15df2af81c7586efce809""
+  ],
+  ""hand_coded"": true,
+  ""issue_number"": 332,
+  ""program_id"": ""M6-NY-P-da4e99ed2780"",
+  ""reason"": ""Hand-coded field selection by ChatGPT (AI-assisted research); researcher_interpretation. Review f072b6b1-5ce2-49e8-a124-b05c7e9274a9"",
+  ""review_id"": ""f072b6b1-5ce2-49e8-a124-b05c7e9274a9"",
+  ""school_id"": ""M6-NY-S-162354188c14"",
+  ""selection_year"": ""2025-26"",
+  ""site_id"": ""site-d2db397357c0530a824b986e83800b26"",
+  ""submitted_at"": ""2026-12-27T13:19:05Z"",
+  ""variable"": ""delivery_structure""
+}
+",2025-26,2025-26,not_reported,,metadata_only,researcher_hand_coding,source-96eac4db55a256e9beb7178c4b42dac8,f072b6b1-5ce2-49e8-a124-b05c7e9274a9:site-d2db397357c0530a824b986e83800b26:delivery_structure:selection,,HAND-CODED by ChatGPT (AI-assisted research). Review f072b6b1-5ce2-49e8-a124-b05c7e9274a9. Evidence: https://www.nycenet.edu/documents/oaosi/cep/2025-26/cep_M098.pdf#page=148. Reviewed grades: elementary. Full notes and quotation retained in the hand_coded_review claim and source journal.,
 claim-ffc0271aeba258818c7d1f3aa765886a,program,program_candidate-8b8b2b64f00c52b99dc3fcc7352a5e86,TAPR_reporting_category,two_way,2023-24,2023-24,not_reported,,provisional,source_record,source-e125597b05015146845b99314f2d0771,021901043:2023-24:two_way|language_track_01:category,,"Reporting-category association, not independent proof that this campus hosted that instructional model.",
 claim-ffc6faabf51051b3810f7eefcfda8ff1,school,TX-S057909123,hand_coded_review,"{
   ""batch_id"": ""3686e69a-683e-4c01-ad0f-af8bf85c2fc4"",
