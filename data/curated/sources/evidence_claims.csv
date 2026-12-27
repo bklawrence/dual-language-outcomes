@@ -135613,6 +135613,19 @@ claim-9a627b8db4bb53f8979d19a2c51552a2,program,program_candidate-c9b2971adba650c
 ",2025-26,2025-26,not_reported,,metadata_only,researcher_hand_coding,source-1610c922608857dfa562c17f15e0369b,f46adb47-42a5-4f4c-aef2-ead1875ead0e:site_candidate-3ecbe1def66f5128998e9afa7a967ab4:delivery_structure:selection,,HAND-CODED by bklawrence. Review f46adb47-42a5-4f4c-aef2-ead1875ead0e. Evidence: https://sites.google.com/dallasisd.org/dual-language/elementary. Reviewed grades: . Full notes and quotation retained in the hand_coded_review claim and source journal.,
 claim-9a630f6ab57c521fb621a01e8867c33d,program,program_candidate-8748f576835754e3a34aa60e642fe7d0,TAPR_reporting_category,one_way,2023-24,2023-24,not_reported,,provisional,source_record,source-e125597b05015146845b99314f2d0771,057914105:2023-24:one_way|language_track_01:category,,"Reporting-category association, not independent proof that this campus hosted that instructional model.",
 claim-9a6552f1826a59729254cfe4b8d60493,school,TX-S101902146,elementary_audit_school_grade_context,"{""fips"": 48, ""highest_grade_offered"": 5, ""lea_name"": ""ALDINE ISD"", ""lowest_grade_offered"": 1, ""match_method"": ""exact_state_school_id"", ""ncessch"": ""480771013692"", ""school_level"": 1, ""school_name"": ""OGDEN EL"", ""school_status"": 1, ""seasch"": ""101902-101902146"", ""snapshot_path"": ""data/raw/elementary_audit_2026_11_04/ccd_2024_tx.json"", ""state_leaid"": ""TX-101902"", ""year"": 2024}",2024-25,2024-25,not_reported,,documented,source_record,source-02971d0ea56655cdbfe90cb0b7289f10,ncessch=480771013692,,Dated school-grade context only. Match method: exact_state_school_id. No new official identity crosswalk or DL programme confirmation inferred.,
+claim-9a65e27b529e5c32a2f69026fc92dbc1,program,WP-CO-P-be3186a71d3f,reviewed_record_reference_scope,"{
+  ""earliest_reviewed_selection_year"": ""2025-26"",
+  ""evidence_ids"": [
+    ""hand_coded_evidence-95152bdab0355ef0936f1e20c561e0e4""
+  ],
+  ""evidence_table"": ""program_configurations"",
+  ""interpretation"": ""Reference-use bound, not a source date or a policy start date. The upper review bound does not establish a programme or policy end date."",
+  ""latest_reviewed_selection_year"": ""2025-26"",
+  ""program_id"": ""WP-CO-P-be3186a71d3f"",
+  ""school_id"": ""WP-CO-S-5407c010d8fa"",
+  ""site_id"": ""site-224a6bbfc9cb585089596465f23bed9f""
+}
+",2025-26,2025-26,not_reported,,metadata_only,reference_applicability_review,source-4a6586cf572357d7a7f0e0fe5754852d,0b461789-2caa-4cd6-b0a4-0fb3c8c9d40f:site-224a6bbfc9cb585089596465f23bed9f:delivery_structure:reference_scope,,The source observation retains its actual year/undated status. This review does not authorize use before the reviewed reference.,
 claim-9a676abcc1035ac6a3c6b8eb3ea618ea,school,TX-S220905126,elementary_audit_school_grade_context,"{""fips"": 48, ""highest_grade_offered"": 5, ""lea_name"": ""FORT WORTH ISD"", ""lowest_grade_offered"": -1, ""match_method"": ""exact_state_school_id"", ""ncessch"": ""481970001855"", ""school_level"": 1, ""school_name"": ""EAST HANDLEY EL"", ""school_status"": 1, ""seasch"": ""220905-220905126"", ""snapshot_path"": ""data/raw/elementary_audit_2026_11_04/ccd_2024_tx.json"", ""state_leaid"": ""TX-220905"", ""year"": 2024}",2024-25,2024-25,not_reported,,documented,source_record,source-02971d0ea56655cdbfe90cb0b7289f10,ncessch=481970001855,,Dated school-grade context only. Match method: exact_state_school_id. No new official identity crosswalk or DL programme confirmation inferred.,
 claim-9a680b1920445c17aa7c8558c8bfa0b7,program,M6-NY-P-e8b0fe593eee,hand_coded_structural_field_selection,"{
   ""batch_record_index"": 9,
@@ -182855,6 +182868,23 @@ claim-d0cb0a6c3d2e59c48e082decd987cd2a,program,program_candidate-6129dc469f5e53d
 }
 ",2025-26,2025-26,not_reported,,metadata_only,reference_applicability_review,source-6461db669b6950ccab89454acf1ca2df,delivery_review-c313d3f4576c5632acc8e0b4e4ae7b06:reference_scope,,The source observation retains its actual year/undated status. This review does not authorize use before the reviewed reference.,
 claim-d0cb3eb4337f56dfbfcf61c4cd049230,school,TX-S071902159,elementary_audit_school_grade_context,"{""fips"": 48, ""highest_grade_offered"": 5, ""lea_name"": ""EL PASO ISD"", ""lowest_grade_offered"": -1, ""match_method"": ""exact_state_school_id"", ""ncessch"": ""481830005707"", ""school_level"": 1, ""school_name"": ""POLK EL"", ""school_status"": 1, ""seasch"": ""071902-071902159"", ""snapshot_path"": ""data/raw/elementary_audit_2026_11_04/ccd_2024_tx.json"", ""state_leaid"": ""TX-071902"", ""year"": 2024}",2024-25,2024-25,not_reported,,documented,source_record,source-02971d0ea56655cdbfe90cb0b7289f10,ncessch=481830005707,,Dated school-grade context only. Match method: exact_state_school_id. No new official identity crosswalk or DL programme confirmation inferred.,
+claim-d0cb87e1d0fa53189e0393fe7b2a8624,program,WP-CO-P-be3186a71d3f,hand_coded_structural_field_selection,"{
+  ""batch_record_index"": 0,
+  ""evidence_ids"": [
+    ""hand_coded_evidence-95152bdab0355ef0936f1e20c561e0e4""
+  ],
+  ""hand_coded"": true,
+  ""issue_number"": 340,
+  ""program_id"": ""WP-CO-P-be3186a71d3f"",
+  ""reason"": ""Hand-coded field selection by ChatGPT (AI-assisted research); explicit_source_statement. Review 0b461789-2caa-4cd6-b0a4-0fb3c8c9d40f"",
+  ""review_id"": ""0b461789-2caa-4cd6-b0a4-0fb3c8c9d40f"",
+  ""school_id"": ""WP-CO-S-5407c010d8fa"",
+  ""selection_year"": ""2025-26"",
+  ""site_id"": ""site-224a6bbfc9cb585089596465f23bed9f"",
+  ""submitted_at"": ""2026-12-27T20:42:14Z"",
+  ""variable"": ""delivery_structure""
+}
+",2025-26,2025-26,not_reported,,metadata_only,researcher_hand_coding,source-4a6586cf572357d7a7f0e0fe5754852d,0b461789-2caa-4cd6-b0a4-0fb3c8c9d40f:site-224a6bbfc9cb585089596465f23bed9f:delivery_structure:selection,,HAND-CODED by ChatGPT (AI-assisted research). Review 0b461789-2caa-4cd6-b0a4-0fb3c8c9d40f. Evidence: https://www.eagleschools.net/departments/multilingual-education/dual-language. Reviewed grades: K-5. Full notes and quotation retained in the hand_coded_review claim and source journal.,
 claim-d0d084fde4d458f8954074b861350e63,school,TX-S227901160,hand_coded_review,"{
   ""batch_id"": ""0b46eec9-abf5-4431-a5ef-d665991daa91"",
   ""changes"": {
@@ -189970,6 +190000,41 @@ claim-d84f515d2bd1563890dbfd3489225c58,program,WP-NM-P-bbf42f36cc3e,structural_g
   ""variable"": ""instruction_languages""
 }
 ",2025-26,2025-26,not_reported,,metadata_only,field_specific_research_review,source-4dbd4eec5358500dba00e558a2de22b3,gap_pilot-afe80bcc13fa5904ad06492a5ffb5be6:review,,"Reference review, evidence dates, source chain, scope and inference method retained separately.",
+claim-d8500b4ccd36506697d5e68404ceda0d,school,WP-CO-S-5407c010d8fa,hand_coded_review,"{
+  ""batch_id"": ""b8def453-bccb-46fc-a252-84205957cf58"",
+  ""changes"": {
+    ""delivery_structure"": {
+      ""site_ids"": [
+        ""site-224a6bbfc9cb585089596465f23bed9f""
+      ],
+      ""value"": ""whole_school""
+    }
+  },
+  ""coded_at"": ""2026-12-27T20:42:10.002Z"",
+  ""coding_method"": ""explicit_source_statement"",
+  ""disposition"": ""coded"",
+  ""entry_method"": ""hand_coded"",
+  ""evidence_url"": ""https://www.eagleschools.net/departments/multilingual-education/dual-language"",
+  ""github_actor"": ""bklawrence"",
+  ""grade_scope"": ""K-5"",
+  ""hand_coded"": true,
+  ""issue_number"": 340,
+  ""issue_url"": ""https://github.com/bklawrence/dual-language-outcomes/issues/340"",
+  ""notes"": ""Undated district statement archived in wp_co_eagle.html. Applied to the reference year as an elementary classification only. Grades 6-8 are explicitly a strand and are excluded from this decision. No year-specific enrollment figures inferred."",
+  ""received_at"": ""2026-12-27T20:42:50.852005+00:00"",
+  ""reference_year"": ""2025-26"",
+  ""review_id"": ""0b461789-2caa-4cd6-b0a4-0fb3c8c9d40f"",
+  ""reviewer"": ""ChatGPT (AI-assisted research)"",
+  ""school_id"": ""WP-CO-S-5407c010d8fa"",
+  ""school_name"": ""Homestake Peak School"",
+  ""selected_site_id"": ""site-224a6bbfc9cb585089596465f23bed9f"",
+  ""source_locator"": ""Whole school list, Homestake Peak School grades K-5"",
+  ""source_quote"": ""The following schools provide a 50/50 Dual Language for their whole school: Avon Elementary Edwards Elementary Eagle Valley Elementary Gypsum Elementary Homestake Peak School grades K-5 Students who enter these schools will receive dual language instruction regardless of which grade level they enter."",
+  ""source_school_year"": null,
+  ""submitted_at"": ""2026-12-27T20:42:14Z"",
+  ""supersedes_review_id"": null
+}
+",2025-26,2025-26,not_reported,,metadata_only,researcher_hand_coding,source-4a6586cf572357d7a7f0e0fe5754852d,0b461789-2caa-4cd6-b0a4-0fb3c8c9d40f,,"Human-authored coding. Reference year, source year, reviewer, authenticated author, evidence URL, notes and inference status are separate.",
 claim-d85265676e5a5aa2b7baa9ab8c270bf3,school,WP-UT-S-82d1110b0bc6,assigned_elementary_allocation_model,50/50,,,not_reported,,provisional,user_authorized_statewide_model_assignment,source-2d3b0a79e85f51dea3d331f158800d6e,schedule-aba6531d114056e5a0cb22b307d10b86,source-8c4d6e0475d057f6bf84b7c88aabc19f,"Statewide model assignment, not an observed campus timetable, exact entering-cohort allocation or confirmation of 2025-26 operation. Secondary-only and unresolved-grade campuses do not inherit elementary models.",
 claim-d853292a64d65ba080abf22b85177c31,program,program_candidate-35cc9b07db845d8aa844e34527e4dd42,reviewed_record_reference_scope,"{
   ""earliest_reviewed_selection_year"": ""2025-26"",

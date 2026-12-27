@@ -1,0 +1,40 @@
+{
+  "batch_id": "b8def453-bccb-46fc-a252-84205957cf58",
+  "records": [
+    {
+      "changes": {
+        "delivery_structure": {
+          "site_ids": [
+            "site-224a6bbfc9cb585089596465f23bed9f"
+          ],
+          "value": "whole_school"
+        }
+      },
+      "coded_at": "2026-12-27T20:42:10.002Z",
+      "coding_method": "explicit_source_statement",
+      "disposition": "coded",
+      "evidence_url": "https://www.eagleschools.net/departments/multilingual-education/dual-language",
+      "grade_scope": "K-5",
+      "notes": "Undated district statement archived in wp_co_eagle.html. Applied to the reference year as an elementary classification only. Grades 6-8 are explicitly a strand and are excluded from this decision. No year-specific enrollment figures inferred.",
+      "reference_year": "2025-26",
+      "review_id": "0b461789-2caa-4cd6-b0a4-0fb3c8c9d40f",
+      "reviewer": "ChatGPT (AI-assisted research)",
+      "school_id": "WP-CO-S-5407c010d8fa",
+      "school_name": "Homestake Peak School",
+      "selected_site_id": "site-224a6bbfc9cb585089596465f23bed9f",
+      "source_locator": "Whole school list, Homestake Peak School grades K-5",
+      "source_quote": "The following schools provide a 50/50 Dual Language for their whole school: Avon Elementary Edwards Elementary Eagle Valley Elementary Gypsum Elementary Homestake Peak School grades K-5 Students who enter these schools will receive dual language instruction regardless of which grade level they enter.",
+      "source_school_year": null,
+      "supersedes_review_id": null
+    }
+  ],
+  "submission": {
+    "github_actor": "bklawrence",
+    "hand_coded": true,
+    "issue_number": 340,
+    "issue_url": "https://github.com/bklawrence/dual-language-outcomes/issues/340",
+    "received_at": "2026-12-27T20:42:50.852005+00:00",
+    "submitted_at": "2026-12-27T20:42:14Z"
+  },
+  "version": 1
+}
