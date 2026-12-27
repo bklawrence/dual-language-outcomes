@@ -95101,6 +95101,23 @@ claim-6c7fd59b0a1356edabd4638e711cc6b1,program,program_candidate-e7b47fe4a2975c8
 }
 ",2026-27,2026-27,not_reported,,metadata_only,researcher_hand_coding,source-8e53b3db04c85403ac525b723fb41377,a1597619-13d9-4639-a75e-f68e6e4eeed4:site_candidate-e3fb52e551305632a0c9883cdb92558f:elementary_allocation_model:selection,,HAND-CODED by ChatGPT (AI-assisted research). Review a1597619-13d9-4639-a75e-f68e6e4eeed4. Evidence: https://www.garlandisd.net/programs-services/emergent-bilingual-eb/elementary-emergent-bilingual-programs. Reviewed grades: K. Full notes and quotation retained in the hand_coded_review claim and source journal.,
 claim-6c7fecb55c895fe3b667d13dd5967173,program,program_candidate-79baeac17fca54d8b1db831d1268dee4,TAPR_reporting_category,one_way,2023-24,2023-24,not_reported,,provisional,source_record,source-e125597b05015146845b99314f2d0771,057905147:2023-24:one_way|language_track_01:category,,"Reporting-category association, not independent proof that this campus hosted that instructional model.",
+claim-6c805bb860a05f45a9da2e42e2f3fccf,program,NV-P-5074d4c7a28f,hand_coded_structural_field_selection,"{
+  ""batch_record_index"": 0,
+  ""evidence_ids"": [
+    ""hand_coded_evidence-e48a66edb8bf5fedbcc8d1430c1573ba""
+  ],
+  ""hand_coded"": true,
+  ""issue_number"": 339,
+  ""program_id"": ""NV-P-5074d4c7a28f"",
+  ""reason"": ""Hand-coded field selection by ChatGPT (AI-assisted research); researcher_interpretation. Review 6ba70844-f7a3-42f0-b326-2d554e2b30d0"",
+  ""review_id"": ""6ba70844-f7a3-42f0-b326-2d554e2b30d0"",
+  ""school_id"": ""NV-S-72571250a8a1"",
+  ""selection_year"": ""2025-26"",
+  ""site_id"": ""site-16073405aec85a7c87e44dddfd4a3362"",
+  ""submitted_at"": ""2026-12-27T20:30:09Z"",
+  ""variable"": ""delivery_structure""
+}
+",2025-26,2025-26,not_reported,,metadata_only,researcher_hand_coding,source-50c30f6c6dbd51a89a3614a03a625b98,6ba70844-f7a3-42f0-b326-2d554e2b30d0:site-16073405aec85a7c87e44dddfd4a3362:delivery_structure:selection,,HAND-CODED by ChatGPT (AI-assisted research). Review 6ba70844-f7a3-42f0-b326-2d554e2b30d0. Evidence: https://mountrose.washoeschools.net/fs/resource-manager/view/ba7390b3-bb70-48c9-8b40-ed7bc462ec2f#page=16. Reviewed grades: elementary. Full notes and quotation retained in the hand_coded_review claim and source journal.,
 claim-6c811b4830275a99a98e0f4d697d94b2,schedule,schedule-de47eedb1aa15018ada1017cd30a2744,allocation_source_selection,"{""basis"": ""instructional_policy_not_observed_exposure"", ""grade"": ""K"", ""grade_support"": ""EXPLICIT_GRADE"", ""label"": ""80/20"", ""locator"": ""Wellstone Elementary / published instructional model"", ""notes"": ""Official language-specific elementary pathway model. English literacy starts later in some one-way programmes; published entry model retained without treating it as an observed full-day timetable. Later-grade ratios differ."", ""period"": ""undated public programme page; retrieved 2026-11-05"", ""shares"": {""English"": 20, ""Spanish"": 80}, ""source"": ""nc_mn_spps_programme""}",,,not_reported,,documented,source_record,source-95f695e5233157eaa7bf5b26a2837542,NC-MN-P-2c757f8af204:allocation:0; Wellstone Elementary / published instructional model,source-8914cb43e2545321b4503938790ed631,Official language-specific elementary pathway model. English literacy starts later in some one-way programmes; published entry model retained without treating it as an observed full-day timetable. Later-grade ratios differ.,undated public programme page; retrieved 2026-11-05
 claim-6c81474096e6559d8d2c357770452de6,program,NC-MN-P-0850b8c568d4,source_structural_observation,"{""delivery"": ""whole_school"", ""grade"": ""PreK-5"", ""label"": ""70/30"", ""language_role"": ""instruction_language"", ""languages"": [""Hmong"", ""English""], ""locator"": ""Txuj Ci HMong Language & Culture – Lower Campus / Hmong immersion"", ""notes"": ""Official language-specific elementary pathway model. English literacy starts later in some one-way programmes; published entry model retained without treating it as an observed full-day timetable. Later-grade ratios differ."", ""period"": ""undated public programme page; retrieved 2026-11-05"", ""population"": ""two_way"", ""source"": ""nc_mn_spps_programme"", ""verification"": ""documented""}",,,not_reported,,documented,source_record,source-95f695e5233157eaa7bf5b26a2837542,NC-MN-P-0850b8c568d4:observation:0; Txuj Ci HMong Language & Culture – Lower Campus / Hmong immersion,source-8914cb43e2545321b4503938790ed631,"Raw composite cells, language/model caveats and differing grade scopes are retained; not every listed language is an immersion track.",undated public programme page; retrieved 2026-11-05
 claim-6c81e069d16e5da2b2a6b644c9f3b136,school,WP-UT-S-f229b093327d,elementary_audit_school_grade_context,"{""fips"": 49, ""highest_grade_offered"": 5, ""lea_name"": ""Box Elder District"", ""lowest_grade_offered"": 0, ""match_method"": ""exact_normalized_school_and_district"", ""ncessch"": ""490009000057"", ""school_level"": 1, ""school_name"": ""Lake View School"", ""school_status"": 1, ""seasch"": ""03-03150"", ""snapshot_path"": ""data/raw/elementary_audit_2026_11_04/ccd_2024_ut.json"", ""state_leaid"": ""UT-03"", ""year"": 2024}",2024-25,2024-25,not_reported,,documented,source_record,source-7e74397245805f7fad95a055dacd4dc8,ncessch=490009000057,,Dated school-grade context only. Match method: exact_normalized_school_and_district. No new official identity crosswalk or DL programme confirmation inferred.,
@@ -122357,6 +122374,19 @@ claim-8bcad3820a395aa7aebf173c73d363a6,program,program_candidate-fb76030d57745bc
   ""site_id"": ""site_candidate-4190f9ce65ca53819617677724d992ff""
 }
 ",2026-27,2026-27,not_reported,,metadata_only,reference_applicability_review,source-281ff7cb6df958f197ea66511c72e4c9,d21f4a21-c0b2-4e43-b971-afbd5a77fd8b:site_candidate-4190f9ce65ca53819617677724d992ff:delivery_structure:reference_scope,,The source observation retains its actual year/undated status. This review does not authorize use before the reviewed reference.,
+claim-8bcbc847526d5436931d2e60c77ecefd,program,NV-P-5074d4c7a28f,reviewed_record_reference_scope,"{
+  ""earliest_reviewed_selection_year"": ""2025-26"",
+  ""evidence_ids"": [
+    ""hand_coded_evidence-e48a66edb8bf5fedbcc8d1430c1573ba""
+  ],
+  ""evidence_table"": ""program_configurations"",
+  ""interpretation"": ""Reference-use bound, not a source date or a policy start date. The upper review bound does not establish a programme or policy end date."",
+  ""latest_reviewed_selection_year"": ""2025-26"",
+  ""program_id"": ""NV-P-5074d4c7a28f"",
+  ""school_id"": ""NV-S-72571250a8a1"",
+  ""site_id"": ""site-16073405aec85a7c87e44dddfd4a3362""
+}
+",2025-26,2025-26,not_reported,,metadata_only,reference_applicability_review,source-50c30f6c6dbd51a89a3614a03a625b98,6ba70844-f7a3-42f0-b326-2d554e2b30d0:site-16073405aec85a7c87e44dddfd4a3362:delivery_structure:reference_scope,,The source observation retains its actual year/undated status. This review does not authorize use before the reviewed reference.,
 claim-8bce12ba00815f4eaa9aabbe19a5cf11,program,GL-IL-P-1f3df0429f57,source_structural_observation,"{""delivery"": ""strand"", ""grade"": ""K-5"", ""label"": null, ""language_role"": ""instruction_language"", ""languages"": [""Spanish"", ""English""], ""locator"": ""Elmwood Elementary School / Spanish immersion"", ""notes"": ""District explicitly names five elementary hosts and one strand per grade. Separate allocation table says K–1 80/20, g2 70/30, g3 60/40, g4–5 50/50."", ""period"": ""undated public programme page; retrieved 2026-11-05"", ""population"": ""two_way"", ""source"": ""gl_w4_ab2453db"", ""verification"": ""documented""}",,,not_reported,,documented,source_record,source-e3962a9fcd0a5495becf54df298168a0,GL-IL-P-1f3df0429f57:observation:0; Elmwood Elementary School / Spanish immersion,source-629d0f8d70ad565ea77357ea3d631030,"Raw composite cells, language/model caveats and differing grade scopes are retained; not every listed language is an immersion track.",undated public programme page; retrieved 2026-11-05
 claim-8bcf2348b9355368b2ce1270f19bae03,school,OR-S410474001348,elementary_audit_school_grade_context,"{""fips"": 41, ""highest_grade_offered"": 5, ""lea_name"": ""Eugene SD 4J"", ""lowest_grade_offered"": 0, ""match_method"": ""existing_nces_id"", ""ncessch"": ""410474001348"", ""school_level"": 1, ""school_name"": ""Yujin Gakuen Elementary School"", ""school_status"": 1, ""seasch"": ""00000000002082-00000000000000001259"", ""snapshot_path"": ""data/raw/elementary_audit_2026_11_04/ccd_2024_or.json"", ""state_leaid"": ""OR-00000000002082"", ""year"": 2024}",2024-25,2024-25,not_reported,,documented,source_record,source-4c8f5c7a692951d5aecf3fb5cbf27bdd,ncessch=410474001348,,Dated school-grade context only. Match method: existing_nces_id. No new official identity crosswalk or DL programme confirmation inferred.,
 claim-8bcf54d72017599faead3462cee5115b,program,program_candidate-0415384046e455e092efea058c1e86e9,reviewed_record_reference_scope,"{
@@ -147187,6 +147217,41 @@ claim-a7a75eb57d205bc1957df4dfcb3a0b7c,school,TX-S057905188,hand_coded_review,"{
   ""supersedes_review_id"": null
 }
 ",2025-26,2025-26,not_reported,,metadata_only,researcher_hand_coding,source-090da743d6c557c2ada2fd80de588e2d,0dd16356-5029-4f05-98f8-c37db9504734,,"Human-authored coding. Reference year, source year, reviewer, authenticated author, evidence URL, notes and inference status are separate.",
+claim-a7aa31b5153e58e0a7dce8229c995a13,school,NV-S-72571250a8a1,hand_coded_review,"{
+  ""batch_id"": ""0697d92d-33f4-4467-af01-56953e2ec196"",
+  ""changes"": {
+    ""delivery_structure"": {
+      ""site_ids"": [
+        ""site-16073405aec85a7c87e44dddfd4a3362""
+      ],
+      ""value"": ""strand""
+    }
+  },
+  ""coded_at"": ""2026-12-27T20:30:06.441731+00:00"",
+  ""coding_method"": ""researcher_interpretation"",
+  ""disposition"": ""coded"",
+  ""entry_method"": ""hand_coded"",
+  ""evidence_url"": ""https://mountrose.washoeschools.net/fs/resource-manager/view/ba7390b3-bb70-48c9-8b40-ed7bc462ec2f#page=16"",
+  ""github_actor"": ""bklawrence"",
+  ""grade_scope"": ""elementary"",
+  ""hand_coded"": true,
+  ""issue_number"": 339,
+  ""issue_url"": ""https://github.com/bklawrence/dual-language-outcomes/issues/339"",
+  ""notes"": ""Researcher decision to classify as strand. We interpret separate outreach for two-way immersion alongside general kindergarten outreach and the school brochure describing immersion as an option and enrollment in a program at Mount Rose as evidence of a distinct pathway. This is an inference. No 2025-26 participation count is stated. Brochure (2021), p. 1 https://mountrose.washoeschools.net/fs/resource-manager/view/9864b904-6482-489d-8e12-b8f3fc51a799 . Replaces rejected submission #338. No allocation change."",
+  ""received_at"": ""2026-12-27T20:30:57.834794+00:00"",
+  ""reference_year"": ""2025-26"",
+  ""review_id"": ""6ba70844-f7a3-42f0-b326-2d554e2b30d0"",
+  ""reviewer"": ""ChatGPT (AI-assisted research)"",
+  ""school_id"": ""NV-S-72571250a8a1"",
+  ""school_name"": ""Mount Rose K-8 School of Languages"",
+  ""selected_site_id"": ""site-16073405aec85a7c87e44dddfd4a3362"",
+  ""source_locator"": ""2025-26 School Improvement Plan, p. 16, kindergarten events"",
+  ""source_quote"": ""Kinder Kick Off                          Aug. 14, 2025\nTWI Kinder Informational Night           March 2026"",
+  ""source_school_year"": ""2025-26"",
+  ""submitted_at"": ""2026-12-27T20:30:09Z"",
+  ""supersedes_review_id"": null
+}
+",2025-26,2025-26,not_reported,,metadata_only,researcher_hand_coding,source-50c30f6c6dbd51a89a3614a03a625b98,6ba70844-f7a3-42f0-b326-2d554e2b30d0,,"Human-authored coding. Reference year, source year, reviewer, authenticated author, evidence URL, notes and inference status are separate.",
 claim-a7ac29cd54ae52a2aae5ab0e1c6a7c84,school,WP-UT-S-56ca3901b89f,assigned_elementary_allocation_model,50/50,,,not_reported,,provisional,user_authorized_statewide_model_assignment,source-2d3b0a79e85f51dea3d331f158800d6e,schedule-a635290048e55a9692519e074e6dcbec,source-8c4d6e0475d057f6bf84b7c88aabc19f,"Statewide model assignment, not an observed campus timetable, exact entering-cohort allocation or confirmation of 2025-26 operation. Secondary-only and unresolved-grade campuses do not inherit elementary models.",
 claim-a7ad38773f4952a282685c0248d7c90f,program,GL-IN-P-6ef1835f9e53,reviewed_reference_year_assessment,"{""eligibility"": ""documented_public_academic_immersion"", ""funding"": ""documented_public_charter"", ""locator"": ""Global Prep Academy / Spanish immersion"", ""method"": ""continuity_no_end_indication"", ""notes"": ""Reference-year research assessment is distinct from the source date. Established programme is still listed by its operator; no ending/change indication found in the saved programme/pathway sources. Not annual certification or statewide completeness."", ""period"": ""undated state programme directory; includes 2023-24 enrolment notes"", ""scope"": ""academic_content_immersion"", ""source"": ""gl_in_state"", ""status"": ""confirmed_2025_26"", ""year"": ""2025-26""}",2025-26,2025-26,not_reported,,metadata_only,source_record,source-901e97472a135aeebdb197d83e6bcc3f,GL-IN-P-6ef1835f9e53:reference,,,2025-26 research assessment; evidence periods remain separate
 claim-a7ae4580859f578f94a98a929c2027e2,program,CA-P-0698199e49cb,allocation_change_notes,SFUSD changed all Spanish DLI/biliteracy kindergarten starting allocations from the former 80/20 model to 50/50 beginning in 2025–26. Historical 80/20 claims remain dated in the ledger.,2025-26,2025-26,not_reported,,documented,source_record,citation-31b48d1984805c0ba3c9f1b8298aee39,CA-P-0698199e49cb-25-E-14,source-6ec4360156295981bb8407b21f1e6fb3,"{""classification"": ""official_campus_or_named_district_evidence"", ""conflicting_or_unresolved"": """", ""excerpt_or_paraphrase"": ""The district FAQ explicitly says all Spanish DLI and Spanish Biliteracy programs begin 50% Spanish / 50% English in kindergarten in 2025–26, and identifies the former kindergarten model as 80/20."", ""source_date"": """"}",2025-26
