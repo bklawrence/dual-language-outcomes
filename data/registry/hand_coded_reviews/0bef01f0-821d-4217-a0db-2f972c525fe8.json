@@ -1,0 +1,40 @@
+{
+  "batch_id": "0bef01f0-821d-4217-a0db-2f972c525fe8",
+  "records": [
+    {
+      "changes": {
+        "delivery_structure": {
+          "site_ids": [
+            "site-388963f9fa195052a2cbba1d5c2fef56"
+          ],
+          "value": "whole_school"
+        }
+      },
+      "coded_at": "2026-12-27T20:59:16.114Z",
+      "coding_method": "researcher_interpretation",
+      "disposition": "coded",
+      "evidence_url": "https://corralesis.org/bilingual-academics/",
+      "grade_scope": "K-5",
+      "notes": "Elementary K-5 only. The school identifies its IB Primary Years Programme itself as immersion. The PYP is a whole-school framework for the primary years, and the school specifies instruction for each grade. Researcher interpretation of undated campus policy, not a 2025-26 enrollment count. Excludes Middle Years Spanish classes.",
+      "reference_year": "2025-26",
+      "review_id": "93e21e9e-131d-4dbf-8a0a-8bb6ae842d3d",
+      "reviewer": "ChatGPT (AI-assisted research)",
+      "school_id": "WP-NM-S-2b3732e5ec33",
+      "school_name": "Corrales International School",
+      "selected_site_id": "site-388963f9fa195052a2cbba1d5c2fef56",
+      "source_locator": "Bilingual Academics, paragraph describing the Primary Years Programme (PYP)",
+      "source_quote": "Corrales International School's PYP is a spanish immersion program with Kinder and 1st grades taught 90% in Spanish and 10% in English, and 2nd/3rd grades and 4th/5th grades team-taught in a 50/50 model with all subjects covered in each language.",
+      "source_school_year": null,
+      "supersedes_review_id": null
+    }
+  ],
+  "submission": {
+    "github_actor": "bklawrence",
+    "hand_coded": true,
+    "issue_number": 342,
+    "issue_url": "https://github.com/bklawrence/dual-language-outcomes/issues/342",
+    "received_at": "2026-12-27T21:00:04.150273+00:00",
+    "submitted_at": "2026-12-27T20:59:22Z"
+  },
+  "version": 1
+}

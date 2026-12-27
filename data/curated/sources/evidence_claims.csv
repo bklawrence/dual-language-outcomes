@@ -50437,6 +50437,23 @@ claim-3a0c35987edb549c88908cb0d4300996,program,WP-NM-P-315a5474b484,reviewed_rec
   ""site_id"": ""site-6b2df1293cb557fb8622c509ac561834""
 }
 ",2025-26,2025-26,not_reported,,metadata_only,reference_applicability_review,source-4dbd4eec5358500dba00e558a2de22b3,gap_pilot-cbf104c389a5521c924b296f8e98b3df:reference_scope,,The source observation retains its actual year/undated status. This review does not authorize use before the reviewed reference.,
+claim-3a0d693d99855eb69a8dc294aeccd0df,program,WP-NM-P-079149ca2748,hand_coded_structural_field_selection,"{
+  ""batch_record_index"": 0,
+  ""evidence_ids"": [
+    ""hand_coded_evidence-8087a97fa7565719b1868ac681ef00a0""
+  ],
+  ""hand_coded"": true,
+  ""issue_number"": 342,
+  ""program_id"": ""WP-NM-P-079149ca2748"",
+  ""reason"": ""Hand-coded field selection by ChatGPT (AI-assisted research); researcher_interpretation. Review 93e21e9e-131d-4dbf-8a0a-8bb6ae842d3d"",
+  ""review_id"": ""93e21e9e-131d-4dbf-8a0a-8bb6ae842d3d"",
+  ""school_id"": ""WP-NM-S-2b3732e5ec33"",
+  ""selection_year"": ""2025-26"",
+  ""site_id"": ""site-388963f9fa195052a2cbba1d5c2fef56"",
+  ""submitted_at"": ""2026-12-27T20:59:22Z"",
+  ""variable"": ""delivery_structure""
+}
+",2025-26,2025-26,not_reported,,metadata_only,researcher_hand_coding,source-273f764d3765564db49f787fc97a32b6,93e21e9e-131d-4dbf-8a0a-8bb6ae842d3d:site-388963f9fa195052a2cbba1d5c2fef56:delivery_structure:selection,,HAND-CODED by ChatGPT (AI-assisted research). Review 93e21e9e-131d-4dbf-8a0a-8bb6ae842d3d. Evidence: https://corralesis.org/bilingual-academics/. Reviewed grades: K-5. Full notes and quotation retained in the hand_coded_review claim and source journal.,
 claim-3a0dc30563995499978d6ea510c2b54e,program,M6-NY-P-3ae7e68c30f3,source_structural_observation,"{""delivery"": ""unknown"", ""grade"": ""elementary"", ""label"": null, ""language_role"": ""instruction_language"", ""languages"": [""Spanish"", ""English""], ""locator"": ""Language Allocation Policy, Part II programme table; Part III DLBE model/subjects; Part V core content"", ""notes"": ""School-specific 2025–26 annual plan reviewed; classroom counts, pupil integration percentages, ENL minutes and separate TBE ratios are not used as DL time shares."", ""period"": ""2025-26"", ""population"": ""one_way"", ""programme_model_source_text"": ""Our school implements a Spanish Dual Language One-Way 50/50 model. This is a self-contained general education program with one dual language class per grade from Kindergarten through Grade 5. Classes are heterogeneously mixed across English Language Learners (ELLs) and English proficient students. This one-way model enrolls primarily Spanish-dominant ELLs alongside English-dominant students whose home language is Spanish. Throughout the instructional day, ELLs and non-ELLs are fully integrated and learn together. We use a combination of whole group and small group teaching models. The teacher introduces concepts to the entire class and then breaks students into smaller groups based on their individual needs and proficiency levels. These groups are flexible and change according to content area and language of instruction. Instruction is split evenly between the two languages, with a daily language rotation: Monday and Wednesday: Instruction is delivered in English Tuesday and Thursday: Instruction is delivered in Spanish Friday: Instruction is split half-day English and half-day Spanish This 50/50 instructional split ensures that students receive balanced exposure to both English and Spanish throughout the week, promoting bilingualism, biliteracy, and cross-cultural understanding. Our school utilizes a range of curricular resources and instructional absolutes to support Dual Language and ENL instruction. For literacy, we use Arriba La Lectura and Benchmark / Aprendo Leyendo for phonics and reading skills. I-ready spanish diagnostics. Math instruction is supported with Envision Matemáticas, and Spanish language learning is reinforced through Amplify. Estrellita is used in lower grades. In grades k-5 during small group time teachers utlize aprendo leyendo during Spanish phonics. In addition, Dual Language vertical teams collaborate regularly to ensure alignment of curriculum, instructional practices, and student supports across grade levels. These resources and structures help ensure consistent, high-quality instruction in both languages while addressing the needs of all learners on a weekly basis during common planning period. "", ""source"": ""nyf_cep_28Q082"", ""subject_language_source_text"": "" On Monday and Wednesday ELA and Math are taught in English. On Tuesday and Thursday HLA and Math are taught in Spanish. On Friday ELA and Science are taught in English and Math and Social Studies are taught in Spanish. The language the content area is taught in is dependent on the language of instruction for the day. DBN: 28Q082 School: P.S. 082 Hammond 144 of 211"", ""verification"": ""documented""}",2025-26,2025-26,not_reported,,documented,source_record,source-972f165f349352e39e774a28f25e3024,"M6-NY-P-3ae7e68c30f3:observation:1; Language Allocation Policy, Part II programme table; Part III DLBE model/subjects; Part V core content",source-6fbbca273fbb5d5ab213e9a0fd795aaa,"Raw composite cells, language/model caveats and differing grade scopes are retained; not every listed language is an immersion track.",2025-26
 claim-3a0e193931405c179cf57e9ba2b6f478,program,program_candidate-e490a6fd674c577d9fa90612ab52029e,hand_coded_structural_field_selection,"{
   ""batch_record_index"": 1,
@@ -103258,6 +103275,41 @@ claim-771db28444a15611b17e8ee5abb24ab4,school,M6-CT-S-b117781f1c2f,elementary_au
 claim-771e352144125b9fb5ab5815d28b23fb,program,CA-P-1f48aa5702ca,instruction_languages,Korean | English,,,not_reported,,documented,source_record,source-c5fcd698e1c2504f88c1d7cd34b1aa9c,CA-P-1f48aa5702ca-25-E-4,source-6ec4360156295981bb8407b21f1e6fb3,"{""classification"": ""undated_official_district_explicit_campus"", ""conflicting_or_unresolved"": """", ""excerpt_or_paraphrase"": ""LAUSD public Dual Language Schools Online Directory row(s) recqgik8d1Q5He6Lc: school Fairfax HS; program Korean Dual Language Two-Way Immersion Program; Elementary Model N/A; source grade span 9-12; campus configuration HS."", ""source_date"": """"}",
 claim-771e94da8d3f5f6f993a17526f195c7a,program,SE-SC-P-2ee68654b45f,source_structural_observation,"{""delivery"": ""whole_school"", ""grade"": ""K-5"", ""label"": null, ""language_role"": ""instruction_language"", ""languages"": [""Spanish"", ""English""], ""locator"": ""Cherry Park Elementary School of Language Immersion / Spanish immersion"", ""notes"": ""Handbook cover says 2024-2025 despite URL filename ending -25. It explicitly names French/Spanish continuations at Sullivan and Rock Hill High; no percentage model inferred from the handbook."", ""period"": ""2024-25"", ""population"": ""unknown"", ""source"": ""se_sc_rockhill25"", ""verification"": ""documented""}",2024-25,2024-25,not_reported,,documented,source_record,source-6a45a1f8c65e5654bb1313e7883ebb6c,SE-SC-P-2ee68654b45f:observation:0; Cherry Park Elementary School of Language Immersion / Spanish immersion,source-0eda3984f30953698884004047733ec8,"Raw composite cells, language/model caveats and differing grade scopes are retained; not every listed language is an immersion track.",2024-25
 claim-771fd0dc837c572db3b7872c2ae4be88,program,NE5-MA-P-78d1ef00c0df,continuity_review,"{""checked_source_types"": [""official programme/pathway page""], ""decision"": ""no_end_indication_in_checked_sources"", ""limitations"": ""Bounded source review. No claim to a complete district-board or news archive search; named source periods are not backdated."", ""program_ids"": [""NE5-MA-P-78d1ef00c0df""], ""rationale"": ""Reference-year research assessment is distinct from the source date. Established programme sources and bounded change review supply no confirmed ending before the reference year in checked sources; later events remain separate. Not annual certification or statewide completeness."", ""reference_year"": ""2025-26"", ""review_date"": ""2026-11-06"", ""review_id"": ""NE5-MA-P-78d1ef00c0df-CONTINUITY-2025-26"", ""source_keys"": [""ne5_ma_list""], ""state"": ""MA""}",2025-26,2025-26,not_reported,,continuity_review,continuity_review,source-e89f4d251b9b526aa440d17cf0eeacbb,NE5-MA-P-78d1ef00c0df:NE5-MA-P-78d1ef00c0df-CONTINUITY-2025-26,source-f0ccc42e47cf5a38b2032377a807757c,"User-authorized continuity assessment, not government certification or a newly observed annual configuration.",2025-26
+claim-7724055cc8205f23abfe247354d1b240,school,WP-NM-S-2b3732e5ec33,hand_coded_review,"{
+  ""batch_id"": ""0bef01f0-821d-4217-a0db-2f972c525fe8"",
+  ""changes"": {
+    ""delivery_structure"": {
+      ""site_ids"": [
+        ""site-388963f9fa195052a2cbba1d5c2fef56""
+      ],
+      ""value"": ""whole_school""
+    }
+  },
+  ""coded_at"": ""2026-12-27T20:59:16.114Z"",
+  ""coding_method"": ""researcher_interpretation"",
+  ""disposition"": ""coded"",
+  ""entry_method"": ""hand_coded"",
+  ""evidence_url"": ""https://corralesis.org/bilingual-academics/"",
+  ""github_actor"": ""bklawrence"",
+  ""grade_scope"": ""K-5"",
+  ""hand_coded"": true,
+  ""issue_number"": 342,
+  ""issue_url"": ""https://github.com/bklawrence/dual-language-outcomes/issues/342"",
+  ""notes"": ""Elementary K-5 only. The school identifies its IB Primary Years Programme itself as immersion. The PYP is a whole-school framework for the primary years, and the school specifies instruction for each grade. Researcher interpretation of undated campus policy, not a 2025-26 enrollment count. Excludes Middle Years Spanish classes."",
+  ""received_at"": ""2026-12-27T21:00:04.150273+00:00"",
+  ""reference_year"": ""2025-26"",
+  ""review_id"": ""93e21e9e-131d-4dbf-8a0a-8bb6ae842d3d"",
+  ""reviewer"": ""ChatGPT (AI-assisted research)"",
+  ""school_id"": ""WP-NM-S-2b3732e5ec33"",
+  ""school_name"": ""Corrales International School"",
+  ""selected_site_id"": ""site-388963f9fa195052a2cbba1d5c2fef56"",
+  ""source_locator"": ""Bilingual Academics, paragraph describing the Primary Years Programme (PYP)"",
+  ""source_quote"": ""Corrales International School's PYP is a spanish immersion program with Kinder and 1st grades taught 90% in Spanish and 10% in English, and 2nd/3rd grades and 4th/5th grades team-taught in a 50/50 model with all subjects covered in each language."",
+  ""source_school_year"": null,
+  ""submitted_at"": ""2026-12-27T20:59:22Z"",
+  ""supersedes_review_id"": null
+}
+",2025-26,2025-26,not_reported,,metadata_only,researcher_hand_coding,source-273f764d3765564db49f787fc97a32b6,93e21e9e-131d-4dbf-8a0a-8bb6ae842d3d,,"Human-authored coding. Reference year, source year, reviewer, authenticated author, evidence URL, notes and inference status are separate.",
 claim-77247a6888635137905eb6200d5f8f08,program,program_candidate-1f7b77059ded5907b453b5646fc77646,hand_coded_structural_field_selection,"{
   ""batch_record_index"": 3,
   ""evidence_ids"": [
@@ -139126,6 +139178,19 @@ claim-9e1cb0e4e4445133ba32e7e518a8371c,program,program_candidate-b211d3951b5c585
 }
 ",2026-27,2026-27,not_reported,,metadata_only,reference_applicability_review,source-05d9022557d15337be6286387a3ce982,e1758dd7-62a3-4f29-8d89-d573ededc6a0:site_candidate-2cc36952a28f54b28e8cd0c0f5a3dd99:population_model:reference_scope,,The source observation retains its actual year/undated status. This review does not authorize use before the reviewed reference.,
 claim-9e1dc068ba1058f78c5c1fd8be4a1dbd,program,CA-P-81cc6cd9e6fd,partner_language,Spanish,,,not_reported,,documented,source_record,source-c5fcd698e1c2504f88c1d7cd34b1aa9c,CA-P-81cc6cd9e6fd-25-E-3,source-6ec4360156295981bb8407b21f1e6fb3,"{""classification"": ""undated_official_district_explicit_campus"", ""conflicting_or_unresolved"": """", ""excerpt_or_paraphrase"": ""LAUSD public Dual Language Schools Online Directory row(s) rec5njTkFe68OrroO: school Alta Loma ES; program Spanish Dual Language Two-Way Immersion Program; Elementary Model 70/30; source grade span K-4; campus configuration ES."", ""source_date"": """"}",
+claim-9e204be0f78e5eef877dd0624fd85cc8,program,WP-NM-P-079149ca2748,reviewed_record_reference_scope,"{
+  ""earliest_reviewed_selection_year"": ""2025-26"",
+  ""evidence_ids"": [
+    ""hand_coded_evidence-8087a97fa7565719b1868ac681ef00a0""
+  ],
+  ""evidence_table"": ""program_configurations"",
+  ""interpretation"": ""Reference-use bound, not a source date or a policy start date. The upper review bound does not establish a programme or policy end date."",
+  ""latest_reviewed_selection_year"": ""2025-26"",
+  ""program_id"": ""WP-NM-P-079149ca2748"",
+  ""school_id"": ""WP-NM-S-2b3732e5ec33"",
+  ""site_id"": ""site-388963f9fa195052a2cbba1d5c2fef56""
+}
+",2025-26,2025-26,not_reported,,metadata_only,reference_applicability_review,source-273f764d3765564db49f787fc97a32b6,93e21e9e-131d-4dbf-8a0a-8bb6ae842d3d:site-388963f9fa195052a2cbba1d5c2fef56:delivery_structure:reference_scope,,The source observation retains its actual year/undated status. This review does not authorize use before the reviewed reference.,
 claim-9e20f6216e715f329be202d3d35bedbc,program,program_candidate-c5525e1594c350f3ab3a4a92295ff11d,hand_coded_structural_field_selection,"{
   ""batch_record_index"": 3,
   ""evidence_ids"": [
