@@ -1,0 +1,40 @@
+{
+  "batch_id": "21c4f909-2341-4b7e-adc8-dbb2658361cc",
+  "records": [
+    {
+      "changes": {
+        "delivery_structure": {
+          "site_ids": [
+            "site_candidate-6a5f6891ede75d988f38e3760a394e13"
+          ],
+          "value": "strand"
+        }
+      },
+      "coded_at": "2026-12-27T12:44:49.493308+00:00",
+      "coding_method": "explicit_source_statement",
+      "disposition": "coded",
+      "evidence_url": "https://resources.finalsite.net/images/v1794610616/fwisdorg/vzxuo66kna0um95zmtff/135_Van_Zandt_Guinn_Elementary_School.pdf#page=12",
+      "grade_scope": "elementary",
+      "notes": "Grade examples include “1-Kindergarten GP, 1 Kindergarten DL, 2-1st Grade GP, 1-1st Grade DL”. The class list explicitly begins “Currently for the 2025-2026 school year” and identifies separate GP and DL classes in every grade K–5. The 2026–27 plan reports these earlier sections on p. 12.",
+      "reference_year": "2025-26",
+      "review_id": "7134a29c-e49a-42ab-bee4-233ad1fc016e",
+      "reviewer": "ChatGPT (AI-assisted research)",
+      "school_id": "TX-S220905135",
+      "school_name": "Van Zandt-guinn Elementary",
+      "selected_site_id": "site_candidate-6a5f6891ede75d988f38e3760a394e13",
+      "source_locator": "Van Zandt-guinn Elementary 2026–27 campus improvement plan, PDF p. 12, 2025–26 class list",
+      "source_quote": "Currently for the 2025-2026 school year, Van Zandt-Guinn Elementary has 18 certified teachers",
+      "source_school_year": "2025-26",
+      "supersedes_review_id": null
+    }
+  ],
+  "submission": {
+    "github_actor": "bklawrence",
+    "hand_coded": true,
+    "issue_number": 328,
+    "issue_url": "https://github.com/bklawrence/dual-language-outcomes/issues/328",
+    "received_at": "2026-12-27T12:45:35.308708+00:00",
+    "submitted_at": "2026-12-27T12:44:52Z"
+  },
+  "version": 1
+}
