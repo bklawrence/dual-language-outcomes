@@ -1,0 +1,118 @@
+{
+  "batch_id": "3f7a70f7-69e4-4045-bed7-bc08e94350c1",
+  "records": [
+    {
+      "changes": {
+        "delivery_structure": {
+          "site_ids": [
+            "site-172e03cbc97a54a4991aa62c301c0aec"
+          ],
+          "value": "whole_school"
+        }
+      },
+      "coded_at": "2026-12-27T21:34:53.946Z",
+      "coding_method": "researcher_interpretation",
+      "disposition": "coded",
+      "evidence_url": "https://har.psdschools.org/",
+      "grade_scope": "",
+      "notes": "Name",
+      "reference_year": "2025-26",
+      "review_id": "a9b6fe5e-4495-4256-808d-c38bcc9f5324",
+      "reviewer": "bklawrence",
+      "school_id": "WP-CO-S-4262db85ed1a",
+      "school_name": "Harris Bilingual Elementary School",
+      "selected_site_id": "site-172e03cbc97a54a4991aa62c301c0aec",
+      "source_locator": "",
+      "source_quote": "",
+      "source_school_year": null,
+      "supersedes_review_id": null
+    },
+    {
+      "changes": {
+        "delivery_structure": {
+          "site_ids": [
+            "site-6f1c1ef0eccf5db6956d73334bb9f6f2"
+          ],
+          "value": "whole_school"
+        }
+      },
+      "coded_at": "2026-12-27T21:39:03.688Z",
+      "coding_method": "explicit_source_statement",
+      "disposition": "coded",
+      "evidence_url": "https://lexschools.org/schools/bryan-elementary/",
+      "grade_scope": "",
+      "notes": "All other schools in district are grade level centers. This one is DL only.",
+      "reference_year": "2025-26",
+      "review_id": "4353e0af-4865-44f2-8b67-56961cc4d160",
+      "reviewer": "bklawrence",
+      "school_id": "WP-NE-S-14dbd21c72a4",
+      "school_name": "Bryan Elementary School",
+      "selected_site_id": "site-6f1c1ef0eccf5db6956d73334bb9f6f2",
+      "source_locator": "",
+      "source_quote": "",
+      "source_school_year": null,
+      "supersedes_review_id": null
+    },
+    {
+      "changes": {
+        "delivery_structure": {
+          "site_ids": [
+            "site-f9a9db92e3105d54a0fd540f73177bb7"
+          ],
+          "value": "whole_school"
+        }
+      },
+      "coded_at": "2026-12-27T21:40:10.407Z",
+      "coding_method": "explicit_source_statement",
+      "disposition": "coded",
+      "evidence_url": "https://cp.princetonk12.org/our-school/cp-about",
+      "grade_scope": "",
+      "notes": "Described as DL immersion school.",
+      "reference_year": "2025-26",
+      "review_id": "fca483f2-95ae-49bd-8af4-4bc064a94e85",
+      "reviewer": "bklawrence",
+      "school_id": "M6-NJ-S-5624f9a78dad",
+      "school_name": "Community Park School",
+      "selected_site_id": "site-f9a9db92e3105d54a0fd540f73177bb7",
+      "source_locator": "",
+      "source_quote": "",
+      "source_school_year": null,
+      "supersedes_review_id": null
+    },
+    {
+      "changes": {
+        "delivery_structure": {
+          "site_ids": [
+            "site_candidate-5f2121d03efe54e0b9f7a179146b8d0f"
+          ],
+          "value": "strand"
+        }
+      },
+      "coded_at": "2026-12-27T21:42:00.194Z",
+      "coding_method": "explicit_source_statement",
+      "disposition": "coded",
+      "evidence_url": "https://www.kibesd.org/15539_4",
+      "grade_scope": "",
+      "notes": "Only elem in district",
+      "reference_year": "2025-26",
+      "review_id": "c3cddbb6-c805-4d01-a569-40f707cd321f",
+      "reviewer": "bklawrence",
+      "school_id": "WA-S106902",
+      "school_name": "Kiona-Benton City Elementary",
+      "selected_site_id": "site_candidate-5f2121d03efe54e0b9f7a179146b8d0f",
+      "source_locator": "",
+      "source_quote": "",
+      "source_school_year": null,
+      "supersedes_review_id": null
+    }
+  ],
+  "submission": {
+    "github_actor": "bklawrence",
+    "hand_coded": true,
+    "issue_number": 348,
+    "issue_url": "https://github.com/bklawrence/dual-language-outcomes/issues/348",
+    "received_at": "2026-12-27T21:42:42.880881+00:00",
+    "submitted_at": "2026-12-27T21:42:10Z"
+  },
+  "version": 1
+}
