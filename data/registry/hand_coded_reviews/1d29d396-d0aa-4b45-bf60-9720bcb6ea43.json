@@ -1,0 +1,74 @@
+{
+  "batch_id": "1d29d396-d0aa-4b45-bf60-9720bcb6ea43",
+  "records": [
+    {
+      "changes": {
+        "delivery_structure": {
+          "site_ids": [
+            "site-dd14e95d7b5453bfb290e36b21b54696"
+          ],
+          "value": "strand"
+        },
+        "elementary_allocation_model": {
+          "kindergarten_partner_language_pct": 50,
+          "site_ids": [
+            "site-dd14e95d7b5453bfb290e36b21b54696"
+          ],
+          "value": "50/50"
+        }
+      },
+      "coded_at": "2026-12-27T21:23:11.633926+00:00",
+      "coding_method": "researcher_interpretation",
+      "disposition": "coded",
+      "evidence_url": "https://srmarmon.aps.edu/our-school/special-programs",
+      "grade_scope": "K",
+      "notes": "Undated campus source. K-5 model includes kindergarten. Optional classroom placement during registration and grade-specific entry criteria support a strand. The 50/50 program label is distinct from the separate student language mix.",
+      "reference_year": "2025-26",
+      "review_id": "5ff17788-cf28-4bdf-9387-3568a0b465a9",
+      "reviewer": "ChatGPT (AI-assisted research)",
+      "school_id": "WP-NM-S-429a5d7eb831",
+      "school_name": "Susie Rayos Marmon Elementary School",
+      "selected_site_id": "site-dd14e95d7b5453bfb290e36b21b54696",
+      "source_locator": "Special Programs, Dual Language",
+      "source_quote": "S. R. Marmon offers a 50/50 dual language program for students in grades K-5. ... Inquire at registration if you are interested in having your child in a dual language classroom.",
+      "source_school_year": null,
+      "supersedes_review_id": null
+    },
+    {
+      "changes": {
+        "elementary_allocation_model": {
+          "kindergarten_partner_language_pct": 90,
+          "site_ids": [
+            "site-1e92d56c91ad51b1aa19b721d7f3b9ad"
+          ],
+          "value": "90/10"
+        }
+      },
+      "coded_at": "2026-12-27T21:23:11.634399+00:00",
+      "coding_method": "explicit_source_statement",
+      "disposition": "coded",
+      "evidence_url": "https://kitcarson.aps.edu/our-school/bilingual-education",
+      "grade_scope": "K",
+      "notes": "Undated campus source. The 50/50 model applies in grades 3-5, not kindergarten. Delivery left open.",
+      "reference_year": "2025-26",
+      "review_id": "acef5233-5152-46d0-9796-3d883b7524fd",
+      "reviewer": "ChatGPT (AI-assisted research)",
+      "school_id": "WP-NM-S-4bc3fa715ad7",
+      "school_name": "Kit Carson Elementary School",
+      "selected_site_id": "site-1e92d56c91ad51b1aa19b721d7f3b9ad",
+      "source_locator": "Bilingual Education, Kindergarten",
+      "source_quote": "Kindergarten Students receive direct and explicit Spanish instruction through a 90/10 model. 90% of classroom instruction will be in Spanish.",
+      "source_school_year": null,
+      "supersedes_review_id": null
+    }
+  ],
+  "submission": {
+    "github_actor": "bklawrence",
+    "hand_coded": true,
+    "issue_number": 347,
+    "issue_url": "https://github.com/bklawrence/dual-language-outcomes/issues/347",
+    "received_at": "2026-12-27T21:25:58.212418+00:00",
+    "submitted_at": "2026-12-27T21:23:14Z"
+  },
+  "version": 1
+}

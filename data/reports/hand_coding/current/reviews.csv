@@ -2627,6 +2627,32 @@ b73ee4d4-faec-4004-b6e1-e251039fe440,TX-S071905124,2024-25,True,ChatGPT (AI-assi
   }
 }
 ",,coded
+5ff17788-cf28-4bdf-9387-3568a0b465a9,WP-NM-S-429a5d7eb831,2025-26,True,ChatGPT (AI-assisted research),bklawrence,2026-12-27T21:23:14Z,researcher_interpretation,https://srmarmon.aps.edu/our-school/special-programs,Undated campus source. K-5 model includes kindergarten. Optional classroom placement during registration and grade-specific entry criteria support a strand. The 50/50 program label is distinct from the separate student language mix.,S. R. Marmon offers a 50/50 dual language program for students in grades K-5. ... Inquire at registration if you are interested in having your child in a dual language classroom.,"{
+  ""delivery_structure"": {
+    ""site_ids"": [
+      ""site-dd14e95d7b5453bfb290e36b21b54696""
+    ],
+    ""value"": ""strand""
+  },
+  ""elementary_allocation_model"": {
+    ""kindergarten_partner_language_pct"": 50,
+    ""site_ids"": [
+      ""site-dd14e95d7b5453bfb290e36b21b54696""
+    ],
+    ""value"": ""50/50""
+  }
+}
+",,coded
+acef5233-5152-46d0-9796-3d883b7524fd,WP-NM-S-4bc3fa715ad7,2025-26,True,ChatGPT (AI-assisted research),bklawrence,2026-12-27T21:23:14Z,explicit_source_statement,https://kitcarson.aps.edu/our-school/bilingual-education,"Undated campus source. The 50/50 model applies in grades 3-5, not kindergarten. Delivery left open.",Kindergarten Students receive direct and explicit Spanish instruction through a 90/10 model. 90% of classroom instruction will be in Spanish.,"{
+  ""elementary_allocation_model"": {
+    ""kindergarten_partner_language_pct"": 90,
+    ""site_ids"": [
+      ""site-1e92d56c91ad51b1aa19b721d7f3b9ad""
+    ],
+    ""value"": ""90/10""
+  }
+}
+",,coded
 31c41bed-ef3c-4f3e-b10c-865fe016eda7,TX-S057909138,2025-26,True,ChatGPT (AI-assisted research),bklawrence,2026-12-18T21:55:39Z,researcher_interpretation,https://garlandisd.net/media/19501/download?inline=,"AI-assisted classification. The district's December 2025 court status report separately lists open Bilingual and General/ESL capacities for this same campus and grade(s) 04, 02, 01, KG; its school choice policy distinguishes dual language and regular program enrollment. This supports a strand, not whole-school delivery. The 2026–27 district elementary program list (https://www.garlandisd.net/programs-services/emergent-bilingual-eb/elementary-emergent-bilingual-programs) corroborates the one-way model but is not used to backdate operation. Capacity is not an enrollment count. No separate operation confirmation asserted.",,"{
   ""delivery_structure"": {
     ""site_ids"": [
@@ -10570,6 +10596,32 @@ d74ee1cf-113b-40be-8465-013130c19e09,M6-NY-S-9e99e8d718aa,2025-26,True,bklawrenc
       ""site_candidate-fc9f3a4968395a1792a33e17a5146cfb""
     ],
     ""value"": ""strand""
+  }
+}
+",,coded
+0131bb2f-2387-480d-8f80-66d0a474d6e7,WP-NM-S-2ed59e1095b9,2025-26,True,ChatGPT (AI-assisted research),bklawrence,2026-12-27T21:22:27Z,researcher_interpretation,https://www.aps.edu/schools/schools/painted-sky-elementary-school,"Partial enrollment explicitly identifies a strand. Undated APS track ratio applied to kindergarten based on K-5 grade span in the New Mexico Language Programs directory, ObjectId 236. 20 percent describes participation only.",Twenty percent of the students are enrolled in our dual language 50/50 Spanish-English track.,"{
+  ""delivery_structure"": {
+    ""site_ids"": [
+      ""site-7d84880869375671ae82edb47f82d117""
+    ],
+    ""value"": ""strand""
+  },
+  ""elementary_allocation_model"": {
+    ""kindergarten_partner_language_pct"": 50,
+    ""site_ids"": [
+      ""site-7d84880869375671ae82edb47f82d117""
+    ],
+    ""value"": ""50/50""
+  }
+}
+",,coded
+ade2f761-1b98-4d77-9fac-a6e5f804ce72,WP-NM-S-8982b5a44f3b,2025-26,True,ChatGPT (AI-assisted research),bklawrence,2026-12-27T21:22:27Z,explicit_source_statement,https://services6.arcgis.com/zbiOJznElr9EGpUY/arcgis/rest/services/12_6_Updated_LanguagePrograms/FeatureServer/0/query?where=1%3D1&outFields=*&returnGeometry=false&f=json,"December 2025 map compilation. Explicit kindergarten model, underlying policy year unknown. No inference about delivery or participation.",DL Kindergarten 50/50,"{
+  ""elementary_allocation_model"": {
+    ""kindergarten_partner_language_pct"": 50,
+    ""site_ids"": [
+      ""site-87c67844279e52ac8972a363ec54e5a6""
+    ],
+    ""value"": ""50/50""
   }
 }
 ",,coded

@@ -1,0 +1,74 @@
+{
+  "batch_id": "5f7d1322-84cc-4ce6-997e-77f4259fc1d3",
+  "records": [
+    {
+      "changes": {
+        "delivery_structure": {
+          "site_ids": [
+            "site-7d84880869375671ae82edb47f82d117"
+          ],
+          "value": "strand"
+        },
+        "elementary_allocation_model": {
+          "kindergarten_partner_language_pct": 50,
+          "site_ids": [
+            "site-7d84880869375671ae82edb47f82d117"
+          ],
+          "value": "50/50"
+        }
+      },
+      "coded_at": "2026-12-27T21:22:23.750724+00:00",
+      "coding_method": "researcher_interpretation",
+      "disposition": "coded",
+      "evidence_url": "https://www.aps.edu/schools/schools/painted-sky-elementary-school",
+      "grade_scope": "K",
+      "notes": "Partial enrollment explicitly identifies a strand. Undated APS track ratio applied to kindergarten based on K-5 grade span in the New Mexico Language Programs directory, ObjectId 236. 20 percent describes participation only.",
+      "reference_year": "2025-26",
+      "review_id": "0131bb2f-2387-480d-8f80-66d0a474d6e7",
+      "reviewer": "ChatGPT (AI-assisted research)",
+      "school_id": "WP-NM-S-2ed59e1095b9",
+      "school_name": "Painted Sky Elementary School",
+      "selected_site_id": "site-7d84880869375671ae82edb47f82d117",
+      "source_locator": "Painted Sky Elementary School, introductory profile",
+      "source_quote": "Twenty percent of the students are enrolled in our dual language 50/50 Spanish-English track.",
+      "source_school_year": null,
+      "supersedes_review_id": null
+    },
+    {
+      "changes": {
+        "elementary_allocation_model": {
+          "kindergarten_partner_language_pct": 50,
+          "site_ids": [
+            "site-87c67844279e52ac8972a363ec54e5a6"
+          ],
+          "value": "50/50"
+        }
+      },
+      "coded_at": "2026-12-27T21:22:23.750748+00:00",
+      "coding_method": "explicit_source_statement",
+      "disposition": "coded",
+      "evidence_url": "https://services6.arcgis.com/zbiOJznElr9EGpUY/arcgis/rest/services/12_6_Updated_LanguagePrograms/FeatureServer/0/query?where=1%3D1&outFields=*&returnGeometry=false&f=json",
+      "grade_scope": "K",
+      "notes": "December 2025 map compilation. Explicit kindergarten model, underlying policy year unknown. No inference about delivery or participation.",
+      "reference_year": "2025-26",
+      "review_id": "ade2f761-1b98-4d77-9fac-a6e5f804ce72",
+      "reviewer": "ChatGPT (AI-assisted research)",
+      "school_id": "WP-NM-S-8982b5a44f3b",
+      "school_name": "Alamosa Elementary School",
+      "selected_site_id": "site-87c67844279e52ac8972a363ec54e5a6",
+      "source_locator": "New Mexico language programs map, ObjectId 42, Alamosa Elementary, Level_of_Immersion_Immersion_Model",
+      "source_quote": "DL Kindergarten 50/50",
+      "source_school_year": null,
+      "supersedes_review_id": null
+    }
+  ],
+  "submission": {
+    "github_actor": "bklawrence",
+    "hand_coded": true,
+    "issue_number": 346,
+    "issue_url": "https://github.com/bklawrence/dual-language-outcomes/issues/346",
+    "received_at": "2026-12-27T21:25:59.511500+00:00",
+    "submitted_at": "2026-12-27T21:22:27Z"
+  },
+  "version": 1
+}
