@@ -1,0 +1,40 @@
+{
+  "batch_id": "d4e3789a-bbb9-4034-a105-9156256985b1",
+  "records": [
+    {
+      "changes": {
+        "delivery_structure": {
+          "site_ids": [
+            "site_candidate-7a7741465deb5565b70150198d40cdab"
+          ],
+          "value": "strand"
+        }
+      },
+      "coded_at": "2026-12-27T12:53:55.127198+00:00",
+      "coding_method": "explicit_source_statement",
+      "disposition": "coded",
+      "evidence_url": "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/4599/Episd/dc1ebc1f-d1ad-4baf-80f8-fc5210850374/Logan_Elementary_School_Spanish.pdf?disposition=inline#page=8",
+      "grade_scope": "elementary",
+      "notes": "The 2025–26 campus plan explicitly distinguishes departmentalized monolingual instruction in grades 2–5 from dual-language teachers continuing to teach all four subjects because of limited enrollment in that program. Parallel classrooms support strand. No change to allocation or later-year data.",
+      "reference_year": "2025-26",
+      "review_id": "8b0c720a-2c05-4d4d-9501-13265f1ce50c",
+      "reviewer": "ChatGPT (AI-assisted research)",
+      "school_id": "TX-S071902128",
+      "school_name": "Logan Elementary",
+      "selected_site_id": "site_candidate-7a7741465deb5565b70150198d40cdab",
+      "source_locator": "Logan Elementary School, Plan de Mejora del Campus 2025–2026, p. 8, L2 Excelencia académica, Plan de estudios, Enseñanza, Evaluación",
+      "source_quote": "Los maestros de Idioma Dual seguirán impartiendo las 4 asignaturas debido al número limitado de estudiantes en este programa.",
+      "source_school_year": "2025-26",
+      "supersedes_review_id": null
+    }
+  ],
+  "submission": {
+    "github_actor": "bklawrence",
+    "hand_coded": true,
+    "issue_number": 329,
+    "issue_url": "https://github.com/bklawrence/dual-language-outcomes/issues/329",
+    "received_at": "2026-12-27T12:54:38.591757+00:00",
+    "submitted_at": "2026-12-27T12:53:58Z"
+  },
+  "version": 1
+}

@@ -1,8 +1,8 @@
 {
   "schema_version": "1.5.0",
-  "build_id": "build-f4e9fac05e7c5fdfb89497d503a1fcfb",
-  "built_at": "2026-12-27T12:45:50.295972+00:00",
-  "base_git_revision": "ad1e298235a41cc6065aad95bb81213855fd21e9",
+  "build_id": "build-b2779cbcaa775dc5bb7f089eabe029df",
+  "built_at": "2026-12-27T12:54:55.508598+00:00",
+  "base_git_revision": "c8e3d9489c19ab8c3c33b58ac8ba9f911534b487",
   "inputs": {
     "config/baselines/national_structural_v1.json": "15b487bea4ac10dee1ff2530e7fc551f83b457039ea1a682745fb05631feba46",
     "config/edc_district_identity_reviews.csv": "1307f3faac5980b2dd97bc0eea2ac0b393c91befc3699171d61317d762843792",
@@ -4032,6 +4032,7 @@
     "data/registry/hand_coded_reviews/d35a187b-0ab2-44a6-87b6-52a67969a3cd.json": "a8c4c8d23e2fda2937f10d44807db506e0b3ee7125a5810668f256eeacc422e5",
     "data/registry/hand_coded_reviews/d43cbbfa-dded-4eb4-905f-0c8a32fa4cf7.json": "9117f89b314dea7909add20dbce39f7d6a1c481be5760c5b16198d013744e0b3",
     "data/registry/hand_coded_reviews/d4825914-a839-46d1-9766-97e95908e395.json": "06131f8035f17602600fc3d1b6358c9a1e8fba8471e744c01e5aecd0c8fd0c54",
+    "data/registry/hand_coded_reviews/d4e3789a-bbb9-4034-a105-9156256985b1.json": "4386f897f310b81f18f2ecb426fd900d556a7f069f6bd552075906c5271b0b30",
     "data/registry/hand_coded_reviews/d53ac863-b4cf-4eeb-ac89-80b7718d1fa6.json": "ce57fae4d30f394f082a2a4bc6818e7c7daf6ca7b3345ea6044254ec4b2e4404",
     "data/registry/hand_coded_reviews/d68ba82e-0753-4421-a34c-375d55b90b17.json": "19681d6c74236d5c559931db0295983c180a709f91eca37d50b6efca536eb53d",
     "data/registry/hand_coded_reviews/d6d49dfe-f467-4bb0-a39d-ff66a4e53731.json": "1cc88d1f038881b80497e6c741e817ee95d9e6c00b593d20e232c6896d293ee5",
@@ -5955,8 +5956,8 @@
       "rows": 74
     },
     "data/curated/sources/source_releases.csv": {
-      "sha256": "fc676f4309091199b625b5b80b3907fc20797de846b91fc5009e4338486510fb",
-      "rows": 2919
+      "sha256": "07c6b8e5670ac759f4f73b4004dda9cbc020709ae044d91dd166c53ae77c7413",
+      "rows": 2920
     },
     "data/curated/registry/districts.csv": {
       "sha256": "7495001e66619babff4bc92b8428ed0c147db59dc118984128ad65c9ecd68fad",
@@ -5991,8 +5992,8 @@
       "rows": 10675
     },
     "data/curated/program_history/program_configurations.csv": {
-      "sha256": "98f1f0771feb34a9354cb04f49b6eb9c0d6c6a96e1b65eaf815e27eb061186c2",
-      "rows": 9622
+      "sha256": "d5377ad6f9a216c32bf365913cfd291b0d689ed9a5443098936f2058d5f50224",
+      "rows": 9623
     },
     "data/curated/program_history/allocation_schedules.csv": {
       "sha256": "56bf7d9ebcf92619ff468bc4cf497a9b6c9ab59822a1575f77732802bf852aed",
@@ -6003,8 +6004,8 @@
       "rows": 2104
     },
     "data/curated/sources/evidence_claims.csv": {
-      "sha256": "2c989a127793b7446327409ba09e6ce62d19e3ff2ebe3235e0fbbf62096b022e",
-      "rows": 37404
+      "sha256": "d39a949bf2c0e0f21e81207cf33d75f68e8d4d3e5d23e582baf7e664b1b403ca",
+      "rows": 37407
     },
     "data/curated/registry/reporting_units.csv": {
       "sha256": "d1d2830718381b5ee79a8875b9964fa7303aff8780001e635bbcab9aaf0e60c9",
@@ -6774,22 +6775,22 @@
       "sha256": "34fbfbd766d22dfac57482153d300a91cee3f30e5b62920ea4a756a5dcc59eb5"
     },
     "data/reports/hand_coding/current/revised/delivery_scope_cleanup_2026_11_06.json": {
-      "sha256": "3c31e4e90ac218899e0085366a96b88d7f57ed8813c0fc4df390a894629579f5"
+      "sha256": "8d818cab565c0db13fa80e670c22f36f675682b3f7a78d47dd532264b0003708"
     },
     "data/reports/hand_coding/current/revised/delivery_scope_cleanup_2026_11_06_decisions.csv": {
       "sha256": "d38d54776c7229dcc9a57582404cae9f5e593677bfa15256d797f2c176c431b4"
     },
     "data/reports/hand_coding/current/revised/delivery_scope_cleanup_2026_11_06_allocated_programmes.csv": {
-      "sha256": "adad7807f4fbcd509c93ee24638368418613f23a92f3906a04091a9a18a17991"
+      "sha256": "2ee85298857b77590d4a18c56db984cd754e2ae4cf3b5495bec06b5234314c9c"
     },
     "data/reports/hand_coding/current/revised/delivery_scope_cleanup_2026_11_06_schools.csv": {
-      "sha256": "e24963773f13c758fcef3fd87740ed19c2436f172dc2329dbb00ccf0142909be"
+      "sha256": "a64b721081c3742276dbd946a00f227193cd85f1f5b3d90c401bb8c759053fe5"
     },
     "data/reports/hand_coding/current/revised/delivery_scope_cleanup_2026_11_06_by_state.csv": {
-      "sha256": "b0d8bd463125d0029eae0fc40c1e7e168a4bf50a7476e2d289159015ade5cc88"
+      "sha256": "3c6c50f6700c6a5dbcf04a417bac8ad572c1562a01364673a686341865a8b375"
     },
     "data/reports/hand_coding/current/revised/delivery_scope_cleanup_2026_11_06_remaining_queue.csv": {
-      "sha256": "23ffa736299eb3f1b70e8a257d0ffa2495f01cdcb20ad9044a0ae88751d01726"
+      "sha256": "a93559623bce7f45c5b0d0f21577c58861ac8d89d9866584e4f222bc0f6ec093"
     },
     "data/reports/delivery_scope_cleanup_2026_11_06_review_cases.csv": {
       "sha256": "2305c95313ed86e4da13b8ba0bd7a32ff9a4d581ce27e0d8eab2784441b1e523"
@@ -6798,13 +6799,13 @@
       "sha256": "fd90490983e0e7232ccaa0364eeff7a79ffe2e1a2a9c0261959e5bb6ac1ca2ea"
     },
     "data/reports/hand_coding/current/reviews.csv": {
-      "sha256": "ccea3872a642d73e9a4e46cfb2e58e6557191f1fa0191efd3dc4ec86d49667aa"
+      "sha256": "037ec29585e6c63ed2daad3c026b10c8680a12a0231f00cad72b78aac4e0200d"
     },
     "data/reports/hand_coding/current/program_events.csv": {
       "sha256": "a70886c991824033555646f050069fbee2ee5cb73660ebd96c759802f1a0bb34"
     },
     "data/reports/hand_coding/current/programs.csv": {
-      "sha256": "4345f6acfebc984af8bfea2e0b055e5d372d4a80ec01dc9746e2ba7ded9206b1"
+      "sha256": "db01336a37bca08d57057896b155fb993daf073cf70c5d208fc9b8d7075d8971"
     },
     "data/reports/hand_coding/current/README.md": {
       "sha256": "22c85a2213950d3563560e9e19c31e0bb73ab2d7a2977acfab7912dfc34a3455"
@@ -6813,7 +6814,7 @@
       "sha256": "104856eac89ec203ee6ef2d9ad7a98c8fdeaa98d25711a6ccfe421de9536aaf5"
     },
     "data/reports/hand_coding/current/national_inventory.json": {
-      "sha256": "93c6a09654e4c1ecd5dda2b0937932a73a2856ad5d0b04ba272337b683e90580"
+      "sha256": "7d64852bdaa1dee0ab9b728097e77c7ff3ccb8fd1a2e0f2333820a40699644ca"
     }
   }
 }
