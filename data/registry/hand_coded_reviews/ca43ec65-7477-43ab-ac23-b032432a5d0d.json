@@ -1,0 +1,40 @@
+{
+  "batch_id": "ca43ec65-7477-43ab-ac23-b032432a5d0d",
+  "records": [
+    {
+      "changes": {
+        "delivery_structure": {
+          "site_ids": [
+            "site_candidate-ef21f9405a735649acb468fcc7ee03f2"
+          ],
+          "value": "strand"
+        }
+      },
+      "coded_at": "2026-12-27T12:21:50.273290+00:00",
+      "coding_method": "researcher_interpretation",
+      "disposition": "coded",
+      "evidence_url": "https://5il.co/3hzwh#page=5",
+      "grade_scope": "elementary",
+      "notes": "Wilson distinguishes grade-wide supplies from items required only in dual language classes within both grades 3 and 5. This supports parallel DL and non-DL classrooms in 2025–26. The campus improvement plan (https://5il.co/3hzwj, engagement problem statement) separately compares students in DL classrooms with their peers. No inference about enrollment shares or allocation.",
+      "reference_year": "2025-26",
+      "review_id": "6d88574f-cfab-424c-a1f6-3a57873529db",
+      "reviewer": "ChatGPT (AI-assisted research)",
+      "school_id": "TX-S015907174",
+      "school_name": "Wilson Elementary",
+      "selected_site_id": "site_candidate-ef21f9405a735649acb468fcc7ee03f2",
+      "source_locator": "Wilson ES School Supply List 2025–2026, p. 5, grade 5 additional requirements and grade 3 restricted items",
+      "source_quote": "The following items are also required for dual language class ONLY :",
+      "source_school_year": "2025-26",
+      "supersedes_review_id": null
+    }
+  ],
+  "submission": {
+    "github_actor": "bklawrence",
+    "hand_coded": true,
+    "issue_number": 325,
+    "issue_url": "https://github.com/bklawrence/dual-language-outcomes/issues/325",
+    "received_at": "2026-12-27T12:22:34.877515+00:00",
+    "submitted_at": "2026-12-27T12:21:54Z"
+  },
+  "version": 1
+}
