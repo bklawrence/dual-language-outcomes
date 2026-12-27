@@ -1,0 +1,66 @@
+{
+  "batch_id": "5148ab95-0366-47cf-b717-e26237cee070",
+  "records": [
+    {
+      "changes": {
+        "delivery_structure": {
+          "site_ids": [
+            "site_candidate-d1d854cbbb585904947ad19aa4c4e21e"
+          ],
+          "value": "strand"
+        }
+      },
+      "coded_at": "2026-12-27T12:29:22.545937+00:00",
+      "coding_method": "explicit_source_statement",
+      "disposition": "coded",
+      "evidence_url": "https://resources.finalsite.net/images/v1776455958/psjaisdus/ucefsoj7kkqxbo2jknlz/25-26CIP_AllenWilliamElementary.pdf#page=6",
+      "grade_scope": "elementary",
+      "notes": "The campus describes parallel English-only and dual language tracks in its 2025–26 plan.",
+      "reference_year": "2025-26",
+      "review_id": "10e00266-5c6f-4ec2-993c-78d647dd18ce",
+      "reviewer": "ChatGPT (AI-assisted research)",
+      "school_id": "TX-S108909130",
+      "school_name": "Allen & William Arnold Elementary",
+      "selected_site_id": "site_candidate-d1d854cbbb585904947ad19aa4c4e21e",
+      "source_locator": "2025–26 Campus Improvement Plan, PDF p. 6, Campus Executive Summary, Curriculum/Instruction and Assessment",
+      "source_quote": "to provide both a One-Way Dual Language Enrichment Program as well as all-English instructional track",
+      "source_school_year": "2025-26",
+      "supersedes_review_id": null
+    },
+    {
+      "changes": {
+        "delivery_structure": {
+          "site_ids": [
+            "site_candidate-8fd3aa3ae4135014b08f080d5cce11fd"
+          ],
+          "value": "strand"
+        }
+      },
+      "coded_at": "2026-12-27T12:29:22.546396+00:00",
+      "coding_method": "researcher_interpretation",
+      "disposition": "coded",
+      "evidence_url": "https://resources.finalsite.net/images/v1776455959/psjaisdus/hsmunivnp4xh4eiu3ojm/25-26CIP_FordElementary.pdf#page=8",
+      "grade_scope": "elementary",
+      "notes": "The campus gives a direct program participation rate below 100% of students, supporting partial-campus delivery. This percentage measures participation, not instructional time.",
+      "reference_year": "2025-26",
+      "review_id": "6e3094d7-59af-4a75-abfa-e88d17b82e6c",
+      "reviewer": "ChatGPT (AI-assisted research)",
+      "school_id": "TX-S108909108",
+      "school_name": "Henry Ford Elementary",
+      "selected_site_id": "site_candidate-8fd3aa3ae4135014b08f080d5cce11fd",
+      "source_locator": "2025–26 Campus Improvement Plan, PDF p. 8, Executive Summary, School Profile, September 2025",
+      "source_quote": "40.42% of students participate in the dual language program",
+      "source_school_year": "2025-26",
+      "supersedes_review_id": null
+    }
+  ],
+  "submission": {
+    "github_actor": "bklawrence",
+    "hand_coded": true,
+    "issue_number": 326,
+    "issue_url": "https://github.com/bklawrence/dual-language-outcomes/issues/326",
+    "received_at": "2026-12-27T12:30:11.880413+00:00",
+    "submitted_at": "2026-12-27T12:29:32Z"
+  },
+  "version": 1
+}
