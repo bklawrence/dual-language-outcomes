@@ -1,0 +1,140 @@
+{
+  "batch_id": "e410c141-1985-490b-9de2-d471abf186d6",
+  "records": [
+    {
+      "changes": {
+        "elementary_allocation_model": {
+          "kindergarten_partner_language_pct": 50,
+          "site_ids": [
+            "site-ead434e01ac95fbfa2f62b93c49b13c2"
+          ],
+          "value": "50/50"
+        }
+      },
+      "coded_at": "2026-12-27T21:21:10.913931+00:00",
+      "coding_method": "explicit_source_statement",
+      "disposition": "coded",
+      "evidence_url": "https://lospadillas.aps.edu/",
+      "grade_scope": "K",
+      "notes": "Undated campus policy. The K-5 model includes kindergarten. Participation scope remains open.",
+      "reference_year": "2025-26",
+      "review_id": "e250fd91-335e-46b1-840f-68fcb65ae9d9",
+      "reviewer": "ChatGPT (AI-assisted research)",
+      "school_id": "WP-NM-S-2c620dc0158a",
+      "school_name": "Los Padillas Elementary School",
+      "selected_site_id": "site-ead434e01ac95fbfa2f62b93c49b13c2",
+      "source_locator": "Dual Language homepage feature",
+      "source_quote": "As a Dual Language immersion school, we offer a 50/50 model in English and Spanish for K-5 students.",
+      "source_school_year": null,
+      "supersedes_review_id": null
+    },
+    {
+      "changes": {
+        "delivery_structure": {
+          "site_ids": [
+            "site-5d732822f0b45b729614a253e57cabaa"
+          ],
+          "value": "strand"
+        },
+        "elementary_allocation_model": {
+          "kindergarten_partner_language_pct": 50,
+          "site_ids": [
+            "site-5d732822f0b45b729614a253e57cabaa"
+          ],
+          "value": "50/50"
+        }
+      },
+      "coded_at": "2026-12-27T21:21:10.914346+00:00",
+      "coding_method": "researcher_interpretation",
+      "disposition": "coded",
+      "evidence_url": "https://alvarado.aps.edu/our-school/dual-language-program/how-to-apply",
+      "grade_scope": "K",
+      "notes": "Undated campus policy. Any grade includes kindergarten. The companion program page states that there is one class per grade with limited enrollment and preference rules, supporting a strand. https://alvarado.aps.edu/our-school/dual-language-program",
+      "reference_year": "2025-26",
+      "review_id": "c400ccf8-9545-4106-be5a-352d8a404f82",
+      "reviewer": "ChatGPT (AI-assisted research)",
+      "school_id": "WP-NM-S-645583e46878",
+      "school_name": "Alvarado Elementary School",
+      "selected_site_id": "site-5d732822f0b45b729614a253e57cabaa",
+      "source_locator": "Who can apply?",
+      "source_quote": "Children can enter at any grade level with the understanding that 50% of the curriculum will be taught in a second language, although Dual Language education may not be appropriate for some families.",
+      "source_school_year": null,
+      "supersedes_review_id": null
+    },
+    {
+      "changes": {
+        "delivery_structure": {
+          "site_ids": [
+            "site-9304d772fe7f5f15b12a95e6626ddf5b"
+          ],
+          "value": "strand"
+        },
+        "elementary_allocation_model": {
+          "kindergarten_partner_language_pct": 50,
+          "site_ids": [
+            "site-9304d772fe7f5f15b12a95e6626ddf5b"
+          ],
+          "value": "50/50"
+        }
+      },
+      "coded_at": "2026-12-27T21:21:10.914708+00:00",
+      "coding_method": "researcher_interpretation",
+      "disposition": "coded",
+      "evidence_url": "https://carlosrey.aps.edu/programs/educational-programs",
+      "grade_scope": "K",
+      "notes": "Undated campus policy. The separate 60-minute Heritage program establishes a parallel pathway. The 50-50 model applies only to DL. The campus lists kindergarten teachers on its program page https://carlosrey.aps.edu/programs/dual-language-and-heritage-programs",
+      "reference_year": "2025-26",
+      "review_id": "1714f52b-ba1e-4a8e-8074-7be7a27d4044",
+      "reviewer": "ChatGPT (AI-assisted research)",
+      "school_id": "WP-NM-S-6906913bdde8",
+      "school_name": "Carlos Rey Elementary School",
+      "selected_site_id": "site-9304d772fe7f5f15b12a95e6626ddf5b",
+      "source_locator": "Bilingual education, two tracks",
+      "source_quote": "There are two tracts for bilingual education at Carlos Rey. The first is a 50-50 model where they are instructed in English and Spanish every day. The Heritage Program is 60 minutes a day, students are instructed in Spanish for 60 min every day",
+      "source_school_year": null,
+      "supersedes_review_id": null
+    },
+    {
+      "changes": {
+        "delivery_structure": {
+          "site_ids": [
+            "site-4d3e10877b73562f8ce073e12a0bc532"
+          ],
+          "value": "whole_school"
+        },
+        "elementary_allocation_model": {
+          "kindergarten_partner_language_pct": 90,
+          "site_ids": [
+            "site-4d3e10877b73562f8ce073e12a0bc532"
+          ],
+          "value": "90/10"
+        }
+      },
+      "coded_at": "2026-12-27T21:21:10.915060+00:00",
+      "coding_method": "researcher_interpretation",
+      "disposition": "coded",
+      "evidence_url": "https://www.cienaguas.org/acerca/nuestra-escuela",
+      "grade_scope": "K",
+      "notes": "Undated campus policy. The school describes its curriculum and instruction for kindergarten students collectively in the 90-10 model, consistent with the school mission https://www.cienaguas.org/acerca/mision-de-cais . Schoolwide elementary coverage is an interpretation. Only kindergarten receives the 90 percent code.",
+      "reference_year": "2025-26",
+      "review_id": "159832b6-dd50-43ea-9830-86bfd5c9bb52",
+      "reviewer": "ChatGPT (AI-assisted research)",
+      "school_id": "WP-NM-S-bc75cd30c18e",
+      "school_name": "Cien Aguas International School",
+      "selected_site_id": "site-4d3e10877b73562f8ce073e12a0bc532",
+      "source_locator": "Nuestra Escuela, curriculum description",
+      "source_quote": "La enseñanza se impartirá en español e inglés, según el modelo 90-10 de inmersión dual. En este modelo a los estudiantes de kínder se les enseña el 90% en español",
+      "source_school_year": null,
+      "supersedes_review_id": null
+    }
+  ],
+  "submission": {
+    "github_actor": "bklawrence",
+    "hand_coded": true,
+    "issue_number": 345,
+    "issue_url": "https://github.com/bklawrence/dual-language-outcomes/issues/345",
+    "received_at": "2026-12-27T21:22:03.040798+00:00",
+    "submitted_at": "2026-12-27T21:21:20Z"
+  },
+  "version": 1
+}

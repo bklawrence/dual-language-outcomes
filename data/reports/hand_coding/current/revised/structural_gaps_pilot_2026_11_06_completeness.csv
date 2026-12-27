@@ -1,9 +1,9 @@
 district_key,variable,programme_site_records,before_applicable,before_with_evidence,before_resolved,after_applicable,after_with_evidence,after_resolved,newly_resolved
 ALL,instruction_languages,348,348,214,94,348,217,157,63
 ALL,population_model,348,348,267,72,348,268,98,26
-ALL,delivery_structure,348,348,72,72,348,209,81,9
+ALL,delivery_structure,348,348,72,72,348,212,81,9
 ALL,programme_grade_scope,348,348,159,83,348,183,108,25
-ALL,elementary_allocation_model,348,264,37,0,264,60,42,42
+ALL,elementary_allocation_model,348,264,37,0,264,62,42,42
 ALL,reference_operation,348,348,144,144,348,170,170,26
 tx_austin,instruction_languages,116,116,28,9,116,30,11,2
 tx_austin,population_model,116,116,116,0,116,116,2,2
@@ -43,9 +43,9 @@ nc_cms,elementary_allocation_model,21,12,0,0,12,1,1,1
 nc_cms,reference_operation,21,21,21,21,21,21,21,0
 nm_aps,instruction_languages,53,53,50,4,53,50,43,39
 nm_aps,population_model,53,53,6,1,53,7,2,1
-nm_aps,delivery_structure,53,53,1,1,53,3,2,1
+nm_aps,delivery_structure,53,53,1,1,53,6,2,1
 nm_aps,programme_grade_scope,53,53,53,5,53,53,5,0
-nm_aps,elementary_allocation_model,53,38,7,0,38,9,2,2
+nm_aps,elementary_allocation_model,53,38,7,0,38,11,2,2
 nm_aps,reference_operation,53,53,46,46,53,46,46,0
 nm_lcps,instruction_languages,22,22,22,6,22,22,7,1
 nm_lcps,population_model,22,22,1,0,22,1,0,0
