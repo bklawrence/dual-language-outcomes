@@ -1,0 +1,40 @@
+{
+  "batch_id": "7d7e94b0-52f2-41c0-8bb5-6cd6278b6816",
+  "records": [
+    {
+      "changes": {
+        "delivery_structure": {
+          "site_ids": [
+            "site-590639e4debe5f6a8d5bba59814f4de2"
+          ],
+          "value": "whole_school"
+        }
+      },
+      "coded_at": "2026-12-27T21:09:59.805Z",
+      "coding_method": "explicit_source_statement",
+      "disposition": "coded",
+      "evidence_url": "https://tes.tsd.org/enroll",
+      "grade_scope": "K-5",
+      "notes": "Undated Truscott enrollment statement for all students. School DLI schedules cover K-2 and 3-5 at https://tes.tsd.org/academics/k-2-dli-schedule and https://tes.tsd.org/academics/3-5-dli-schedule. Applied to elementary delivery only. No year-specific participation rate inferred.",
+      "reference_year": "2025-26",
+      "review_id": "2d7e0409-05d8-4071-bbdc-74a0cd7c5144",
+      "reviewer": "ChatGPT (AI-assisted research)",
+      "school_id": "WP-CO-S-25cd170be3a8",
+      "school_name": "Truscott Dual Language Elementary",
+      "selected_site_id": "site-590639e4debe5f6a8d5bba59814f4de2",
+      "source_locator": "Step Inside Our Classrooms, first bullet",
+      "source_quote": "Content being taught in both English and Spanish to ALL students.",
+      "source_school_year": null,
+      "supersedes_review_id": null
+    }
+  ],
+  "submission": {
+    "github_actor": "bklawrence",
+    "hand_coded": true,
+    "issue_number": 343,
+    "issue_url": "https://github.com/bklawrence/dual-language-outcomes/issues/343",
+    "received_at": "2026-12-27T21:10:40.680193+00:00",
+    "submitted_at": "2026-12-27T21:10:04Z"
+  },
+  "version": 1
+}
