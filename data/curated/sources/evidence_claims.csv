@@ -71480,6 +71480,19 @@ claim-5263135933065ebe8820ed37c73adedf,program,program_candidate-bbec360b0b7654c
   ""variable"": ""delivery_structure""
 }
 ",2025-26,2025-26,not_reported,,metadata_only,researcher_hand_coding,source-37bfd62ee31f54dda0a8141cdd6bf81c,20636a86-7984-41e7-a864-0deb87a539d1:site_candidate-b1a383721f0252c0bbfbd77e95679f5c:delivery_structure:selection,,HAND-CODED by bklawrence. Review 20636a86-7984-41e7-a864-0deb87a539d1. Evidence: https://resources.finalsite.net/images/v1710461695/puyallupk12waus/xwcebk8vr83z9fprtcvn/SCUTMeeting10Minutes.pdf. Reviewed grades: . Full notes and quotation retained in the hand_coded_review claim and source journal.,
+claim-5266782379d056f0bca94625d8ae2d70,program,WP-CO-P-9b7e6403c26a,reviewed_record_reference_scope,"{
+  ""earliest_reviewed_selection_year"": ""2025-26"",
+  ""evidence_ids"": [
+    ""hand_coded_evidence-6e037ee8a8915a78bcd6c644899d0e79""
+  ],
+  ""evidence_table"": ""program_configurations"",
+  ""interpretation"": ""Reference-use bound, not a source date or a policy start date. The upper review bound does not establish a programme or policy end date."",
+  ""latest_reviewed_selection_year"": ""2025-26"",
+  ""program_id"": ""WP-CO-P-9b7e6403c26a"",
+  ""school_id"": ""WP-CO-S-ee3615c4b4a8"",
+  ""site_id"": ""site-34985b9e2e745eb9aef9118a01b647d8""
+}
+",2025-26,2025-26,not_reported,,metadata_only,reference_applicability_review,source-4ed1863bc775594ead0d97209a672833,95c7e600-00f3-4993-98b1-46834ae3cb25:site-34985b9e2e745eb9aef9118a01b647d8:delivery_structure:reference_scope,,The source observation retains its actual year/undated status. This review does not authorize use before the reviewed reference.,
 claim-52693517ad0c5ee7b17ecf8e2a8458ec,state,NM,western_plains_screening_observation,"{""decision"": ""university_screening_lead_not_independent_program"", ""district"": ""Bernalillo"", ""locator"": ""Feature ObjectId 229"", ""period"": ""December 2025 compilation"", ""raw"": {""City"": ""Albuquerque"", ""Grades_Ages"": ""Grades 9-12 "", ""Language"": ""Spanish"", ""Level_of_Immersion_Immersion_Model"": ""DLI, Heritage"", ""Name"": ""Highland High School"", ""Notes"": ""BMEP"", ""ObjectId"": 229, ""Type"": ""Public School"", ""Website"": ""https://highland.aps.edu""}, ""school"": ""Highland High School"", ""source"": ""wp_nm_features""}",,,not_reported,,metadata_only,source_record,source-6a5b1e06e76b52789f0efdfe5765054b,NM:screening:647; Feature ObjectId 229,source-090493c7489c5fe28b253471b7182940,"Screening observation only. This row does not create a DL programme, assign a language pair or establish reference-year operation.",December 2025 compilation
 claim-526a7f82d69157c0ad40c2bed6e3d292,program,program_candidate-b4d7634ac72054dabfe60e470b72ee41,hand_coded_structural_field_selection,"{
   ""batch_record_index"": 0,
@@ -132404,6 +132417,23 @@ claim-96dcae01dd9557a589d6e189e4d63526,program,program_candidate-df8dd134ba31568
 ",2026-27,2026-27,not_reported,,metadata_only,researcher_hand_coding,source-5c2ddfcfdc305eedb7b8d352585c201b,e242bf4f-2d5c-485e-b0fe-632614ee8d78:site_candidate-434eed63a5ad558ea6ecdcb68786587f:delivery_structure:selection,,HAND-CODED by ChatGPT (AI-assisted research). Review e242bf4f-2d5c-485e-b0fe-632614ee8d78. Evidence: https://garcia.gpisd.org/our-faculty-staff. Reviewed grades: K. Full notes and quotation retained in the hand_coded_review claim and source journal.,
 claim-96dd76265cac59d1804dae9e6b7bb9c9,program,WP-UT-P-fcad4ca657e1,source_structural_observation,"{""delivery"": ""unknown"", ""grade"": ""not_reported"", ""label"": null, ""language_role"": ""reported_instruction_language"", ""languages"": [""Chinese""], ""locator"": ""PDF page 1; text block 10"", ""notes"": ""USBE September 2026 school–language listing. Includes secondary continuations; elementary content scope and entry grade require separate evidence."", ""period"": ""2026-27"", ""population"": ""unknown"", ""raw"": {""block"": 10, ""district"": ""Alpine District"", ""language"": ""Chinese"", ""page"": 1, ""school"": ""Cascade School""}, ""source"": ""wp_ut_roster26"", ""verification"": ""documented""}",2026-27,2026-27,not_reported,,documented,source_record,source-d4a5a0091bcb53c7b74e98cffc6c1f1a,WP-UT-P-fcad4ca657e1:observation:0; PDF page 1; text block 10,source-4b58be2a81c65883b2452c9dd618333a,"Raw composite cells, language/model caveats and differing grade scopes are retained; not every listed language is an immersion track.",2026-27
 claim-96de9727b8465a9f933193eca38c9174,school,TX-S015907136,campus_grade_range_context,"{""ObjectID"": 561, ""USER_District_Number"": ""'015907"", ""USER_Grade_Range"": ""'EE-05"", ""USER_School_Name"": ""HILLCREST EL"", ""USER_School_Number"": ""'015907136""}",2024-25,2024-25,not_reported,,documented,source_record,source-01d90a1118425668990dd725f9639b1c,ObjectID=561,,"Campus directory range only. A K-serving campus is an eligibility proxy, not proof of a kindergarten DL programme. The 2024–25 range is not assigned to the 2023–24 TAPR reporting group.",
+claim-96df75a9fe215b058f9aed3cb8eb6aac,program,WP-CO-P-9b7e6403c26a,hand_coded_structural_field_selection,"{
+  ""batch_record_index"": 0,
+  ""evidence_ids"": [
+    ""hand_coded_evidence-6e037ee8a8915a78bcd6c644899d0e79""
+  ],
+  ""hand_coded"": true,
+  ""issue_number"": 344,
+  ""program_id"": ""WP-CO-P-9b7e6403c26a"",
+  ""reason"": ""Hand-coded field selection by ChatGPT (AI-assisted research); explicit_source_statement. Review 95c7e600-00f3-4993-98b1-46834ae3cb25"",
+  ""review_id"": ""95c7e600-00f3-4993-98b1-46834ae3cb25"",
+  ""school_id"": ""WP-CO-S-ee3615c4b4a8"",
+  ""selection_year"": ""2025-26"",
+  ""site_id"": ""site-34985b9e2e745eb9aef9118a01b647d8"",
+  ""submitted_at"": ""2026-12-27T21:10:35Z"",
+  ""variable"": ""delivery_structure""
+}
+",2025-26,2025-26,not_reported,,metadata_only,researcher_hand_coding,source-4ed1863bc775594ead0d97209a672833,95c7e600-00f3-4993-98b1-46834ae3cb25:site-34985b9e2e745eb9aef9118a01b647d8:delivery_structure:selection,,HAND-CODED by ChatGPT (AI-assisted research). Review 95c7e600-00f3-4993-98b1-46834ae3cb25. Evidence: https://foster.jeffcopublicschools.org/enroll/why-should-you-attend-foster. Reviewed grades: K-5. Full notes and quotation retained in the hand_coded_review claim and source journal.,
 claim-96e02654036f5cb4819c3b99519a1cb4,state,FL,southeast_screening_observation,"{""additional_sources"": [""se_fl_miami_efl""], ""disposition"": ""academic_content_scope_unconfirmed"", ""district"": ""Miami-Dade County Public Schools"", ""locator"": ""Biscayne Beach ES"", ""notes"": """", ""period"": ""undated source retrieved 2026-11-05"", ""reason"": ""EFL requires 300 weekly language-arts minutes; content integration is optional in generic description. Verify campus academic immersion scope and language before creating a DL programme."", ""school"": ""Biscayne Beach ES"", ""source"": ""se_fl_efl_list""}",,,not_reported,,metadata_only,source_record,source-ffe9130de6085864b4de8b25d561d8af,FL:screening:5; Biscayne Beach ES,source-9edf36e414805de3a4507c4cf8f72dc9,"Screening observation only. This row does not create a DL programme, assign a language pair or establish reference-year operation.",undated source retrieved 2026-11-05
 claim-96e0af6b8b955e6d91c6667099293048,program,CA-P-b326614467b2,school_name,118 St. ES,,,not_reported,,documented,source_record,source-c5fcd698e1c2504f88c1d7cd34b1aa9c,CA-P-b326614467b2-25-E-2,source-6ec4360156295981bb8407b21f1e6fb3,"{""classification"": ""undated_official_district_explicit_campus"", ""conflicting_or_unresolved"": """", ""excerpt_or_paraphrase"": ""LAUSD public Dual Language Schools Online Directory row(s) recDHHDJPq8XPoK58: school 118 St. ES; program Spanish Dual Language Two-Way Immersion Program; Elementary Model 50/50; source grade span K-3; campus configuration ES."", ""source_date"": """"}",
 claim-96e18413fb755ca3b3828bd920a0286e,program,program_candidate-2b9a13aec283543fb8c38388fc17ff4a,reviewed_record_reference_scope,"{
@@ -194700,6 +194730,41 @@ claim-dd6ec50e4119552fa10c7f728044f70b,program,SE-NC-P-e94c8a3fcc1b,structural_g
   ""variable"": ""instruction_languages""
 }
 ",2025-26,2025-26,not_reported,,metadata_only,field_specific_research_review,source-9b1584d956d25e8eaac8170c6cafe489,gap_pilot-c9efdaf9917e5b97aaca7690e1b63c1b:review,,"Reference review, evidence dates, source chain, scope and inference method retained separately.",
+claim-dd706c7646de5ce0a8668ce4e4e28d8f,school,WP-CO-S-ee3615c4b4a8,hand_coded_review,"{
+  ""batch_id"": ""90a21b30-5a07-4b85-b45d-e3bef7df7233"",
+  ""changes"": {
+    ""delivery_structure"": {
+      ""site_ids"": [
+        ""site-34985b9e2e745eb9aef9118a01b647d8""
+      ],
+      ""value"": ""whole_school""
+    }
+  },
+  ""coded_at"": ""2026-12-27T21:10:32.616Z"",
+  ""coding_method"": ""explicit_source_statement"",
+  ""disposition"": ""coded"",
+  ""entry_method"": ""hand_coded"",
+  ""evidence_url"": ""https://foster.jeffcopublicschools.org/enroll/why-should-you-attend-foster"",
+  ""github_actor"": ""bklawrence"",
+  ""grade_scope"": ""K-5"",
+  ""hand_coded"": true,
+  ""issue_number"": 344,
+  ""issue_url"": ""https://github.com/bklawrence/dual-language-outcomes/issues/344"",
+  ""notes"": ""2020-21 is the stated start year. Continuing elementary model supported by the Jeffco program table listing only two-way programming at Foster https://www.jeffcopublicschools.org/learning/dual-language . Middle school continuation is optional and excluded from this review."",
+  ""received_at"": ""2026-12-27T21:15:01.939208+00:00"",
+  ""reference_year"": ""2025-26"",
+  ""review_id"": ""95c7e600-00f3-4993-98b1-46834ae3cb25"",
+  ""reviewer"": ""ChatGPT (AI-assisted research)"",
+  ""school_id"": ""WP-CO-S-ee3615c4b4a8"",
+  ""school_name"": ""Foster Dual Language PK-8"",
+  ""selected_site_id"": ""site-34985b9e2e745eb9aef9118a01b647d8"",
+  ""source_locator"": ""Why Should You Attend Foster? Opening paragraph"",
+  ""source_quote"": ""Foster Elementary became Foster Dual Language PK-8 option school starting in the 2020-21 school year. This shift provided school wide dual language programming and the option for students to continue in dual language through middle school."",
+  ""source_school_year"": ""2020-21"",
+  ""submitted_at"": ""2026-12-27T21:10:35Z"",
+  ""supersedes_review_id"": null
+}
+",2025-26,2025-26,not_reported,,metadata_only,researcher_hand_coding,source-4ed1863bc775594ead0d97209a672833,95c7e600-00f3-4993-98b1-46834ae3cb25,,"Human-authored coding. Reference year, source year, reviewer, authenticated author, evidence URL, notes and inference status are separate.",
 claim-dd713ffe176550249f3f59fc22148d99,school,TX-S057903041,campus_grade_range_context,"{""ObjectID"": 2204, ""USER_District_Number"": ""'057903"", ""USER_Grade_Range"": ""'06-08"", ""USER_School_Name"": ""FIELD MIDDLE"", ""USER_School_Number"": ""'057903041""}",2024-25,2024-25,not_reported,,documented,source_record,source-ac779a10d9bc5a929ed71688f9a9aa6c,ObjectID=2204,,"Campus directory range only. A K-serving campus is an eligibility proxy, not proof of a kindergarten DL programme. The 2024–25 range is not assigned to the 2023–24 TAPR reporting group.",
 claim-dd73dc091e70512fa6a4978b028977cd,program,program_candidate-a2ff566a29ab5933895488dff1cc24e7,TAPR_reporting_category,one_way,2023-24,2023-24,not_reported,,provisional,source_record,source-e125597b05015146845b99314f2d0771,220905105:2023-24:one_way|language_track_01:category,,"Reporting-category association, not independent proof that this campus hosted that instructional model.",
 claim-dd759ebc9d0a5cc283b9814c269f6d86,program,M6-CT-P-f2ce12365b0f,source_structural_observation,"{""delivery"": ""strand"", ""grade"": ""K-8"", ""label"": null, ""language_role"": ""instruction_language"", ""languages"": [""Spanish"", ""English""], ""locator"": ""programme description"", ""notes"": ""Current official school explicitly distinguishes its One Way Dual Language programme from its Transitional Bilingual programme. The continuum one-way allocation is not transferred to transitional services."", ""period"": ""undated official programme page; retrieved 2026-11-05"", ""population"": ""one_way"", ""source"": ""m6_ct_fairhaven"", ""verification"": ""documented""}",,,not_reported,,documented,source_record,source-ccc6b5f076a752b2aa3bb12db97ba2c4,M6-CT-P-f2ce12365b0f:observation:1; programme description,source-9925951481d15768b3a48e9be12690a3,"Raw composite cells, language/model caveats and differing grade scopes are retained; not every listed language is an immersion track.",undated official programme page; retrieved 2026-11-05
