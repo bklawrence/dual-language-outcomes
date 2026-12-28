@@ -286,15 +286,11 @@ def link(p, d, e, c):
     )
     p["delivery_missing"] = ~p.delivery_structure.isin(["strand", "whole_school"])
     p["population_missing"] = ~p.population_model.isin(["one_way", "two_way"])
-    p["specified"] = ~p[
-        [
-            "allocation_missing",
-            "inapplicable",
-            "allocation_review",
-            "delivery_missing",
-            "population_missing",
-        ]
-    ].any(axis=1)
+    if __package__:
+        from .evidence import derive, FLAGS
+    else:
+        from evidence import derive, FLAGS
+    p = derive(p, read, save)
     for name, j in [
         ("inventory", p),
         ("working", p[p.in_working_cohort.eq("1")]),
@@ -309,7 +305,7 @@ def link(p, d, e, c):
                     "inapplicable",
                     "delivery_missing",
                     "population_missing",
-                    "specified",
+                    *FLAGS,
                 ]
             ]
             .any()
