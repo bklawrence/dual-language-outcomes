@@ -1,0 +1,258 @@
+{
+  "registry": {
+    "data/curated/registry/schools.csv": "a6e184b160c105537bccb6aa044b67a554b395e91c857e918c2519e89bb47277",
+    "data/curated/registry/districts.csv": "7495001e66619babff4bc92b8428ed0c147db59dc118984128ad65c9ecd68fad",
+    "data/curated/registry/identifier_crosswalk.csv": "144beda50101d1d2bcf30bb3c8eb26cde3b371debf9ffff26b8137fdea11a3e2",
+    "data/curated/registry/school_district_history.csv": "dc4df2cabbba45e1ea6b160c332adba7fced17b604f0977e9a015fb99c626aab",
+    "data/curated/registry/program_sites.csv": "4979f5f4639fef93c18411bf60e14d93fa059889cf1c75cde4e0ef5cb56bd7f2",
+    "data/curated/program_history/program_status_history.csv": "b0c52f283b65d05f4f829cbd6274ac610df37f02ffe54addc6399993d9e8aed9",
+    "data/reports/hand_coding/current/programs.csv": "83611a0ee3350db78746c0809f34a699621897a8a37d5a08b85a62bbfcc7d3c7",
+    "data/reports/hand_coding/current/study_scope_exclusions.csv": "104856eac89ec203ee6ef2d9ad7a98c8fdeaa98d25711a6ccfe421de9536aaf5",
+    "data/assessments/edc_v3_1_2022_2025/school_matches.csv": "a4500a2403bf26f2bf5412b852816da36e49ae64966cbc270a9c2f227f578fe5",
+    "data/curated/program_history/allocation_schedules.csv": "a785f041a00287c4694f1350b7cffe178ddb180a53f7be65a183c412de64220c",
+    "data/curated/program_history/program_configurations.csv": "b2e216d75a6a9a73157d6d51e0988c6bd450a7d2ea537f61167a5b33b69ee72b",
+    "data/reports/hand_coding/current/reviews.csv": "bc901a5af3692d2a7c8183f2ec0d42d58879273ad5b2777399d811cb868296d0"
+  },
+  "sources": {
+    "../cache/ccd_sch_029_2324_w_1a_073124.zip": "3910300771b1db27e0589d014451f95e3190ca71ab4dcabe06227224f58b4ecb",
+    "../cache/ccd_sch_029_2425_w_1a_073025.zip": "39326da788aa322353d20ceaf8ad4baed26272502cd05b066cf6c594988b21ab",
+    "../cache/pss2324_pu_csv.zip": "b9c85d08071b9e85bca5678e56fc9d78da0af97774703e4f332775f58283f01f",
+    "../cache/SEDA_documentation_2025.2.pdf": "5eed07ef9483b0312cacf7b4f6d9f970139d680530833de1614d1391dc59f07b",
+    "../cache/seda_admindist_annual_cs_2025.2.csv": "93bb3f7033a5d36237ae535518326a880d9e6d60ad051e5b79ee9371cfe619be",
+    "../cache/seda_codebook_admindist_2025.2.xlsx": "fe73040c2b512318a5c78bfe6ddf08da49a162a32e1f3d2db4a91183d5471646",
+    "../cache/seda_codebook_cov_school_2025.2.xlsx": "4acb898f1b730a2c27bf2927abb2acae64862f84b77accb8f2895ae8362eba38",
+    "../cache/seda_codebook_crosswalk_2025.2.xlsx": "fc08fa0a9f2ab8773dfeec2e4fe358df8092cb0a562e5a97302ef3de8d1e743c",
+    "../cache/seda_codebook_school_2025.2.xlsx": "238a2c1923e4d90675cf59d265d703016b397cda47d2b4382a238b9869df49ba",
+    "../cache/seda_cov_admindist_annual_2025.2.csv": "e56bf3c69a6defe771272a74b54f31dcc5b1321d39d7f495220491bb4c953f2a",
+    "../cache/seda_cov_school_pool_2025.2.csv": "f1d62db2cc577819506c15afd1464545c6558ec256e49f8d5b80fa0423d74d5b",
+    "../cache/seda_crosswalk_2025.2.csv": "f3f0f1684ebfd4b09f2a22f588ec9d7b334bb2a62dac60122a9558746d12be89",
+    "../cache/seda_school_pool_cs_2025.2.csv": "c1c263fe000baba70173a22b422faca1e4fcaef8509ed474446153f4424a5b75",
+    "../cache/seda_school_poolsub_cs_2025.2.csv": "035cfa71810e7afd7951510627f8dcf7707a025994dc460ea98a8edb137bd7e7"
+  },
+  "tables": {
+    "../results/K_scope_audit.csv": [
+      48,
+      "21a2805fb41edd0f0492646fe559ea07afc80532f7caad47ce866560485226e0"
+    ],
+    "../results/admindist_annual_cs.parquet": [
+      26229,
+      "9eb42a3cf8cd54f4587ba306f10fdc1a201d2c9659631cc049c0043520b41b93"
+    ],
+    "../results/allocation_2026_27.csv": [
+      40,
+      "88f5a476f75f3fb13ae79b9a008a0b92446767360ee3f18774a1e89a8c2a780a"
+    ],
+    "../results/allocation_pass.csv": [
+      445,
+      "9391abb8743d4fe7a14dc4fa41fc077d3a7d7533f089d626beb3aea3dc1792f4"
+    ],
+    "../results/confirmed.csv": [
+      2087,
+      "2386396ce7096621d234e4be6a598ad051cd1c927a5049538c0b18a95aaef370"
+    ],
+    "../results/confirmed_achievement.csv": [
+      2,
+      "668e1fd949bab53ac7a6edad9203cfee1c25262f2867d252e84b3c5afc69935b"
+    ],
+    "../results/confirmed_evidence_achievement.csv": [
+      2,
+      "c6dda343b7a66b2f5a2f72c75f781eed4cd414ba8bee70a3e51022d0f007b788"
+    ],
+    "../results/confirmed_evidence_sector.csv": [
+      3,
+      "e49e306399f43335c7bf1dc84fa06b37a1ed539a2cbc4fd15615b24c0885e13b"
+    ],
+    "../results/confirmed_method.csv": [
+      3,
+      "e16901871036faac8071a676958ead3a7c8bc66e4825f58cf7b460ac739b87ee"
+    ],
+    "../results/confirmed_sector.csv": [
+      3,
+      "31b04580022c0d307c928c7d56b432b872982849dea6f30168fef90e5719f616"
+    ],
+    "../results/confirmed_state.csv": [
+      44,
+      "904a0ac2d5131378e1dad4349bd03660d8bc47d766167af4af34d37dd710d058"
+    ],
+    "../results/continuity_comparison.csv": [
+      2569,
+      "db118a1973131a54c7e589df56be135cefa313f3caf2ba4a6f6ee2baf5fa9fb2"
+    ],
+    "../results/continuity_panel.csv": [
+      2849,
+      "10d805e38b5b26651e9bfbbfdf96a8171c32f6d6b2d412296214f7f432095a83"
+    ],
+    "../results/continuity_sites.csv": [
+      19070,
+      "1be83ae7b1e865eff852043113bb572922354221e8e0d7ae4d079da009438afd"
+    ],
+    "../results/continuity_sources.csv": [
+      12295,
+      "e419361b73be63f759c8a67d96fbf6583ffe68bb0fe0befb4208acb66f847836"
+    ],
+    "../results/continuity_summary.csv": [
+      10,
+      "951594fab7f5edbdf110238d2abc587ea720d7bdd9d7efc9b110ed11ac3429a7"
+    ],
+    "../results/cov_admindist_annual.parquet": [
+      2748,
+      "cf2cab907545ea326d1bb29ace68649005c90906c724c01d5e88bcf2459e5e52"
+    ],
+    "../results/cov_school_pool.parquet": [
+      11404,
+      "eff16fbdb64921e34cbc6de26d62f5bb7509dbb387222931cf3067fe3393ca8d"
+    ],
+    "../results/cov_school_pool_coverage.csv": [
+      3,
+      "8e601c4899d009c830b9fd9156779288cfc35d47eda210304f876d2945f12ed1"
+    ],
+    "../results/descriptive_nc.csv": [
+      1238,
+      "8f9d984deb6c6338929c7132e5198314ee73f10105ad6d6a8fa95ebf7adf349c"
+    ],
+    "../results/descriptive_with_K_supplement.csv": [
+      1234,
+      "881a6762abe80c93e867f50d5934f7f59f3c18c2dd6cf8b79381304556b32320"
+    ],
+    "../results/district_year.csv": [
+      4,
+      "fcbbb78a250f008ec9ed4d92352977a4fc77cc89623faf9e81dcf48163cee7ff"
+    ],
+    "../results/edc_status.csv": [
+      445,
+      "f099795aacde8f85bd476cf21858a900fcd209d604922dd0fd0a11b30f293041"
+    ],
+    "../results/exceptions.csv": [
+      505,
+      "dab4cedee2d47e7157049a7ae44bc7147fe14da8cf65144082d08f37e2eec925"
+    ],
+    "../results/funding_history.csv": [
+      54,
+      "b881a0764949490d8dde859b2ad1ac6250d129671bd77164a70ee5ee50bb8194"
+    ],
+    "../results/identity.csv": [
+      4613,
+      "870a2c610f152b28a8a23565ee723ed0d3d75da86ae1b73a14702acb28949eb7"
+    ],
+    "../results/inputs.csv": [
+      9,
+      "792c731c5a50d11c4e43ff6ca3e20668787dca2bfaa23b189dd3e3220f816f60"
+    ],
+    "../results/instructional_evidence.csv": [
+      5133,
+      "e4976fe7508ab820d389ff5084c88b2a49eb23cb9f79d60ff8ae9c1c254c6311"
+    ],
+    "../results/inventory.csv": [
+      4613,
+      "35c56c306dcae60ed569cb1a5842b213a9b3032f1556772d0acce4b122ecbdcc"
+    ],
+    "../results/inventory_achievement.csv": [
+      2,
+      "bb7648c2a8a1f16ce4a74649b59f93db9a748774120a6dc638284d83f0dbddda"
+    ],
+    "../results/inventory_evidence_achievement.csv": [
+      2,
+      "dac8e5912f596a7dbeabbff48fdf5affe672a10cfe320ef694c50859dfdc2b30"
+    ],
+    "../results/inventory_evidence_sector.csv": [
+      4,
+      "bb247c6242ef5e0ceb88038a8b0ac25d685cb7c41ef399d54d5bbf6e6383f99b"
+    ],
+    "../results/inventory_method.csv": [
+      5,
+      "7aa8553a5451d8f9613ff8a319f037dbcf4247550b334a504875f8c7025d64f3"
+    ],
+    "../results/inventory_sector.csv": [
+      4,
+      "711d256df9a57eee8e7cacda0f3621fbe41e4a245f62e10c015a6d02c000c3c0"
+    ],
+    "../results/inventory_state.csv": [
+      48,
+      "a073fd96394c85cd2d15e43c1f6acf879eca56533e64f954e148525a53c08793"
+    ],
+    "../results/methods_state.csv": [
+      107,
+      "9016311f2689de1b162b05c7cc073d34326c7aef8139e5984a9e41afbacb7c97"
+    ],
+    "../results/namespaces.csv": [
+      20,
+      "afeb9ed098f6fb0b75471e2b21aa49c797527196736ebba93c900f72d5496eac"
+    ],
+    "../results/national_ccd.parquet": [
+      204452,
+      "a93978426e563cf505ae620aeb93e24da7b5458431cc6a4360fdd308c29937eb"
+    ],
+    "../results/nc_decisions.csv": [
+      7,
+      "c9eb8f65383b526a4e9d1fd424000dcd448843338035a6ab03072e4b30e6bce0"
+    ],
+    "../results/nc_review_remaining.csv": [
+      103,
+      "3ac34a604a0159d70edc571d2e0e4c669e07eeaac8321e190675c15a918d827b"
+    ],
+    "../results/prelink.csv": [
+      48,
+      "3e5d7040d8f7d44f1ac4823d8c2238b4a22a2ecf391d45200f78ac3747a1c168"
+    ],
+    "../results/priorities.csv": [
+      32,
+      "763e9ed40f618082b2b89ef90f4fa31d41dee6b286c3d92aa0ccaa816da341ef"
+    ],
+    "../results/school_pool_cs.parquet": [
+      6205,
+      "0c5c773a2a4962e7067ff8edaaaee43642ffb1bd791347bfd6bc092cafef1ec1"
+    ],
+    "../results/school_pool_cs_coverage.csv": [
+      2,
+      "01fe4be0748f84f64ac851c94cb9996a777be8232c1eba44df4083d7d5e8c167"
+    ],
+    "../results/school_poolsub_cs.parquet": [
+      6242,
+      "616c0c65c238aea4a717e00934a2d88b0e67d0a8925aa907edb03a94a1e03bb3"
+    ],
+    "../results/schools_2022_2025.parquet": [
+      4613,
+      "f12b462040b110ff9ca0021267f8d533be38c140d7cd2b752b80503f8c42c57b"
+    ],
+    "../results/seda_conflicts.csv": [
+      0,
+      "50a9a69ccfb09d6ad7eb01faf7719af519a00a877f8d4c7737f52b0f98bde936"
+    ],
+    "../results/site_missingness.csv": [
+      199,
+      "0a48acfd395b4900e0dc867630558216dc0c9c84a319240f993ce11dbd1492df"
+    ],
+    "../results/working.csv": [
+      2521,
+      "0e494e502a9112ed1c777fe5bbfcd634084d0546bb485918f7def03d6b7ec86a"
+    ],
+    "../results/working_achievement.csv": [
+      2,
+      "4fcf1aa53b48135ee7ddb980882ec9f6d8344431216d5aef75c3eb1956acb972"
+    ],
+    "../results/working_evidence_achievement.csv": [
+      2,
+      "e26dbdf1004615e3b95d691ff69d0c57ceb22462e4241c3e5ab86513cb445399"
+    ],
+    "../results/working_evidence_sector.csv": [
+      3,
+      "66dd1b6e1a791570dd6d9344ad5a0b7c29b28c8264c123552dec000ea4181ea5"
+    ],
+    "../results/working_method.csv": [
+      4,
+      "21493734d7f42bad1018f4b4e59cd3cd2124127ebbecab96ed3ee1caa074aa51"
+    ],
+    "../results/working_sector.csv": [
+      3,
+      "fa40d4b8c962beb54b87117d20ee7a49ba571948cb83e496730178eb79636059"
+    ],
+    "../results/working_state.csv": [
+      45,
+      "4eecb0a87a24b1b55873303e86b7311149dc5c9b8c534c8cc2bda22567292fc2"
+    ],
+    "../results/year_links.csv": [
+      15849,
+      "c200c1171f66179d760d5cd846a16cdb36e6c348ed039159c35a95216124732a"
+    ]
+  }
+}
