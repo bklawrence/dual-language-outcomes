@@ -174,6 +174,61 @@ def migration_errors(root, tables, *, check_hashes=True):
     return errors
 
 
+# Reviewed school-level designations keyed to existing public program sites.
+# Tuple order is population, allocation, delivery, evidence years, then annual ratios.
+_SCHOOL_DESIGNATIONS = {
+    'site-4c5b333d4b7c57daaf81c49ffe599695': ('', '', 'strand', '2021-22|2022-23|2023-24|2024-25|2025-26', '', '', ''),  # Renaissance Academy
+    'site-9d83e1a97eee5e629b4f4b4c9a72338d': ('', '', 'strand', '2021-22|2022-23|2023-24|2024-25|2025-26', '', '', ''),  # Cedar East School
+    'site-bf5dea714fc258ab93116b4b97cbec27': ('', '', 'strand', '2021-22|2022-23|2023-24|2024-25|2025-26', '', '', ''),  # Discovery School
+    'site-c9d99710bc6756d0857f9d54e529e0e6': ('', '', 'strand', '2021-22|2022-23|2023-24|2024-25|2025-26', '', '', ''),  # Fiddlers Canyon School
+    'site-e6192b486c3854eba0488a1084b90fba': ('', '', 'strand', '2021-22|2022-23|2023-24|2024-25|2025-26', '', '', ''),  # Westside School
+    'site-e6d67a6e1f385435934a094a18b96de0': ('', '', 'strand', '2021-22', '', '', ''),  # Hillcrest School
+    'site-ed47fba80d455f5da73cf2c2a7d0f078': ('', '', 'strand', '2021-22', '', '', ''),  # Hillcrest School
+    'site-ee3584f557165ca78d2033ba65ff80f2': ('', '', 'strand', '2021-22|2022-23|2023-24|2024-25|2025-26', '', '', ''),  # Sage Creek School
+    'site_candidate-1bf8758e66625e78bc2eca1840816ceb': ('world_language_immersion', '', '', '2025-26', '', '', ''),  # Hillside Elementary School
+    'site_candidate-23a74531d2335b97bf0c86738c2b005f': ('mixed', '', '', '2023-24|2024-25|2025-26', '', '', ''),  # Marie Curie STEM Elementary
+    'site_candidate-23ef9b8a343355219bde1de162574636': ('world_language_immersion', '', '', '2024-25|2025-26', '', '', ''),  # Ruben Trejo Dual Language Academy
+    'site_candidate-27ca21c0899b5efaaf98bb4e2e68a400': ('', 'varies_by_year', '', '2023-24|2024-25|2025-26', '50/50', '50/50', '90/10'),  # Madison Elementary
+    'site_candidate-2bb689505d1e50b0a55ae5ce5bddfcfd': ('world_language_immersion', '', '', '2023-24|2024-25|2025-26', '', '', ''),  # Midway Elementary
+    'site_candidate-2cb52a37e29853528acac5e4350987fc': ('', 'varies_by_year', '', '2023-24|2024-25|2025-26', '70/30', '90/10', '90/10'),  # Sheridan Elementary School
+    'site_candidate-392822401dbd58b28fc5edd2e4cded97': ('mixed', '', '', '2023-24|2024-25|2025-26', '', '', ''),  # Edwin Markham Elementary
+    'site_candidate-3997c221d54a5e508bcb45c931d91806': ('', 'varies_by_year', '', '2023-24|2024-25|2025-26', '50/50', '50/50', '80/20'),  # Mattawa Elementary
+    'site_candidate-3e879c6a28aa551689d2397f8bddd53a': ('mixed', '', '', '2023-24|2024-25|2025-26', '', '', ''),  # Whittier Elementary
+    'site_candidate-4e07e9aa4ad65bf3a626d720ce5d003b': ('mixed', '', '', '2023-24|2024-25|2025-26', '', '', ''),  # Emerson Elementary
+    'site_candidate-536b323c43cc5f059d73ae89add0e6e4': ('mixed', '', '', '2023-24|2024-25|2025-26', '', '', ''),  # Robert Frost Elementary
+    'site_candidate-83a3be1d37c955a588677dae352c794a': ('world_language_immersion', 'varies_by_year', '', '2023-24|2024-25|2025-26', '50/50', '80/20', '80/20'),  # Ordway Elementary
+    'site_candidate-9d7f725949025e77b1b7a96b017f9acc': ('', 'varies_by_year', '', '2023-24|2024-25|2025-26', '70/30', '90/10', '90/10'),  # Blix Elementary School
+    'site_candidate-a9e65ded83c953d383b39593dfe1ac70': ('world_language_immersion', '', '', '2023-24|2024-25|2025-26', '', '', ''),  # Benjamin Franklin Elementary
+    'site_candidate-e22189d938305fbca07678f3a31e3c40': ('mixed', '', '', '2023-24|2024-25|2025-26', '', '', ''),  # Captain Gray STEM Elementary
+    'site_candidate-ef5ab8c12a0f57f8b75f14d896ca5390': ('world_language_immersion', '', '', '2025-26', '', '', ''),  # Carter Lake Elementary School
+    'site_candidate-f6fb138715e25b478863fee6e6a62704': ('', 'varies_by_year', '', '2023-24|2024-25|2025-26', '50/50', '90/10', '90/10'),  # Frank Wagner Elementary
+}
+
+
+def school_designations(site_id):
+    population, allocation, delivery, years, a23, a24, a25 = _SCHOOL_DESIGNATIONS.get(
+        site_id, ("",) * 7
+    )
+    source = ""
+    if population or allocation:
+        source = "OSPI school program design/model https://data.wa.gov/d/d4w4-82bk"
+    if delivery:
+        source = "USBE same-test DLI and Non-DLI course results https://schools.utah.gov/datastatistics/reports"
+    return dict(
+        reviewed_population=population,
+        population_evidence="confirmed" if population else "",
+        reviewed_allocation=allocation,
+        allocation_evidence="confirmed" if allocation else "",
+        reviewed_delivery=delivery,
+        delivery_evidence="inferred" if delivery else "",
+        designation_years=years,
+        allocation_2023_24=a23,
+        allocation_2024_25=a24,
+        allocation_2025_26=a25,
+        designation_source=source,
+    )
+
+
 def report_rows(root, tables):
     from .study_scope import excluded_school_ids
     excluded=excluded_school_ids(tables)
@@ -272,8 +327,12 @@ def generate_report(root, *, check=False):
     inventory, summary = report_rows(root,tables)
     manifest = json.loads((root/'data/curated/manifest.json').read_text())
     prefix=report_prefix(root)
+    # Keep historical reports on the original schema.
+    live_inventory = inventory
+    if prefix == "data/reports/hand_coding/current/national_inventory":
+        live_inventory = [dict(row, **school_designations(row['site_id'])) for row in inventory]
     contents = {
-        prefix + '_program_view.csv':csv_text(inventory),
+        prefix + '_program_view.csv':csv_text(live_inventory),
         prefix + '_by_state.csv':csv_text(summary),
     }
     from .allocation_coverage import render_reports as allocation_reports

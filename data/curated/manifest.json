@@ -1,8 +1,8 @@
 {
   "schema_version": "1.5.0",
-  "build_id": "build-1f6551b4bbcd5ae6850faae600169f7e",
-  "built_at": "2026-12-27T21:42:54.865768+00:00",
-  "base_git_revision": "78f520d604ff1064ff427c6416cbcdb4b7120e4c",
+  "build_id": "build-e61d4dbbb0af5883a0f2558013caa80f",
+  "built_at": "2027-01-01T17:09:38.274389+00:00",
+  "base_git_revision": "623bb82957b9daf5dadf7c82158a026d2cdc47ad",
   "inputs": {
     "config/baselines/national_structural_v1.json": "15b487bea4ac10dee1ff2530e7fc551f83b457039ea1a682745fb05631feba46",
     "config/edc_district_identity_reviews.csv": "1307f3faac5980b2dd97bc0eea2ac0b393c91befc3699171d61317d762843792",
@@ -5876,7 +5876,7 @@
     "src/dl_outcomes/evidence_scope.py": "2bafa862ebec9a700d4ced74b5b9ce88279fb8ec82a1241c7e90921822c31c4d",
     "src/dl_outcomes/gap_pilot.py": "ff57042d6f321645b0dc2edbb166e24b4ccfe4fd24a5e7ec84a891a7628445b6",
     "src/dl_outcomes/great_lakes_review.py": "f6d2ce797ce08ec9e7758f3f294e61d09dff17d97d06fece764278e3968c4123",
-    "src/dl_outcomes/hand_coding.py": "96018fc0e7e72742242aa82725b93cd7b97c51bde60d2589fbbeafe8a6f88594",
+    "src/dl_outcomes/hand_coding.py": "3973abf358e67560180a18c23d6535d352d55f61c3bd96233859f576cc4b32da",
     "src/dl_outcomes/identity_audit.py": "183b95a4768a7417601796e9bd10edf8f6d12f80097862bea29d0011debebfb0",
     "src/dl_outcomes/illinois_history.py": "fbd2b14aaaf625ee1d6c699dd71df757b6ae92c6fed3faf92bc02f291a97e676",
     "src/dl_outcomes/io.py": "f81afe19783954cd9dff3c845c1e74a93168be8f1226584de960c80298c33902",
@@ -5957,7 +5957,7 @@
     "src/dl_outcomes/states/western_plains.py": "05549fe8486e31ed65f55e79badebe374d37cd80e9cf243720799cb3871b66b9",
     "src/dl_outcomes/states/wisconsin.py": "fbd91cbfbe9021bed9c05df506bafe731065e0e23da5b2d090979549724a952b",
     "src/dl_outcomes/states/wyoming.py": "c1888ded11fe6057a865ab881d4bf361dc1cac83070f4702ab630cc9e8d14252",
-    "src/dl_outcomes/structural.py": "5e1075469cb6315e2e3e19bba5c04fed33d0716ef96925ac10989bdac40bb7ee",
+    "src/dl_outcomes/structural.py": "367e8c63fbd430a6ea25cfd77b08d72c0072a98d68bc9a87bcb8ad82afa685e8",
     "src/dl_outcomes/study_scope.py": "2f9d3f211231bd266ee674578d4741c535d04065258d7a93fe733ce067c3762c",
     "src/dl_outcomes/validation.py": "e801af989fa51dd33fa63a3c528a0b29686bf9b02cc4fcd88d84b70a25aee5d2",
     "src/dl_outcomes/western_plains_review.py": "e84de190de68c775b8a1a6574505105f937b0b7de0b2a6644dab392ae7f86c99"
@@ -6149,7 +6149,7 @@
   },
   "reports": {
     "data/reports/hand_coding/current/national_inventory_program_view.csv": {
-      "sha256": "dca355eca5b7b15f9139c09b6aa36e50333120c9f3d4d20d736a63a0e7f8a778"
+      "sha256": "0226e0d2c35d994de9a4e5769b5b72f992f40a7ea85762d58ae0de72f56994fb"
     },
     "data/reports/hand_coding/current/national_inventory_by_state.csv": {
       "sha256": "1e1f726f13d526486d588c187ce4716a2285c9e595624f3625ee2f7dacff3bf1"
@@ -6821,16 +6821,16 @@
       "sha256": "a70886c991824033555646f050069fbee2ee5cb73660ebd96c759802f1a0bb34"
     },
     "data/reports/hand_coding/current/programs.csv": {
-      "sha256": "83611a0ee3350db78746c0809f34a699621897a8a37d5a08b85a62bbfcc7d3c7"
+      "sha256": "14498236c0a7ed276f4054eda0dcba05ab5ba4247f5d3da3f8b7c9c5e7bb630a"
     },
     "data/reports/hand_coding/current/README.md": {
-      "sha256": "22c85a2213950d3563560e9e19c31e0bb73ab2d7a2977acfab7912dfc34a3455"
+      "sha256": "c2f187cd5e89ec0b63180764067fe61e071398e062b3e929c168060e4510a70c"
     },
     "data/reports/hand_coding/current/study_scope_exclusions.csv": {
       "sha256": "104856eac89ec203ee6ef2d9ad7a98c8fdeaa98d25711a6ccfe421de9536aaf5"
     },
     "data/reports/hand_coding/current/national_inventory.json": {
-      "sha256": "c6b9cb6b99226558458e1358262eec42344bc839accd92d62bd7ca0951b13a8a"
+      "sha256": "2e265259d4f5335904f273cac2e47d2aca3a0a9a8658e5d82964204b5a6ae3bd"
     }
   }
 }

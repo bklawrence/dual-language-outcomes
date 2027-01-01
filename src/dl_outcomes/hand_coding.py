@@ -388,7 +388,9 @@ def revise_report_paths(root, contents, tables):
     for yr in sorted({reference,*rules['source_vintage_exceptions'].values()}):schools.extend(school_rows(selection,tables,yr))
     programmes,_,_,_=programme_rows(selection,tables,schools,reference)
     manual=selection_overrides(tables)
+    from .structural import school_designations
     for row in programmes:
+        row.update(school_designations(row["site_id"]))
         fields={v:r for (site,yr,v),r in manual.items() if site==row['site_id'] and yr==reference}
         row['hand_coded']=bool(fields)
         row['hand_coded_variables']=' | '.join(sorted(fields))
@@ -396,6 +398,14 @@ def revise_report_paths(root, contents, tables):
     result['data/reports/hand_coding/current/programs.csv']=csv_text(programmes)
     result['data/reports/hand_coding/current/README.md']=(
         '# Live research views\n\n'
+        'The reviewed designation columns in programs.csv and national_inventory_program_view.csv '
+        'are school-level evidence for the listed school years only. Blank review fields leave the '
+        'original source fields unchanged. For Washington, OSPI mixed means both one-way and two-way '
+        'designs were reported. World language immersion remains a separate category. Use the annual '
+        'allocation columns when the ratio varies by year. Utah strand delivery is inferred from '
+        'same-school, same-year DLI and non-DLI results on the same test. This does not confirm '
+        'separate classrooms or individual site participation. Hillcrest has two sites with the '
+        'same 2021–22 evidence. Count distinct school IDs.\n\n'
         '`programs.csv` is the selected '+reference+' program site view, with `hand_coded`, '
         '`hand_coded_variables` and `hand_coded_review_ids` flags. Program records are evidence groups, '
         'not guaranteed distinct programs. Operation, eligibility, source dates and missingness remain explicit.\n\n'

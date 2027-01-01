@@ -1,6 +1,6 @@
 {
   "migration_date": "2026-11-05",
-  "build_id": "build-1f6551b4bbcd5ae6850faae600169f7e",
+  "build_id": "build-e61d4dbbb0af5883a0f2558013caa80f",
   "schema_version": "1.5.0",
   "collection_phase": "structural_inventory",
   "proficiency_collection": "deferred_until_50_state_structural_inventories_finished",
@@ -70,7 +70,7 @@
   "statewide_completeness": "not_established",
   "view_interpretation": "Source-period unions for review, not a current operating census or assumed historically stable configurations. The earlier nine-state integration report is a preserved milestone; this is the current inventory view.",
   "reports": {
-    "data/reports/hand_coding/current/national_inventory_program_view.csv": "dca355eca5b7b15f9139c09b6aa36e50333120c9f3d4d20d736a63a0e7f8a778",
+    "data/reports/hand_coding/current/national_inventory_program_view.csv": "0226e0d2c35d994de9a4e5769b5b72f992f40a7ea85762d58ae0de72f56994fb",
     "data/reports/hand_coding/current/national_inventory_by_state.csv": "1e1f726f13d526486d588c187ce4716a2285c9e595624f3625ee2f7dacff3bf1",
     "data/reports/delivery_scope_cleanup_2026_11_06/revised/kindergarten_allocation_coverage_2026_11_06_new_england_by_program.csv": "09248055511419ec343581a527b1dd4e5ba81f8957218dcd69fba621c69312ce",
     "data/reports/delivery_scope_cleanup_2026_11_06/revised/kindergarten_allocation_coverage_2026_11_06_new_england_by_school.csv": "1bddc0afcb728f961c161d161e080d3b8bd422f7f6f6d5ba108fa4cfeb8ea551",
@@ -294,8 +294,8 @@
     "data/reports/delivery_scope_cleanup_2026_11_06_sources.csv": "fd90490983e0e7232ccaa0364eeff7a79ffe2e1a2a9c0261959e5bb6ac1ca2ea",
     "data/reports/hand_coding/current/reviews.csv": "bc901a5af3692d2a7c8183f2ec0d42d58879273ad5b2777399d811cb868296d0",
     "data/reports/hand_coding/current/program_events.csv": "a70886c991824033555646f050069fbee2ee5cb73660ebd96c759802f1a0bb34",
-    "data/reports/hand_coding/current/programs.csv": "83611a0ee3350db78746c0809f34a699621897a8a37d5a08b85a62bbfcc7d3c7",
-    "data/reports/hand_coding/current/README.md": "22c85a2213950d3563560e9e19c31e0bb73ab2d7a2977acfab7912dfc34a3455",
+    "data/reports/hand_coding/current/programs.csv": "14498236c0a7ed276f4054eda0dcba05ab5ba4247f5d3da3f8b7c9c5e7bb630a",
+    "data/reports/hand_coding/current/README.md": "c2f187cd5e89ec0b63180764067fe61e071398e062b3e929c168060e4510a70c",
     "data/reports/hand_coding/current/study_scope_exclusions.csv": "104856eac89ec203ee6ef2d9ad7a98c8fdeaa98d25711a6ccfe421de9536aaf5"
   },
   "western_plains_batch": {
